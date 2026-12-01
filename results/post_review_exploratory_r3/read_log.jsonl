@@ -1,0 +1,8 @@
+{"time": "2026-12-01 11:39:58", "what": "check_bayes_equiv", "n": 3, "sites": ["Bear", "Hog", "Rat"]}
+{"time": "2026-12-01 11:40:04", "what": "check_bayes_equiv", "n": 3, "sites": ["Bear", "Hog", "Rat"]}
+{"time": "2026-12-01 11:40:15", "what": "p1_daily_raw_L2", "n": 714, "sites": ["Bear", "Eagle", "Fox", "Hog", "Moose", "Peacock", "Rat", "Robin", "Wolf"]}
+{"time": "2026-12-01 11:40:15", "what": "raw_khampha_hourly", "n": 714, "sites": ["Bear", "Eagle", "Fox", "Hog", "Moose", "Peacock", "Rat", "Robin", "Wolf"]}
+{"time": "2026-12-01 11:40:29", "what": "p1_daily_raw_L2", "n": 714, "sites": ["Bear", "Eagle", "Fox", "Hog", "Moose", "Peacock", "Rat", "Robin", "Wolf"]}
+{"time": "2026-12-01 11:40:29", "what": "raw_khampha_hourly", "n": 714, "sites": ["Bear", "Eagle", "Fox", "Hog", "Moose", "Peacock", "Rat", "Robin", "Wolf"]}
+{"time": "2026-12-01 11:59:06", "what": "p1_intervals_raw_L2 (M0)", "n": 714, "sites": ["Bear", "Eagle", "Fox", "Hog", "Moose", "Peacock", "Rat", "Robin", "Wolf"]}
+{"time": "2026-12-01 12:01:22", "what": "p1_intervals_raw_L2 (M0)", "n": 714, "sites": ["Bear", "Eagle", "Fox", "Hog", "Moose", "Peacock", "Rat", "Robin", "Wolf"]}

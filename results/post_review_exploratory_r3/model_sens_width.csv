@@ -1,0 +1,10 @@
+# EXPLORATORY, POST-REVIEW SECOND ROUND (P3d N01, 01-12-2026) — chỉ 9 site khám phá BDG2; không phải kết quả xác nhận
+model,direction,abs_savings_pct,half_width_pct
+M-CAL,forward,5.07461,2.40229
+M-CAL,reverse,4.95795,2.43230
+M-TOWT-d,forward,5.08264,3.91580
+M-TOWT-d,reverse,5.00351,3.88961
+M-TOWT-h,forward,5.08264,1.83146
+M-TOWT-h,reverse,5.00351,1.83739
+M0,forward,5.16740,3.83994
+M0,reverse,4.96634,3.85690

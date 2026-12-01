@@ -53,7 +53,7 @@ def words_of(t):
     t = re.sub(r"\\nm\{[^}]*\}", "N", t); t = re.sub(r"\\(cite|ref|label|input|includegraphics)\{[^}]*\}", "", t); t = re.sub(r"\\[a-zA-Z]+\*?", " ", t)
     return len(re.findall(r"[A-Za-z0-9]+(?:[-'][A-Za-z0-9]+)*", t))
 main_body = section(body, "\\section{Introduction}", "\\appendix")
-tabs = sum(words_of((PAPER / f).read_text(encoding="utf-8")) for f in ("tab_data.tex", "tab_hyp.tex", "tab_sens.tex", "tab_compare.tex", "tab_sites.tex"))
+tabs = sum(words_of((PAPER / f).read_text(encoding="utf-8")) for f in ("tab_data.tex", "tab_hyp.tex", "tab_sens.tex", "tab_compare.tex", "tab_sites.tex", "tab_r2.tex", "tab_models.tex"))
 bbl = (PAPER / "main.bbl").read_text(encoding="utf-8") if (PAPER / "main.bbl").exists() else ""
 res["words"] = dict(abstract=words_of(abstract), body_intro_to_conclusion=words_of(main_body), references=words_of(bbl), tables=tabs)
 hl = re.findall(r"\\item (.+)", section(body, "\\begin{highlights}", "\\end{highlights}"))
@@ -64,7 +64,7 @@ cites = set(k.strip() for c in re.findall(r"\\cite\{([^}]*)\}", body) for k in c
 keys = set(re.findall(r"^@\w+\{([^,]+),", bib, flags=re.M))
 for f in ("tab_compare.tex",): cites |= set(k.strip() for c in re.findall(r"\\cite\{([^}]*)\}", (PAPER / f).read_text(encoding="utf-8")) for k in c.split(","))
 res["cite_missing_in_bib"] = sorted(cites - keys); res["bib_not_cited"] = sorted(keys - cites); res["n_refs"] = len(keys)
-used = set(re.findall(r"\\nm\{([^}]*)\}", tex)); [used.update(re.findall(r"\\nm\{([^}]*)\}", (PAPER / f).read_text(encoding="utf-8"))) for f in ("tab_data.tex", "tab_hyp.tex", "tab_sens.tex", "tab_compare.tex", "tab_sites.tex")]
+used = set(re.findall(r"\\nm\{([^}]*)\}", tex)); [used.update(re.findall(r"\\nm\{([^}]*)\}", (PAPER / f).read_text(encoding="utf-8"))) for f in ("tab_data.tex", "tab_hyp.tex", "tab_sens.tex", "tab_compare.tex", "tab_sites.tex", "tab_r2.tex", "tab_models.tex")]
 res["undefined_macros"] = sorted(used - defined); res["n_macros_used"] = len(used)
 json.dump(res, open(PAPER.parent / "selfcheck_paper.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("số gõ tay (abstract+results):", len(hand), [h["token"] for h in hand])

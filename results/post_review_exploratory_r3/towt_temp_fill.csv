@@ -1,0 +1,11 @@
+# EXPLORATORY, POST-REVIEW SECOND ROUND (P3d N01, 01-12-2026) — chỉ 9 site khám phá BDG2; không phải kết quả xác nhận
+site_id,hours_missing,hours_filled_le6,hours_filled_long
+Bear,2,2,0
+Eagle,11,4,7
+Fox,2,2,0
+Hog,4,4,0
+Moose,684,261,423
+Peacock,16,16,0
+Rat,11,11,0
+Robin,29,29,0
+Wolf,39,29,10

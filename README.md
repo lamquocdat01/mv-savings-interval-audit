@@ -1,12 +1,12 @@
 # mv-savings-interval-audit
 
-Code, preregistration and derived tables for the paper *"How much savings can one year of baseline verify? A preregistered placebo audit of M&V uncertainty intervals on real building electricity meters"* (Dat Lam Quoc, submitted).
+Code, preregistration and derived tables for the paper *"How much savings can one year of baseline verify? A pre-specified, held-out placebo audit of M&V uncertainty intervals on real building electricity meters"* (Dat Lam Quoc, submitted).
 
 ## What this is
 The study tests whether savings uncertainty intervals used in measurement and verification (M&V) cover zero when nothing was done to a building. It compares three interval methods: ASHRAE Guideline 14, Newey–West and a Bayesian AR(1) model.
 - **Placebo design.** A daily energy-signature baseline is fitted on one year of electricity data and projected onto the other year, where no intervention is recorded. This is done in both time directions.
 - **Development data.** Methods and a fixed inflation factor were developed on 9 exploration sites of the Building Data Genome Project 2 (BDG2) and on half of the UCI ElectricityLoadDiagrams customers.
-- **Preregistration.** The plan and the fixed factors were hashed before any held-out series was opened.
+- **Pre-specified analysis plan.** The plan and the fixed factors were hashed before any held-out series was opened. The hash is self-recorded and the plan was not lodged with a registry, so the paper calls it a pre-specified analysis plan; file names here keep the earlier term `PREREG`.
 - **Confirmatory test.** The preregistered tests were then run on held-out BDG2 sites. In practice these are one campus (Bull, 106 buildings) plus Gator (8 buildings), together with the other half of the UCI customers.
 
 ## Evidence labels used in the paper and in this repository
@@ -16,6 +16,7 @@ The study tests whether savings uncertainty intervals used in measurement and ve
 | Held-out descriptive | Other numbers from held-out data (miss direction, sensitivity, H4, implant, portfolios) | `results/heldout/` |
 | Exploratory | Exploration sites or UCI exploration half | `results/exploration/`, `results/step0_exploratory/` |
 | Exploratory, post-review | Nine analyses added after internal review. Run on exploration data only; the list was fixed and hashed before running | `results/post_review_exploratory/` (see `EXPLORE_R2_NOTE.md`; the version hashed before running is `EXPLORE_R2_NOTE_prerun.md`, whose SHA-256 is in `EXPLORE_R2_NOTE_prerun.sha256`) |
+| Exploratory, post-review (second round) | Baseline-model sensitivity: a daily model with holiday and month terms (M-CAL) and an hourly time-of-week-and-temperature model (M-TOWT). Exploration data only; specification hashed before fitting | `results/post_review_exploratory_r3/` (see `EXPLORE_R3_NOTE.md`; hashed version `EXPLORE_R3_NOTE_prerun.md`, SHA-256 in `EXPLORE_R3_NOTE_prerun.sha256`); building-level intervals in `derived/exploration_intervals_model_sensitivity.csv.gz` |
 | Post hoc descriptive | Per-site coverage table | `paper_numbers/table_sites_posthoc.csv` |
 
 ## Preregistration
@@ -25,7 +26,8 @@ The study tests whether savings uncertainty intervals used in measurement and ve
 - Hashed: 2026-11-30 21:16:11 (UTC+7), self-recorded, with no third-party timestamp.
 - There were no amendments.
 - The preregistration lists SHA-256 values for `SITE_SPLIT_N01.csv`, `UCI_SPLIT_N01.csv`, `QHAT_FIXED_N01.csv`, `s0_core.py`, `p1_common.py` and `DESIGN_P1_N01.md` (exploration design, Vietnamese). All files are stored byte-for-byte (`.gitattributes`: `* -text`), so these hashes can be checked on a fresh clone or on the raw files at the tag.
-- Tag `v1.0-submission` stored some CSV files with converted line endings; use tag `v1.0.1-submission`, which fixes this without changing any content.
+- Tag `v1.0-submission` stored some CSV files with converted line endings; tag `v1.0.1-submission` fixes this without changing any content.
+- Tag `v1.1-submission` (cited in the manuscript) adds the second-round baseline-model sensitivity analysis; no file listed in the plan was changed.
 - The exploration/held-out site split is in `splits/SITE_SPLIT_N01.csv`; the UCI split (hash of customer id) is in `splits/UCI_SPLIT_N01.csv`.
 - The early exploratory step that preceded the split is preregistered separately in `prereg/step0/`.
 
@@ -41,7 +43,7 @@ The study tests whether savings uncertainty intervals used in measurement and ve
 **Paths.** Scripts use absolute paths set at the top of `code/p1_common.py` (`D`, `BDG`, `ROOT`) and in a few step-0 scripts. Edit these to your local folders before running.
 
 ## Environment
-Python 3.11. Package versions are pinned in `requirements-freeze.txt`. The analysis needs numpy, pandas, scipy, statsmodels, matplotlib and pyarrow. pymupdf is used only by literature-handling scripts.
+Python 3.11. Package versions are pinned in `requirements-freeze.txt`. The analysis needs numpy, pandas, scipy, statsmodels, matplotlib, pyarrow and (for the model-sensitivity analysis) holidays. pymupdf is used only by literature-handling scripts.
 
 ## Run order
 | Step | Scripts | Output |
@@ -53,6 +55,8 @@ Python 3.11. Package versions are pinned in `requirements-freeze.txt`. The analy
 | 2 Held-out (after the hash) | `p2_holdout.py prep/fit/analyze`, `p2_uci_holdout.py`, `p2_numbers.py` | `results/heldout/` (incl. `numbers.json`) |
 | 3 Paper numbers, tables, figures | `p3_numbers.py`, `p3c_numbers.py`, `p3_tables.py`, `p3c_tables.py`, `p3_figs.py` | `paper_numbers/`, `figure_data/` |
 | 3 Post-review exploratory | `p3c_explore.py all` (or `t1` … `t9`) | `results/post_review_exploratory/` |
+| 3 Post-review exploratory, second round | `p3d_explore.py check`, `fit`, `summ`, `width` | `results/post_review_exploratory_r3/` |
+| 3 Paper numbers and tables (current) | `p3d_numbers.py`, `p3d_tables.py` (extend the p3/p3c scripts) | `paper_numbers/` |
 | Checks | `p3_check_numbers.py`, `verify_refs.py` | — |
 
 The `p0_novelty*`, `p0_extract`, `p0_venue_near`, `p3_refs_build`, `p3_unread` and `s0_lit` scripts support the literature review only (OpenAlex/Crossref metadata). They are not needed to reproduce the results.
@@ -67,7 +71,8 @@ Every number in the manuscript is printed through a LaTeX macro. `paper_numbers/
 | H3b: median minimum claimable savings | 26.5 / 19.8 % | same | same |
 | H2: fit–coverage link | 0.34 [−0.13, 0.81] (inconclusive) | `h_tests.csv` | same |
 | H4: factor across UCI year pairs | 6.11–24.11 | `results/heldout/uci_holdout_yearpairs.csv` | `p2_uci_holdout.py` |
-| Leave-one-site-out, NW lags, within-year placebo, variance decomposition, screens, fit strata, UCI pairs, raw vs cleaned | see Table 5 of the paper | `results/post_review_exploratory/*.csv` | `p3c_explore.py` |
+| Baseline-model sensitivity (calendar model, TOWT) | Table 5 of the paper | `results/post_review_exploratory_r3/model_sens.csv`, `model_sens_by_site.csv`, `model_sens_width.csv` | `p3d_explore.py` |
+| Leave-one-site-out, NW lags, within-year placebo, variance decomposition, screens, fit strata, UCI pairs, raw vs cleaned | see Table 6 of the paper | `results/post_review_exploratory/*.csv` | `p3c_explore.py` |
 | Per-site coverage (Table 4) | 0–50 % | `paper_numbers/table_sites_posthoc.csv` | `p3_numbers.py` |
 
 ## Licence

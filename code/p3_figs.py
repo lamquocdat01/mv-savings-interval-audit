@@ -30,7 +30,7 @@ def fig1():
         ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.02", fc=c, ec="k", lw=.6)); ax.text(x + w / 2, y + h / 2, t, ha="center", va="center", fontsize=8)
     box2(5.5, 2.95, 2.25, 0.8, "BDG2: 9 exploration\nsites (method\ndevelopment)", "#e8e8e8"); box2(7.85, 2.95, 2.25, 0.8, "BDG2: held-out\nsites (Bull,\nGator, Lamb)", "#fff2c2")
     box2(5.5, 2.05, 2.25, 0.7, "UCI: exploration\nhalf (hash split)", "#e8e8e8"); box2(7.85, 2.05, 2.25, 0.7, "UCI: held-out\nhalf", "#fff2c2")
-    box2(6.45, 0.95, 2.7, 0.7, "Preregistration hashed;\nfactor q̂ fixed", "#d9ead3")
+    box2(6.45, 0.95, 2.7, 0.7, "Analysis plan hashed;\nfactor q̂ fixed", "#d9ead3")
     ax.annotate("", xy=(7.5, 1.65), xytext=(6.6, 2.05), arrowprops=dict(arrowstyle="->", lw=.7)); ax.annotate("", xy=(8.9, 2.05), xytext=(8.3, 1.65), arrowprops=dict(arrowstyle="->", lw=.7))
     ax.text(5.5, 0.7, "Held-out series opened only after the hash;\nno amendments.", fontsize=8, va="top")
     save(fig, "fig1_design", pd.DataFrame([dict(element="design schematic", source="P2/PREREG, P0/SITE_SPLIT, P1/UCI_SPLIT")]))
