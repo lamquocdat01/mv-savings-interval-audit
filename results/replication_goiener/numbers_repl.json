@@ -1,0 +1,1022 @@
+{
+ "repl.HH.forward.12.ASH.n": {
+  "value": 820.0,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.coverage": {
+  "value": 0.4609756097560976,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.wilson_lo": {
+  "value": 0.42711866384577546,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.wilson_hi": {
+  "value": 0.49519648634476454,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.coverage_cal": {
+  "value": 0.9353658536585366,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.cal_wilson_lo": {
+  "value": 0.9164236251515462,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.cal_wilson_hi": {
+  "value": 0.9502479805352436,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.cal_provboot_lo": {
+  "value": 0.9236346265199767,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.cal_provboot_hi": {
+  "value": 0.9550561797752809,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.minclaim_median_pct": {
+  "value": 27.859279587326856,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.minclaim_q25_pct": {
+  "value": 19.989594696431936,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.minclaim_q75_pct": {
+  "value": 41.76417642469742,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.minclaim_boot_lo": {
+  "value": 26.96065717428065,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.minclaim_boot_hi": {
+  "value": 29.053633008371705,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.qhat_fixed": {
+  "value": 4.724866,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.ASH.z_abs_median": {
+  "value": 2.2281649999999997,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.ASH.false_claim": {
+  "value": 0.3024390243902439,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.ASH.miss_upper_lt0": {
+  "value": 0.23658536585365852,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.ASH.placebo_savings_median_pct": {
+  "value": 1.25498018747019,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.ASH.qhat_needed_heldout": {
+  "value": 5.538350503410781,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.ASH.n": {
+  "value": 820.0,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.coverage": {
+  "value": 0.4548780487804878,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.wilson_lo": {
+  "value": 0.4210845320340249,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.wilson_hi": {
+  "value": 0.48909236037378695,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.coverage_cal": {
+  "value": 0.9304878048780488,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.cal_wilson_lo": {
+  "value": 0.9109983848337606,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.cal_wilson_hi": {
+  "value": 0.9459626146268465,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.cal_provboot_lo": {
+  "value": 0.9084816821465428,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.cal_provboot_hi": {
+  "value": 0.9439715295249371,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.minclaim_median_pct": {
+  "value": 29.091982921922323,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.minclaim_q25_pct": {
+  "value": 20.932645431914434,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.minclaim_q75_pct": {
+  "value": 43.80141512805883,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.minclaim_boot_lo": {
+  "value": 27.959813058404904,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.minclaim_boot_hi": {
+  "value": 30.272717271649775,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.qhat_fixed": {
+  "value": 4.988969,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.ASH.z_abs_median": {
+  "value": 2.20593,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.ASH.false_claim": {
+  "value": 0.2280487804878049,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.ASH.miss_upper_lt0": {
+  "value": 0.3170731707317073,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.ASH.placebo_savings_median_pct": {
+  "value": -1.2773908489692716,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.ASH.qhat_needed_heldout": {
+  "value": 6.613506599436454,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.BAY.n": {
+  "value": 144.0,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.coverage": {
+  "value": 0.5069444444444444,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.wilson_lo": {
+  "value": 0.42617436995851,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.wilson_hi": {
+  "value": 0.5873536350756247,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.coverage_cal": {
+  "value": 0.9375,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.cal_wilson_lo": {
+  "value": 0.8854909654222096,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.cal_wilson_hi": {
+  "value": 0.9667733517282806,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.cal_provboot_lo": {
+  "value": 0.8387096774193549,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.cal_provboot_hi": {
+  "value": 0.975609756097561,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.minclaim_median_pct": {
+  "value": 30.360812184197393,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.minclaim_q25_pct": {
+  "value": 21.577853531775126,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.minclaim_q75_pct": {
+  "value": 48.67033163984971,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.minclaim_boot_lo": {
+  "value": 27.360526601959297,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.minclaim_boot_hi": {
+  "value": 31.752289021933365,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.qhat_fixed": {
+  "value": 4.376419,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.BAY.z_abs_median": {
+  "value": 1.9519600000000001,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.BAY.false_claim": {
+  "value": 0.2638888888888889,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.BAY.miss_upper_lt0": {
+  "value": 0.22916666666666666,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.BAY.placebo_savings_median_pct": {
+  "value": 0.31673384808045446,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.BAY.qhat_needed_heldout": {
+  "value": 6.177219287192353,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.BAY.n": {
+  "value": 144.0,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.coverage": {
+  "value": 0.4861111111111111,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.wilson_lo": {
+  "value": 0.4059050827315591,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.wilson_hi": {
+  "value": 0.5670389072001715,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.coverage_cal": {
+  "value": 0.9305555555555556,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.cal_wilson_lo": {
+  "value": 0.8768914531815102,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.cal_wilson_hi": {
+  "value": 0.9618448589348454,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.cal_provboot_lo": {
+  "value": 0.7857142857142857,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.cal_provboot_hi": {
+  "value": 0.9536423841059603,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.minclaim_median_pct": {
+  "value": 32.472795588368086,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.minclaim_q25_pct": {
+  "value": 23.813475483096774,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.minclaim_q75_pct": {
+  "value": 51.22844439854805,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.minclaim_boot_lo": {
+  "value": 29.697405620705773,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.minclaim_boot_hi": {
+  "value": 36.01523864087626,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.qhat_fixed": {
+  "value": 4.840697,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.BAY.z_abs_median": {
+  "value": 2.1096700000000004,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.BAY.false_claim": {
+  "value": 0.19444444444444445,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.BAY.miss_upper_lt0": {
+  "value": 0.3194444444444444,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.BAY.placebo_savings_median_pct": {
+  "value": -0.4373973170523468,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.BAY.qhat_needed_heldout": {
+  "value": 6.6666720174650065,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.NW.n": {
+  "value": 820.0,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.coverage": {
+  "value": 0.47317073170731705,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.wilson_lo": {
+  "value": 0.43920221571137863,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.wilson_hi": {
+  "value": 0.5073894500446176,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.coverage_cal": {
+  "value": 0.9304878048780488,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.cal_wilson_lo": {
+  "value": 0.9109983848337606,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.cal_wilson_hi": {
+  "value": 0.9459626146268465,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.cal_provboot_lo": {
+  "value": 0.9187404336734694,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.cal_provboot_hi": {
+  "value": 0.9363655624036981,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.minclaim_median_pct": {
+  "value": 27.835312280801865,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.minclaim_q25_pct": {
+  "value": 21.150804780799564,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.minclaim_q75_pct": {
+  "value": 38.81345227152682,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.minclaim_boot_lo": {
+  "value": 26.999836488067047,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.minclaim_boot_hi": {
+  "value": 28.870380844212633,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.qhat_fixed": {
+  "value": 4.41387,
+  "label": "confirmatory"
+ },
+ "repl.HH.forward.12.NW.z_abs_median": {
+  "value": 2.15171,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.NW.false_claim": {
+  "value": 0.3024390243902439,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.NW.miss_upper_lt0": {
+  "value": 0.22439024390243903,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.NW.placebo_savings_median_pct": {
+  "value": 1.25498018747019,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.forward.12.NW.qhat_needed_heldout": {
+  "value": 5.16536486696748,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.NW.n": {
+  "value": 820.0,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.coverage": {
+  "value": 0.4719512195121951,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.wilson_lo": {
+  "value": 0.4379929454063768,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.wilson_hi": {
+  "value": 0.5061710687930738,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.coverage_cal": {
+  "value": 0.926829268292683,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.cal_wilson_lo": {
+  "value": 0.9069454108879982,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.cal_wilson_hi": {
+  "value": 0.942732633902972,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.cal_provboot_lo": {
+  "value": 0.9013103672643146,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.cal_provboot_hi": {
+  "value": 0.9385050192325733,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.minclaim_median_pct": {
+  "value": 30.052417930776915,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.minclaim_q25_pct": {
+  "value": 21.933652392194602,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.minclaim_q75_pct": {
+  "value": 42.35797236130581,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.minclaim_boot_lo": {
+  "value": 28.893815046331305,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.minclaim_boot_hi": {
+  "value": 31.004498217289427,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.qhat_fixed": {
+  "value": 4.712015,
+  "label": "confirmatory"
+ },
+ "repl.HH.reverse.12.NW.z_abs_median": {
+  "value": 2.16199,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.NW.false_claim": {
+  "value": 0.21829268292682927,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.NW.miss_upper_lt0": {
+  "value": 0.3097560975609756,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.NW.placebo_savings_median_pct": {
+  "value": -1.2773908489692716,
+  "label": "prespecified-descriptive"
+ },
+ "repl.HH.reverse.12.NW.qhat_needed_heldout": {
+  "value": 6.028088869558915,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.ASH.n": {
+  "value": 137.0,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.coverage": {
+  "value": 0.5255474452554745,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.wilson_lo": {
+  "value": 0.4423797439475303,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.wilson_hi": {
+  "value": 0.6073215304897059,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.coverage_cal": {
+  "value": 0.9562043795620438,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.cal_wilson_lo": {
+  "value": 0.9077469202670705,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.cal_wilson_hi": {
+  "value": 0.9797758375407175,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.cal_provboot_lo": {
+  "value": 0.9469964664310954,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.cal_provboot_hi": {
+  "value": 1.0,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.minclaim_median_pct": {
+  "value": 48.45601524756765,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.minclaim_q25_pct": {
+  "value": 31.1574865782705,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.minclaim_q75_pct": {
+  "value": 74.7883899456166,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.minclaim_boot_lo": {
+  "value": 41.05046453034548,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.minclaim_boot_hi": {
+  "value": 54.620631878596,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.qhat_fixed": {
+  "value": 5.917141,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.ASH.z_abs_median": {
+  "value": 1.79835,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.ASH.false_claim": {
+  "value": 0.2773722627737226,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.ASH.miss_upper_lt0": {
+  "value": 0.19708029197080293,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.ASH.placebo_savings_median_pct": {
+  "value": 1.2769704301738964,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.ASH.qhat_needed_heldout": {
+  "value": 7.021247580503256,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.ASH.n": {
+  "value": 137.0,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.coverage": {
+  "value": 0.5401459854014599,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.wilson_lo": {
+  "value": 0.45673451370741225,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.wilson_hi": {
+  "value": 0.6213674889796731,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.coverage_cal": {
+  "value": 0.8686131386861314,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.cal_wilson_lo": {
+  "value": 0.8018685413862158,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.cal_wilson_hi": {
+  "value": 0.9152498469224769,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.cal_provboot_lo": {
+  "value": 0.8476190476190476,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.cal_provboot_hi": {
+  "value": 0.9130434782608695,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.minclaim_median_pct": {
+  "value": 34.977029844218755,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.minclaim_q25_pct": {
+  "value": 20.807754592661095,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.minclaim_q75_pct": {
+  "value": 63.29898808497566,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.minclaim_boot_lo": {
+  "value": 30.634481617316734,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.minclaim_boot_hi": {
+  "value": 42.217076710165294,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.qhat_fixed": {
+  "value": 4.974794,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.ASH.z_abs_median": {
+  "value": 1.68959,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.ASH.false_claim": {
+  "value": 0.20437956204379562,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.ASH.miss_upper_lt0": {
+  "value": 0.25547445255474455,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.ASH.placebo_savings_median_pct": {
+  "value": -1.1130446854985008,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.ASH.qhat_needed_heldout": {
+  "value": 8.352241186148147,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.BAY.n": {
+  "value": 137.0,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.coverage": {
+  "value": 0.5328467153284672,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.wilson_lo": {
+  "value": 0.44954851501741666,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.wilson_hi": {
+  "value": 0.614353123544744,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.coverage_cal": {
+  "value": 0.948905109489051,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.cal_wilson_lo": {
+  "value": 0.8982903379777749,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.cal_wilson_hi": {
+  "value": 0.9750320557050882,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.cal_provboot_lo": {
+  "value": 0.9363957597173145,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.cal_provboot_hi": {
+  "value": 1.0,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.minclaim_median_pct": {
+  "value": 44.599181281453944,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.minclaim_q25_pct": {
+  "value": 29.23409005111023,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.minclaim_q75_pct": {
+  "value": 73.00077089631397,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.minclaim_boot_lo": {
+  "value": 39.28436970491364,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.minclaim_boot_hi": {
+  "value": 51.33023189380518,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.qhat_fixed": {
+  "value": 5.38118,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.BAY.z_abs_median": {
+  "value": 1.71108,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.BAY.false_claim": {
+  "value": 0.27007299270072993,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.BAY.miss_upper_lt0": {
+  "value": 0.19708029197080293,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.BAY.placebo_savings_median_pct": {
+  "value": 1.22698182390786,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.BAY.qhat_needed_heldout": {
+  "value": 7.074098694852531,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.BAY.n": {
+  "value": 137.0,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.coverage": {
+  "value": 0.5620437956204379,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.wilson_lo": {
+  "value": 0.4783964709971479,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.wilson_hi": {
+  "value": 0.6423066240647112,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.coverage_cal": {
+  "value": 0.8759124087591241,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.cal_wilson_lo": {
+  "value": 0.8102549821951033,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.cal_wilson_hi": {
+  "value": 0.921063770238514,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.cal_provboot_lo": {
+  "value": 0.8571428571428571,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.cal_provboot_hi": {
+  "value": 0.9130434782608695,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.minclaim_median_pct": {
+  "value": 35.318289453013705,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.minclaim_q25_pct": {
+  "value": 21.50914869310823,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.minclaim_q75_pct": {
+  "value": 60.11540081716714,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.minclaim_boot_lo": {
+  "value": 30.937174416171693,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.minclaim_boot_hi": {
+  "value": 40.89113292556485,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.qhat_fixed": {
+  "value": 4.812321,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.BAY.z_abs_median": {
+  "value": 1.80634,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.BAY.false_claim": {
+  "value": 0.1897810218978102,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.BAY.miss_upper_lt0": {
+  "value": 0.24817518248175183,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.BAY.placebo_savings_median_pct": {
+  "value": -1.122193469594396,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.BAY.qhat_needed_heldout": {
+  "value": 7.787021522192435,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.NW.n": {
+  "value": 137.0,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.coverage": {
+  "value": 0.5036496350364964,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.wilson_lo": {
+  "value": 0.4209764210729098,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.wilson_hi": {
+  "value": 0.5861237609895525,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.coverage_cal": {
+  "value": 0.927007299270073,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.cal_wilson_lo": {
+  "value": 0.8708499237045375,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.cal_wilson_hi": {
+  "value": 0.9598713776035519,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.cal_provboot_lo": {
+  "value": 0.9045936395759717,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.cal_provboot_hi": {
+  "value": 1.0,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.minclaim_median_pct": {
+  "value": 40.01935922631801,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.minclaim_q25_pct": {
+  "value": 27.37634396821606,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.minclaim_q75_pct": {
+  "value": 62.12410412961441,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.minclaim_boot_lo": {
+  "value": 35.614291711413074,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.minclaim_boot_hi": {
+  "value": 44.085702294300646,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.qhat_fixed": {
+  "value": 5.576575,
+  "label": "confirmatory"
+ },
+ "repl.NR.forward.12.NW.z_abs_median": {
+  "value": 1.94392,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.NW.false_claim": {
+  "value": 0.29927007299270075,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.NW.miss_upper_lt0": {
+  "value": 0.19708029197080293,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.NW.placebo_savings_median_pct": {
+  "value": 1.2769704301738964,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.forward.12.NW.qhat_needed_heldout": {
+  "value": 7.24564191029599,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.NW.n": {
+  "value": 137.0,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.coverage": {
+  "value": 0.5182481751824818,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.wilson_lo": {
+  "value": 0.4352281575411568,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.wilson_hi": {
+  "value": 0.6002727527711548,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.coverage_cal": {
+  "value": 0.8686131386861314,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.cal_wilson_lo": {
+  "value": 0.8018685413862158,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.cal_wilson_hi": {
+  "value": 0.9152498469224769,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.cal_provboot_lo": {
+  "value": 0.8380952380952381,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.cal_provboot_hi": {
+  "value": 0.925,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.minclaim_median_pct": {
+  "value": 33.752497140704065,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.minclaim_q25_pct": {
+  "value": 23.583255494250498,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.minclaim_q75_pct": {
+  "value": 51.7567992569395,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.minclaim_boot_lo": {
+  "value": 29.90330492298575,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.minclaim_boot_hi": {
+  "value": 37.47950560800754,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.qhat_fixed": {
+  "value": 5.181424,
+  "label": "confirmatory"
+ },
+ "repl.NR.reverse.12.NW.z_abs_median": {
+  "value": 1.90297,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.NW.false_claim": {
+  "value": 0.20437956204379562,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.NW.miss_upper_lt0": {
+  "value": 0.2773722627737226,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.NW.placebo_savings_median_pct": {
+  "value": -1.1130446854985008,
+  "label": "prespecified-descriptive"
+ },
+ "repl.NR.reverse.12.NW.qhat_needed_heldout": {
+  "value": 8.393924024953083,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RX.HH.forward.ASH.coverage_cal": {
+  "value": 0.9621951219512195,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RX.HH.reverse.ASH.coverage_cal": {
+  "value": 0.9378048780487804,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RX.HH.forward.BAY.coverage_cal": {
+  "value": 0.9583333333333334,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RX.HH.reverse.BAY.coverage_cal": {
+  "value": 0.9375,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RX.HH.forward.NW.coverage_cal": {
+  "value": 0.975609756097561,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RX.HH.reverse.NW.coverage_cal": {
+  "value": 0.9658536585365853,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RX.NR.forward.ASH.coverage_cal": {
+  "value": 0.9562043795620438,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RX.NR.reverse.ASH.coverage_cal": {
+  "value": 0.8978102189781022,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RX.NR.forward.BAY.coverage_cal": {
+  "value": 0.948905109489051,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RX.NR.reverse.BAY.coverage_cal": {
+  "value": 0.8978102189781022,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RX.NR.forward.NW.coverage_cal": {
+  "value": 0.9635036496350365,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RX.NR.reverse.NW.coverage_cal": {
+  "value": 0.9416058394160584,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RT.HH.2018-2019.ASH.coverage_cal": {
+  "value": 0.9231707317073171,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RT.HH.2018-2019.BAY.coverage_cal": {
+  "value": 1.0,
+  "label": "prespecified-descriptive"
+ },
+ "repl.RT.HH.2018-2019.NW.coverage_cal": {
+  "value": 0.9548780487804878,
+  "label": "prespecified-descriptive"
+ }
+}

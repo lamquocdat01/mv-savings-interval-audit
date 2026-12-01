@@ -1,0 +1,7 @@
+label,method,direction,n,n_city_CT2,coverage,wilson_lo,wilson_hi,qhat_bdg2,coverage_cal_bdg2,cal_wilson_lo,cal_wilson_hi,qhat_needed,z_abs_median
+"descriptive, single city",ASH,forward,116,114,0.46552,0.37731,0.55594,6.71645,0.98276,0.93931,0.99526,5.64111,2.26106
+"descriptive, single city",ASH,reverse,116,114,0.51724,0.42722,0.60616,5.87499,0.96552,0.91468,0.98651,5.69933,1.89259
+"descriptive, single city",BAY,forward,116,114,0.47414,0.38556,0.56437,6.25393,0.98276,0.93931,0.99526,5.34721,2.10918
+"descriptive, single city",BAY,reverse,116,114,0.51724,0.42722,0.60616,5.56900,0.96552,0.91468,0.98651,5.55318,1.83391
+"descriptive, single city",NW,forward,116,114,0.35345,0.27243,0.44386,7.89273,0.97414,0.92671,0.99117,6.81431,2.96870
+"descriptive, single city",NW,reverse,116,114,0.39655,0.31222,0.48751,7.57136,0.96552,0.91468,0.98651,6.16762,2.40997

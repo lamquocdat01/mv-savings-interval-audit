@@ -75,10 +75,22 @@ Every number in the manuscript is printed through a LaTeX macro. `paper_numbers/
 | Leave-one-site-out, NW lags, within-year placebo, variance decomposition, screens, fit strata, UCI pairs, raw vs cleaned | see Table 6 of the paper | `results/post_review_exploratory/*.csv` | `p3c_explore.py` |
 | Per-site coverage (Table 4) | 0–50 % | `paper_numbers/table_sites_posthoc.csv` | `p3_numbers.py` |
 
+## Replication on GoiEner (Spain, 2018–2019; tag `v1.2-replication`)
+A pre-specified replication of H1, H3 and H3b on a second, newer public dataset. It is not part of the manuscript tagged `v1.1-submission`.
+- **Plan:** `prereg/PREREG2_N01.md` (Vietnamese) with `PREREG2_N01.sha256`, `prereg/QHAT_FIXED_GOIENER.csv` and `splits/GOIENER_SPLIT.csv`. These were pushed under tag `prereg2` (commit `9ee716c`) before any held-out province was fitted. The thresholds are copied unchanged from `PREREG_N01.md`.
+- **Data (not redistributed):** GoiEner smart meters data, Zenodo DOI 10.5281/zenodo.7362094, version 1, files `raw.tzst` and `metadata.csv`. MD5 and SHA-256 values are in `results/replication_goiener/goiener_fetch_log.csv`.
+  - The record's licence field states CC BY 4.0, while its description states CC-BY-SA. Derived tables here are therefore released under CC BY-SA 4.0, with attribution to GoiEner and the University of Deusto.
+  - Version 7.1 of the dataset was not used because it omits province information.
+- **Weather:** NOAA GHCN-Daily, one station per province (`goiener_weather_stations.csv`).
+- **Units:** "NR" are non-residential supply points (CNAE ≠ 98), not verified as whole-building meters; "HH" are households. Each population is reported separately.
+- **Run order:** `p6_split.py`, `p6_fetch.py`, `p6_weather.py`, `p6_prep.py`, `p6_counts.py`, `p6_explore.py`, then (after the `prereg2` tag) `p6_heldout.py fit` and `p6_heldout.py analyze`. `p6_eweld.py` (uses `d0_scan.py`) gives a descriptive single-city check on EWELD (Figshare 10.6084/m9.figshare.21893808.v3, CC BY 4.0).
+- **Outputs:** `results/replication_goiener/`: `h_tests_repl.csv`, `numbers_repl.json`, `heldout/` (R-X, R-T, R-C), `explore/`, `eweld/`. These contain only derived, point-level intervals; no raw consumption series.
+
 ## Licence
 - Code: MIT (`LICENSE`).
 - Derived tables from BDG2 (`derived/`, `results/`, `paper_numbers/`, `figure_data/`): CC BY-SA 4.0, with attribution to the BDG2 authors (Miller et al., 2020, *Scientific Data* 7:368).
 - Tables derived from UCI follow CC BY 4.0, with attribution to the dataset.
+- Tables derived from GoiEner (`results/replication_goiener/`, `splits/GOIENER_SPLIT.csv`, `prereg/QHAT_FIXED_GOIENER.csv`): CC BY-SA 4.0. Tables derived from EWELD: CC BY 4.0.
 
 ## Citation
 See `CITATION.cff`.

@@ -1,0 +1,4 @@
+population,method,learn_pair_explore,apply_pair_heldout,n,coverage_nominal,qhat_learn,coverage_cal,wilson_lo,wilson_hi,qhat_needed_heldout
+HH,ASH,2017-2018,2018-2019,820,0.46098,4.36213,0.92317,0.90291,0.93949,5.53835
+HH,BAY,2017-2018,2018-2019,144,0.50694,inf,1.00000,0.97402,1.00000,6.17722
+HH,NW,2017-2018,2018-2019,820,0.47317,5.36207,0.95488,0.93843,0.96709,5.16536
