@@ -75,7 +75,7 @@ Every number in the manuscript is printed through a LaTeX macro. `paper_numbers/
 | Baseline-model sensitivity (calendar model, TOWT) | Table 5 of the paper | `results/post_review_exploratory_r3/model_sens.csv`, `model_sens_by_site.csv`, `model_sens_width.csv` | `p3d_explore.py` |
 | Leave-one-site-out, NW lags, within-year placebo, variance decomposition, screens, fit strata, UCI pairs, raw vs cleaned | see Table 6 of the paper | `results/post_review_exploratory/*.csv` | `p3c_explore.py` |
 | Per-site coverage (Table 4) | 0–50 % | `paper_numbers/table_sites_posthoc.csv` | `p3_numbers.py` |
-| Replication on GoiEner (R-H1, R-H3, R-H3b, R-X, R-T, R-C) and EWELD (Table 7, Fig. 7) | NR 50.4–56.2 %, HH 45.5–50.7 %; R-H3 NR 95.6/86.9 % (not met) | `results/replication_goiener/h_tests_repl.csv`, `numbers_repl.json`, `heldout/`, `eweld/`; `figure_data/fig7_replication.csv` | `p6_heldout.py`, `p6_eweld.py`; macros `p7_numbers.py`, table `p7_tables.py`, figure `p7_fig7.py` |
+| Replication on GoiEner (R-H1, R-H3, R-H3b, R-X, R-T, R-C) and EWELD (Table 9, Fig. 7) | NR 50.4–56.2 %, HH 45.5–50.7 %; R-H3 NR 95.6/86.9 % (not met) | `results/replication_goiener/h_tests_repl.csv`, `numbers_repl.json`, `heldout/`, `eweld/`; `figure_data/fig7_replication.csv` | `p6_heldout.py`, `p6_eweld.py`; macros `p7_numbers.py`, table `p7_tables.py`, figure `p7_fig7.py` |
 
 ## Replication on GoiEner (Spain, 2018–2019; tag `v1.2-replication`)
 A pre-specified replication of H1, H3 and H3b on a second, newer public dataset. It is not part of the manuscript tagged `v1.1-submission`.

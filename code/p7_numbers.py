@@ -71,6 +71,9 @@ def extend7(rows):
         for d in ("forward", "reverse"):
             for kk in ("minclaim_median_pct", "coverage_cal"):
                 v = js[f"repl.{pop}.{d}.12.ASH.{kk}"]["value"]; add(f"repl.{pop}.{d}.12.ASH.{kk}.r0", v * (100 if kk == "coverage_cal" else 1), "confirmatory", "R1/numbers_repl.json (rounded)")
+    lo, hi = rows["r2.loso.all.cov_min"]["value"] * 100, rows["r2.loso.all.cov_max"]["value"] * 100
+    assert round(lo) == round(hi), "LOSO: hai đầu làm tròn khác nhau, phải giữ khoảng"
+    add("r2.loso.all.cov.r0", lo, "exploratory, post-review", "P3/explore_r2/loso.csv (rounded, single value: both ends round equal)")
     rows["repl.prereg2.sha256.a"] = dict(value="509ebd3073f1c8f2ff911172075a70c0", source="prereg/PREREG2_N01.sha256", label="design", printed="509ebd3073f1c8f2ff911172075a70c0")
     rows["repl.prereg2.sha256.b"] = dict(value="16403ddab5cbf3fcd6839b4223d32281", source="prereg/PREREG2_N01.sha256", label="design", printed="16403ddab5cbf3fcd6839b4223d32281")
     rows["repl.prereg2.commit"] = dict(value="9ee716c", source="git (tag prereg2)", label="design", printed="9ee716c")

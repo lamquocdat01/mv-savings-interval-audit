@@ -1628,6 +1628,7 @@ r2.loso.NW.reverse.cov-sitemax,r2.loso.NW.reverse.cov_sitemax,1.0,100.0,P3/explo
 r2.loso.NW.reverse.cov-sitemin,r2.loso.NW.reverse.cov_sitemin,0.83333,83.3,P3/explore_r2/loso.csv,"exploratory, post-review"
 r2.loso.NW.reverse.coverage-cal,r2.loso.NW.reverse.coverage_cal,0.95238,95.2,P3/explore_r2/loso.csv,"exploratory, post-review"
 r2.loso.NW.reverse.minclaim-median-pct,r2.loso.NW.reverse.minclaim_median_pct,23.36024,23.4,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.all.cov.r0,r2.loso.all.cov.r0,94.538,95,"P3/explore_r2/loso.csv (rounded, single value: both ends round equal)","exploratory, post-review"
 r2.loso.all.cov-max,r2.loso.all.cov_max,0.95238,95.2,P3/explore_r2/loso.csv,"exploratory, post-review"
 r2.loso.all.cov-max.r0,r2.loso.all.cov_max.r0,95.238,95,P3/explore_r2/loso.csv (rounded),"exploratory, post-review"
 r2.loso.all.cov-min,r2.loso.all.cov_min,0.94538,94.5,P3/explore_r2/loso.csv,"exploratory, post-review"
