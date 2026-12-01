@@ -24,6 +24,8 @@ The study tests whether savings uncertainty intervals used in measurement and ve
 - SHA-256: `fc357d345b7257851abc4be5e53a395eee5d0e499e3db49e172d25ab3548ed8e`.
 - Hashed: 2026-11-30 21:16:11 (UTC+7), self-recorded, with no third-party timestamp.
 - There were no amendments.
+- The preregistration lists SHA-256 values for `SITE_SPLIT_N01.csv`, `UCI_SPLIT_N01.csv`, `QHAT_FIXED_N01.csv`, `s0_core.py`, `p1_common.py` and `DESIGN_P1_N01.md` (exploration design, Vietnamese). All files are stored byte-for-byte (`.gitattributes`: `* -text`), so these hashes can be checked on a fresh clone or on the raw files at the tag.
+- Tag `v1.0-submission` stored some CSV files with converted line endings; use tag `v1.0.1-submission`, which fixes this without changing any content.
 - The exploration/held-out site split is in `splits/SITE_SPLIT_N01.csv`; the UCI split (hash of customer id) is in `splits/UCI_SPLIT_N01.csv`.
 - The early exploratory step that preceded the split is preregistered separately in `prereg/step0/`.
 
