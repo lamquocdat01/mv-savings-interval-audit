@@ -1,0 +1,27 @@
+{
+ "n_khampha": 197,
+ "n_first_day_2011_01_01": 80,
+ "n_start_after_2011": 116,
+ "n_active_all4": 78,
+ "active_median_ratio_2011_2012": 1.093399085557662,
+ "active_median_ratio_2013_2012": 0.965548838096493,
+ "active_median_ratio_2014_2013": 0.9785373535478512,
+ "active_frac_ratio_2011_2012_lt_0_8": 0.0,
+ "active_frac_ratio_2013_2012_lt_0_8": 0.0,
+ "active_mean_zero_frac_2011": 3.5124692658939236e-05,
+ "active_mean_zero_frac_2012": 0.0,
+ "monthly_ratio_2011_over_2012": [
+  1.113,
+  1.085,
+  1.113,
+  1.258,
+  1.198,
+  1.133,
+  1.131,
+  1.102,
+  1.073,
+  1.132,
+  1.097,
+  1.064
+ ]
+}

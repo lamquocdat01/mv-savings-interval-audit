@@ -1,0 +1,13 @@
+set,direction,method,below_lower,covered,above_upper
+exploration,forward,ASH,0.38940,0.39640,0.21430
+exploration,forward,BAY,0.37680,0.40480,0.21850
+exploration,forward,NW,0.42580,0.31930,0.25490
+exploration,reverse,ASH,0.20870,0.42020,0.37110
+exploration,reverse,BAY,0.19890,0.41180,0.38940
+exploration,reverse,NW,0.23810,0.33330,0.42860
+held-out,forward,ASH,0.30702,0.49123,0.20175
+held-out,forward,BAY,0.30702,0.49123,0.20175
+held-out,forward,NW,0.42982,0.34211,0.22807
+held-out,reverse,ASH,0.20175,0.40351,0.39474
+held-out,reverse,BAY,0.20175,0.38596,0.41228
+held-out,reverse,NW,0.22807,0.31579,0.45614

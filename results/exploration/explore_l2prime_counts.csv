@@ -1,0 +1,11 @@
+# KHÁM PHÁ (P1 N01, 9 site kham_pha) — placebo M&V, không phải kết quả xác nhận
+site_id,kept,valid_days
+Bear,77,1
+Eagle,73,2
+Fox,126,2
+Hog,136,0
+Moose,6,3
+Peacock,35,1
+Rat,254,3
+Robin,22,29
+Wolf,36,0

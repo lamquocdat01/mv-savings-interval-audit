@@ -1,0 +1,1641 @@
+macro_key,json_key,value,printed,source,label
+H.H1.ASH.forward.pass,H.H1.ASH.forward.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H1.ASH.forward.value,H.H1.ASH.forward.value,0.58178,58.2,P2/h_tests.csv,confirmatory
+H.H1.ASH.reverse.pass,H.H1.ASH.reverse.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H1.ASH.reverse.value,H.H1.ASH.reverse.value,0.49529,49.5,P2/h_tests.csv,confirmatory
+H.H1.BAY.forward.pass,H.H1.BAY.forward.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H1.BAY.forward.value,H.H1.BAY.forward.value,0.58178,58.2,P2/h_tests.csv,confirmatory
+H.H1.BAY.reverse.pass,H.H1.BAY.reverse.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H1.BAY.reverse.value,H.H1.BAY.reverse.value,0.47766,47.8,P2/h_tests.csv,confirmatory
+H.H1.NW.forward.pass,H.H1.NW.forward.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H1.NW.forward.value,H.H1.NW.forward.value,0.43306,43.3,P2/h_tests.csv,confirmatory
+H.H1.NW.reverse.pass,H.H1.NW.reverse.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H1.NW.reverse.value,H.H1.NW.reverse.value,0.40593,40.6,P2/h_tests.csv,confirmatory
+H.H2.ASH.forward.ci-hi,H.H2.ASH.forward.ci_hi,0.80558,0.81,P2/h_tests.csv,confirmatory
+H.H2.ASH.forward.ci-lo,H.H2.ASH.forward.ci_lo,-0.12922,$-$0.13,P2/h_tests.csv,confirmatory
+H.H2.ASH.forward.pass,H.H2.ASH.forward.pass,False,no,P2/h_tests.csv,confirmatory
+H.H2.ASH.forward.value,H.H2.ASH.forward.value,0.33818,0.34,P2/h_tests.csv,confirmatory
+H.H2.ASH.reverse.ci-hi,H.H2.ASH.reverse.ci_hi,1.98426,1.98,P2/h_tests.csv,confirmatory
+H.H2.ASH.reverse.ci-lo,H.H2.ASH.reverse.ci_lo,0.19318,0.19,P2/h_tests.csv,confirmatory
+H.H2.ASH.reverse.pass,H.H2.ASH.reverse.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H2.ASH.reverse.value,H.H2.ASH.reverse.value,1.08872,1.09,P2/h_tests.csv,confirmatory
+H.H2.BAY.forward.ci-hi,H.H2.BAY.forward.ci_hi,0.80558,0.81,P2/h_tests.csv,confirmatory
+H.H2.BAY.forward.ci-lo,H.H2.BAY.forward.ci_lo,-0.12922,$-$0.13,P2/h_tests.csv,confirmatory
+H.H2.BAY.forward.pass,H.H2.BAY.forward.pass,False,no,P2/h_tests.csv,confirmatory
+H.H2.BAY.forward.value,H.H2.BAY.forward.value,0.33818,0.34,P2/h_tests.csv,confirmatory
+H.H2.BAY.reverse.ci-hi,H.H2.BAY.reverse.ci_hi,1.81039,1.81,P2/h_tests.csv,confirmatory
+H.H2.BAY.reverse.ci-lo,H.H2.BAY.reverse.ci_lo,0.08468,0.08,P2/h_tests.csv,confirmatory
+H.H2.BAY.reverse.pass,H.H2.BAY.reverse.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H2.BAY.reverse.value,H.H2.BAY.reverse.value,0.94753,0.95,P2/h_tests.csv,confirmatory
+H.H2.NW.forward.ci-hi,H.H2.NW.forward.ci_hi,0.63814,0.64,P2/h_tests.csv,confirmatory
+H.H2.NW.forward.ci-lo,H.H2.NW.forward.ci_lo,-0.1702,$-$0.17,P2/h_tests.csv,confirmatory
+H.H2.NW.forward.pass,H.H2.NW.forward.pass,False,no,P2/h_tests.csv,confirmatory
+H.H2.NW.forward.value,H.H2.NW.forward.value,0.23397,0.23,P2/h_tests.csv,confirmatory
+H.H2.NW.reverse.ci-hi,H.H2.NW.reverse.ci_hi,1.44775,1.45,P2/h_tests.csv,confirmatory
+H.H2.NW.reverse.ci-lo,H.H2.NW.reverse.ci_lo,-0.13621,$-$0.14,P2/h_tests.csv,confirmatory
+H.H2.NW.reverse.pass,H.H2.NW.reverse.pass,False,no,P2/h_tests.csv,confirmatory
+H.H2.NW.reverse.value,H.H2.NW.reverse.value,0.65577,0.66,P2/h_tests.csv,confirmatory
+H.H3.ASH.forward.ci-hi,H.H3.ASH.forward.ci_hi,0.99101,99.1,P2/h_tests.csv,confirmatory
+H.H3.ASH.forward.ci-lo,H.H3.ASH.forward.ci_lo,0.92548,92.5,P2/h_tests.csv,confirmatory
+H.H3.ASH.forward.pass,H.H3.ASH.forward.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H3.ASH.forward.value,H.H3.ASH.forward.value,0.97368,97.4,P2/h_tests.csv,confirmatory
+H.H3.ASH.reverse.ci-hi,H.H3.ASH.reverse.ci_hi,0.96401,96.4,P2/h_tests.csv,confirmatory
+H.H3.ASH.reverse.ci-lo,H.H3.ASH.reverse.ci_lo,0.86761,86.8,P2/h_tests.csv,confirmatory
+H.H3.ASH.reverse.pass,H.H3.ASH.reverse.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H3.ASH.reverse.value,H.H3.ASH.reverse.value,0.92982,93.0,P2/h_tests.csv,confirmatory
+H.H3.BAY.forward.ci-hi,H.H3.BAY.forward.ci_hi,0.99101,99.1,P2/h_tests.csv,confirmatory
+H.H3.BAY.forward.ci-lo,H.H3.BAY.forward.ci_lo,0.92548,92.5,P2/h_tests.csv,confirmatory
+H.H3.BAY.forward.pass,H.H3.BAY.forward.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H3.BAY.forward.value,H.H3.BAY.forward.value,0.97368,97.4,P2/h_tests.csv,confirmatory
+H.H3.BAY.reverse.ci-hi,H.H3.BAY.reverse.ci_hi,0.95791,95.8,P2/h_tests.csv,confirmatory
+H.H3.BAY.reverse.ci-lo,H.H3.BAY.reverse.ci_lo,0.85674,85.7,P2/h_tests.csv,confirmatory
+H.H3.BAY.reverse.pass,H.H3.BAY.reverse.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H3.BAY.reverse.value,H.H3.BAY.reverse.value,0.92105,92.1,P2/h_tests.csv,confirmatory
+H.H3.NW.forward.ci-hi,H.H3.NW.forward.ci_hi,0.97566,97.6,P2/h_tests.csv,confirmatory
+H.H3.NW.forward.ci-lo,H.H3.NW.forward.ci_lo,0.88991,89.0,P2/h_tests.csv,confirmatory
+H.H3.NW.forward.pass,H.H3.NW.forward.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H3.NW.forward.value,H.H3.NW.forward.value,0.94737,94.7,P2/h_tests.csv,confirmatory
+H.H3.NW.reverse.ci-hi,H.H3.NW.reverse.ci_hi,0.96401,96.4,P2/h_tests.csv,confirmatory
+H.H3.NW.reverse.ci-lo,H.H3.NW.reverse.ci_lo,0.86761,86.8,P2/h_tests.csv,confirmatory
+H.H3.NW.reverse.pass,H.H3.NW.reverse.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H3.NW.reverse.value,H.H3.NW.reverse.value,0.92982,93.0,P2/h_tests.csv,confirmatory
+H.H3b.ASH.forward.ci-hi,H.H3b.ASH.forward.ci_hi,30.49376,30.5,P2/h_tests.csv,confirmatory
+H.H3b.ASH.forward.ci-lo,H.H3b.ASH.forward.ci_lo,23.83532,23.8,P2/h_tests.csv,confirmatory
+H.H3b.ASH.forward.pass,H.H3b.ASH.forward.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H3b.ASH.forward.value,H.H3b.ASH.forward.value,26.48934,26.5,P2/h_tests.csv,confirmatory
+H.H3b.ASH.reverse.ci-hi,H.H3b.ASH.reverse.ci_hi,22.51591,22.5,P2/h_tests.csv,confirmatory
+H.H3b.ASH.reverse.ci-lo,H.H3b.ASH.reverse.ci_lo,16.99731,17.0,P2/h_tests.csv,confirmatory
+H.H3b.ASH.reverse.pass,H.H3b.ASH.reverse.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H3b.ASH.reverse.value,H.H3b.ASH.reverse.value,19.75,19.8,P2/h_tests.csv,confirmatory
+H.H3b.BAY.forward.ci-hi,H.H3b.BAY.forward.ci_hi,30.12531,30.1,P2/h_tests.csv,confirmatory
+H.H3b.BAY.forward.ci-lo,H.H3b.BAY.forward.ci_lo,22.90099,22.9,P2/h_tests.csv,confirmatory
+H.H3b.BAY.forward.pass,H.H3b.BAY.forward.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H3b.BAY.forward.value,H.H3b.BAY.forward.value,25.62788,25.6,P2/h_tests.csv,confirmatory
+H.H3b.BAY.reverse.ci-hi,H.H3b.BAY.reverse.ci_hi,21.3439,21.3,P2/h_tests.csv,confirmatory
+H.H3b.BAY.reverse.ci-lo,H.H3b.BAY.reverse.ci_lo,16.01503,16.0,P2/h_tests.csv,confirmatory
+H.H3b.BAY.reverse.pass,H.H3b.BAY.reverse.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H3b.BAY.reverse.value,H.H3b.BAY.reverse.value,18.28249,18.3,P2/h_tests.csv,confirmatory
+H.H3b.NW.forward.ci-hi,H.H3b.NW.forward.ci_hi,24.94036,24.9,P2/h_tests.csv,confirmatory
+H.H3b.NW.forward.ci-lo,H.H3b.NW.forward.ci_lo,19.17513,19.2,P2/h_tests.csv,confirmatory
+H.H3b.NW.forward.pass,H.H3b.NW.forward.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H3b.NW.forward.value,H.H3b.NW.forward.value,21.30228,21.3,P2/h_tests.csv,confirmatory
+H.H3b.NW.reverse.ci-hi,H.H3b.NW.reverse.ci_hi,21.95553,22.0,P2/h_tests.csv,confirmatory
+H.H3b.NW.reverse.ci-lo,H.H3b.NW.reverse.ci_lo,17.26858,17.3,P2/h_tests.csv,confirmatory
+H.H3b.NW.reverse.pass,H.H3b.NW.reverse.pass,True,yes,P2/h_tests.csv,confirmatory
+H.H3b.NW.reverse.value,H.H3b.NW.reverse.value,19.76808,19.8,P2/h_tests.csv,confirmatory
+bdg2.meters.total.n,bdg2.meters.total.n,1578,1578,P0/SITE_SPLIT_N01.csv,design
+bdg2.sites.explore.n,bdg2.sites.explore.n,9,9,P0/SITE_SPLIT_N01.csv,design
+bdg2.sites.total.n,bdg2.sites.total.n,19,19,P0/SITE_SPLIT_N01.csv,design
+ex.forward.cal-hi.r0,ex.forward.cal-hi.r0,36.48934,36,"P2/coverage_holdout.csv (width_median_pct/2, minclaim_median_pct; 10 % assumed)",derived (worked example)
+ex.forward.cal-lo.r0,ex.forward.cal-lo.r0,-16.48934,$-$16,"P2/coverage_holdout.csv (width_median_pct/2, minclaim_median_pct; 10 % assumed)",derived (worked example)
+ex.forward.half-nominal.r0,ex.forward.half-nominal.r0,3.943955,4,"P2/coverage_holdout.csv (width_median_pct/2, minclaim_median_pct; 10 % assumed)",derived (worked example)
+ex.forward.nominal-hi.r0,ex.forward.nominal-hi.r0,13.943954999999999,14,"P2/coverage_holdout.csv (width_median_pct/2, minclaim_median_pct; 10 % assumed)",derived (worked example)
+ex.forward.nominal-lo.r0,ex.forward.nominal-lo.r0,6.056045,6,"P2/coverage_holdout.csv (width_median_pct/2, minclaim_median_pct; 10 % assumed)",derived (worked example)
+ex.forward.pf20-hi.r0,ex.forward.pf20-hi.r0,20.615940000000002,21,P2/sub_portfolio.csv (10 % assumed),derived (worked example)
+ex.forward.pf20-lo.r0,ex.forward.pf20-lo.r0,-0.6159400000000002,$-$1,P2/sub_portfolio.csv (10 % assumed),derived (worked example)
+ex.reverse.cal-hi.r0,ex.reverse.cal-hi.r0,29.75,30,"P2/coverage_holdout.csv (width_median_pct/2, minclaim_median_pct; 10 % assumed)",derived (worked example)
+ex.reverse.cal-lo.r0,ex.reverse.cal-lo.r0,-9.75,$-$10,"P2/coverage_holdout.csv (width_median_pct/2, minclaim_median_pct; 10 % assumed)",derived (worked example)
+ex.reverse.half-nominal.r0,ex.reverse.half-nominal.r0,3.36171,3,"P2/coverage_holdout.csv (width_median_pct/2, minclaim_median_pct; 10 % assumed)",derived (worked example)
+ex.reverse.nominal-hi.r0,ex.reverse.nominal-hi.r0,13.36171,13,"P2/coverage_holdout.csv (width_median_pct/2, minclaim_median_pct; 10 % assumed)",derived (worked example)
+ex.reverse.nominal-lo.r0,ex.reverse.nominal-lo.r0,6.63829,7,"P2/coverage_holdout.csv (width_median_pct/2, minclaim_median_pct; 10 % assumed)",derived (worked example)
+ex.reverse.pf20-hi.r0,ex.reverse.pf20-hi.r0,16.46736,16,P2/sub_portfolio.csv (10 % assumed),derived (worked example)
+ex.reverse.pf20-lo.r0,ex.reverse.pf20-lo.r0,3.53264,4,P2/sub_portfolio.csv (10 % assumed),derived (worked example)
+ex.savings.assumed.r0,ex.savings.assumed.r0,10.0,10,assumption of the worked example,derived (worked example)
+explore.K30.forward.ASH.coverage,explore.K30.forward.ASH.coverage,0.40882,40.9,P2/explore_screen.csv,exploratory
+explore.K30.forward.ASH.minclaim-median-pct,explore.K30.forward.ASH.minclaim_median_pct,20.54908,20.5,P2/explore_screen.csv,exploratory
+explore.K30.forward.ASH.n-dropped,explore.K30.forward.ASH.n_dropped,34,34,P2/explore_screen.csv,exploratory
+explore.K30.reverse.ASH.coverage,explore.K30.reverse.ASH.coverage,0.44296,44.3,P2/explore_screen.csv,exploratory
+explore.K30.reverse.ASH.minclaim-median-pct,explore.K30.reverse.ASH.minclaim_median_pct,19.30275,19.3,P2/explore_screen.csv,exploratory
+explore.K30.reverse.ASH.n-dropped,explore.K30.reverse.ASH.n_dropped,39,39,P2/explore_screen.csv,exploratory
+explore.K50.forward.ASH.coverage,explore.K50.forward.ASH.coverage,0.40343,40.3,P2/explore_screen.csv,exploratory
+explore.K50.forward.ASH.minclaim-median-pct,explore.K50.forward.ASH.minclaim_median_pct,22.18849,22.2,P2/explore_screen.csv,exploratory
+explore.K50.forward.ASH.n-dropped,explore.K50.forward.ASH.n_dropped,15,15,P2/explore_screen.csv,exploratory
+explore.K50.reverse.ASH.coverage,explore.K50.reverse.ASH.coverage,0.43165,43.2,P2/explore_screen.csv,exploratory
+explore.K50.reverse.ASH.minclaim-median-pct,explore.K50.reverse.ASH.minclaim_median_pct,20.55058,20.6,P2/explore_screen.csv,exploratory
+explore.K50.reverse.ASH.n-dropped,explore.K50.reverse.ASH.n_dropped,19,19,P2/explore_screen.csv,exploratory
+explore.filter.candidates,explore.filter.candidates,806,806,P1/g1_filter_counts.csv,exploratory
+explore.filter.kept,explore.filter.kept,714,714,P1/g1_filter_counts.csv,exploratory
+explore.forward.12.ASH.common-shift-kwh-pct,explore.forward.12.ASH.common_shift_kwh_pct,2.97436,3.0,P2/explore_screen.csv,exploratory
+explore.forward.12.ASH.common-shift-median-pct,explore.forward.12.ASH.common_shift_median_pct,1.96317,2.0,P2/explore_screen.csv,exploratory
+explore.forward.12.ASH.coverage,explore.forward.12.ASH.coverage,0.39636,39.6,P2/explore_screen.csv,exploratory
+explore.forward.12.ASH.false-claim,explore.forward.12.ASH.false_claim,0.38936,38.9,P2/explore_screen.csv,exploratory
+explore.forward.12.ASH.minclaim-median-pct,explore.forward.12.ASH.minclaim_median_pct,25.79078,25.8,P2/explore_screen.csv,exploratory
+explore.forward.12.ASH.miss-upper-lt0,explore.forward.12.ASH.miss_upper_lt0,0.2143,21.4,P1/g1_coverage.csv,exploratory
+explore.forward.12.ASH.n,explore.forward.12.ASH.n,714,714,P2/explore_screen.csv,exploratory
+explore.forward.12.ASH.qhat-S1,explore.forward.12.ASH.qhat_S1,6.71645,6.72,P2/explore_screen.csv,exploratory
+explore.forward.12.ASH.wilson-hi,explore.forward.12.ASH.wilson_hi,0.4327,43.3,P2/explore_screen.csv,exploratory
+explore.forward.12.ASH.wilson-lo,explore.forward.12.ASH.wilson_lo,0.36113,36.1,P2/explore_screen.csv,exploratory
+explore.forward.12.BAY.common-shift-kwh-pct,explore.forward.12.BAY.common_shift_kwh_pct,2.84709,2.8,P2/explore_screen.csv,exploratory
+explore.forward.12.BAY.common-shift-median-pct,explore.forward.12.BAY.common_shift_median_pct,1.78777,1.8,P2/explore_screen.csv,exploratory
+explore.forward.12.BAY.coverage,explore.forward.12.BAY.coverage,0.40476,40.5,P2/explore_screen.csv,exploratory
+explore.forward.12.BAY.false-claim,explore.forward.12.BAY.false_claim,0.37675,37.7,P2/explore_screen.csv,exploratory
+explore.forward.12.BAY.minclaim-median-pct,explore.forward.12.BAY.minclaim_median_pct,24.92521,24.9,P2/explore_screen.csv,exploratory
+explore.forward.12.BAY.miss-upper-lt0,explore.forward.12.BAY.miss_upper_lt0,0.2185,21.9,P1/g1_coverage.csv,exploratory
+explore.forward.12.BAY.n,explore.forward.12.BAY.n,714,714,P2/explore_screen.csv,exploratory
+explore.forward.12.BAY.qhat-S1,explore.forward.12.BAY.qhat_S1,6.25393,6.25,P2/explore_screen.csv,exploratory
+explore.forward.12.BAY.wilson-hi,explore.forward.12.BAY.wilson_hi,0.44118,44.1,P2/explore_screen.csv,exploratory
+explore.forward.12.BAY.wilson-lo,explore.forward.12.BAY.wilson_lo,0.36936,36.9,P2/explore_screen.csv,exploratory
+explore.forward.12.NW.common-shift-kwh-pct,explore.forward.12.NW.common_shift_kwh_pct,2.97436,3.0,P2/explore_screen.csv,exploratory
+explore.forward.12.NW.common-shift-median-pct,explore.forward.12.NW.common_shift_median_pct,1.96317,2.0,P2/explore_screen.csv,exploratory
+explore.forward.12.NW.coverage,explore.forward.12.NW.coverage,0.31933,31.9,P2/explore_screen.csv,exploratory
+explore.forward.12.NW.false-claim,explore.forward.12.NW.false_claim,0.42577,42.6,P2/explore_screen.csv,exploratory
+explore.forward.12.NW.minclaim-median-pct,explore.forward.12.NW.minclaim_median_pct,25.30346,25.3,P2/explore_screen.csv,exploratory
+explore.forward.12.NW.miss-upper-lt0,explore.forward.12.NW.miss_upper_lt0,0.2549,25.5,P1/g1_coverage.csv,exploratory
+explore.forward.12.NW.n,explore.forward.12.NW.n,714,714,P2/explore_screen.csv,exploratory
+explore.forward.12.NW.qhat-S1,explore.forward.12.NW.qhat_S1,7.89273,7.89,P2/explore_screen.csv,exploratory
+explore.forward.12.NW.wilson-hi,explore.forward.12.NW.wilson_hi,0.35441,35.4,P2/explore_screen.csv,exploratory
+explore.forward.12.NW.wilson-lo,explore.forward.12.NW.wilson_lo,0.28618,28.6,P2/explore_screen.csv,exploratory
+explore.forward.12.OLS-ref.common-shift-kwh-pct,explore.forward.12.OLS_ref.common_shift_kwh_pct,2.97436,3.0,P2/explore_screen.csv,exploratory
+explore.forward.12.OLS-ref.common-shift-median-pct,explore.forward.12.OLS_ref.common_shift_median_pct,1.96317,2.0,P2/explore_screen.csv,exploratory
+explore.forward.12.OLS-ref.coverage,explore.forward.12.OLS_ref.coverage,0.18627,18.6,P2/explore_screen.csv,exploratory
+explore.forward.12.OLS-ref.false-claim,explore.forward.12.OLS_ref.false_claim,0.5084,50.8,P2/explore_screen.csv,exploratory
+explore.forward.12.OLS-ref.minclaim-median-pct,explore.forward.12.OLS_ref.minclaim_median_pct,25.46515,25.5,P2/explore_screen.csv,exploratory
+explore.forward.12.OLS-ref.miss-upper-lt0,explore.forward.12.OLS_ref.miss_upper_lt0,0.3053,30.5,P1/g1_coverage.csv,exploratory
+explore.forward.12.OLS-ref.n,explore.forward.12.OLS_ref.n,714,714,P2/explore_screen.csv,exploratory
+explore.forward.12.OLS-ref.qhat-S1,explore.forward.12.OLS_ref.qhat_S1,13.7668,13.77,P2/explore_screen.csv,exploratory
+explore.forward.12.OLS-ref.wilson-hi,explore.forward.12.OLS_ref.wilson_hi,0.21648,21.6,P2/explore_screen.csv,exploratory
+explore.forward.12.OLS-ref.wilson-lo,explore.forward.12.OLS_ref.wilson_lo,0.15942,15.9,P2/explore_screen.csv,exploratory
+explore.forward.3.ASH.common-shift-kwh-pct,explore.forward.3.ASH.common_shift_kwh_pct,0.224,0.2,P2/explore_screen.csv,exploratory
+explore.forward.3.ASH.common-shift-median-pct,explore.forward.3.ASH.common_shift_median_pct,-0.00249,$-$0.0,P2/explore_screen.csv,exploratory
+explore.forward.3.ASH.coverage,explore.forward.3.ASH.coverage,0.68207,68.2,P2/explore_screen.csv,exploratory
+explore.forward.3.ASH.false-claim,explore.forward.3.ASH.false_claim,0.15126,15.1,P2/explore_screen.csv,exploratory
+explore.forward.3.ASH.minclaim-median-pct,explore.forward.3.ASH.minclaim_median_pct,18.60533,18.6,P2/explore_screen.csv,exploratory
+explore.forward.3.ASH.n,explore.forward.3.ASH.n,714,714,P2/explore_screen.csv,exploratory
+explore.forward.3.ASH.qhat-S1,explore.forward.3.ASH.qhat_S1,2.4754,2.48,P2/explore_screen.csv,exploratory
+explore.forward.3.ASH.wilson-hi,explore.forward.3.ASH.wilson_hi,0.71518,71.5,P2/explore_screen.csv,exploratory
+explore.forward.3.ASH.wilson-lo,explore.forward.3.ASH.wilson_lo,0.64702,64.7,P2/explore_screen.csv,exploratory
+explore.forward.3.BAY.common-shift-kwh-pct,explore.forward.3.BAY.common_shift_kwh_pct,0.33539,0.3,P2/explore_screen.csv,exploratory
+explore.forward.3.BAY.common-shift-median-pct,explore.forward.3.BAY.common_shift_median_pct,-0.25381,$-$0.3,P2/explore_screen.csv,exploratory
+explore.forward.3.BAY.coverage,explore.forward.3.BAY.coverage,0.61765,61.8,P2/explore_screen.csv,exploratory
+explore.forward.3.BAY.false-claim,explore.forward.3.BAY.false_claim,0.19328,19.3,P2/explore_screen.csv,exploratory
+explore.forward.3.BAY.minclaim-median-pct,explore.forward.3.BAY.minclaim_median_pct,21.2596,21.3,P2/explore_screen.csv,exploratory
+explore.forward.3.BAY.n,explore.forward.3.BAY.n,714,714,P2/explore_screen.csv,exploratory
+explore.forward.3.BAY.qhat-S1,explore.forward.3.BAY.qhat_S1,3.19142,3.19,P2/explore_screen.csv,exploratory
+explore.forward.3.BAY.wilson-hi,explore.forward.3.BAY.wilson_hi,0.65257,65.3,P2/explore_screen.csv,exploratory
+explore.forward.3.BAY.wilson-lo,explore.forward.3.BAY.wilson_lo,0.58146,58.1,P2/explore_screen.csv,exploratory
+explore.forward.3.NW.common-shift-kwh-pct,explore.forward.3.NW.common_shift_kwh_pct,0.224,0.2,P2/explore_screen.csv,exploratory
+explore.forward.3.NW.common-shift-median-pct,explore.forward.3.NW.common_shift_median_pct,-0.00249,$-$0.0,P2/explore_screen.csv,exploratory
+explore.forward.3.NW.coverage,explore.forward.3.NW.coverage,0.54762,54.8,P2/explore_screen.csv,exploratory
+explore.forward.3.NW.false-claim,explore.forward.3.NW.false_claim,0.22269,22.3,P2/explore_screen.csv,exploratory
+explore.forward.3.NW.minclaim-median-pct,explore.forward.3.NW.minclaim_median_pct,19.5539,19.6,P2/explore_screen.csv,exploratory
+explore.forward.3.NW.n,explore.forward.3.NW.n,714,714,P2/explore_screen.csv,exploratory
+explore.forward.3.NW.qhat-S1,explore.forward.3.NW.qhat_S1,3.52447,3.52,P2/explore_screen.csv,exploratory
+explore.forward.3.NW.wilson-hi,explore.forward.3.NW.wilson_hi,0.58378,58.4,P2/explore_screen.csv,exploratory
+explore.forward.3.NW.wilson-lo,explore.forward.3.NW.wilson_lo,0.51095,51.1,P2/explore_screen.csv,exploratory
+explore.forward.3.OLS-ref.common-shift-kwh-pct,explore.forward.3.OLS_ref.common_shift_kwh_pct,0.224,0.2,P2/explore_screen.csv,exploratory
+explore.forward.3.OLS-ref.common-shift-median-pct,explore.forward.3.OLS_ref.common_shift_median_pct,-0.00249,$-$0.0,P2/explore_screen.csv,exploratory
+explore.forward.3.OLS-ref.coverage,explore.forward.3.OLS_ref.coverage,0.36555,36.6,P2/explore_screen.csv,exploratory
+explore.forward.3.OLS-ref.false-claim,explore.forward.3.OLS_ref.false_claim,0.31092,31.1,P2/explore_screen.csv,exploratory
+explore.forward.3.OLS-ref.minclaim-median-pct,explore.forward.3.OLS_ref.minclaim_median_pct,21.00186,21.0,P2/explore_screen.csv,exploratory
+explore.forward.3.OLS-ref.n,explore.forward.3.OLS_ref.n,714,714,P2/explore_screen.csv,exploratory
+explore.forward.3.OLS-ref.qhat-S1,explore.forward.3.OLS_ref.qhat_S1,6.56168,6.56,P2/explore_screen.csv,exploratory
+explore.forward.3.OLS-ref.wilson-hi,explore.forward.3.OLS_ref.wilson_hi,0.4015,40.2,P2/explore_screen.csv,exploratory
+explore.forward.3.OLS-ref.wilson-lo,explore.forward.3.OLS_ref.wilson_lo,0.33103,33.1,P2/explore_screen.csv,exploratory
+explore.forward.6.ASH.common-shift-kwh-pct,explore.forward.6.ASH.common_shift_kwh_pct,2.20824,2.2,P2/explore_screen.csv,exploratory
+explore.forward.6.ASH.common-shift-median-pct,explore.forward.6.ASH.common_shift_median_pct,1.60079,1.6,P2/explore_screen.csv,exploratory
+explore.forward.6.ASH.coverage,explore.forward.6.ASH.coverage,0.55742,55.7,P2/explore_screen.csv,exploratory
+explore.forward.6.ASH.false-claim,explore.forward.6.ASH.false_claim,0.28011,28.0,P2/explore_screen.csv,exploratory
+explore.forward.6.ASH.minclaim-median-pct,explore.forward.6.ASH.minclaim_median_pct,20.26834,20.3,P2/explore_screen.csv,exploratory
+explore.forward.6.ASH.n,explore.forward.6.ASH.n,714,714,P2/explore_screen.csv,exploratory
+explore.forward.6.ASH.qhat-S1,explore.forward.6.ASH.qhat_S1,3.73011,3.73,P2/explore_screen.csv,exploratory
+explore.forward.6.ASH.wilson-hi,explore.forward.6.ASH.wilson_hi,0.59345,59.3,P2/explore_screen.csv,exploratory
+explore.forward.6.ASH.wilson-lo,explore.forward.6.ASH.wilson_lo,0.52078,52.1,P2/explore_screen.csv,exploratory
+explore.forward.6.BAY.common-shift-kwh-pct,explore.forward.6.BAY.common_shift_kwh_pct,2.26551,2.3,P2/explore_screen.csv,exploratory
+explore.forward.6.BAY.common-shift-median-pct,explore.forward.6.BAY.common_shift_median_pct,1.58385,1.6,P2/explore_screen.csv,exploratory
+explore.forward.6.BAY.coverage,explore.forward.6.BAY.coverage,0.5014,50.1,P2/explore_screen.csv,exploratory
+explore.forward.6.BAY.false-claim,explore.forward.6.BAY.false_claim,0.31232,31.2,P2/explore_screen.csv,exploratory
+explore.forward.6.BAY.minclaim-median-pct,explore.forward.6.BAY.minclaim_median_pct,19.29661,19.3,P2/explore_screen.csv,exploratory
+explore.forward.6.BAY.n,explore.forward.6.BAY.n,714,714,P2/explore_screen.csv,exploratory
+explore.forward.6.BAY.qhat-S1,explore.forward.6.BAY.qhat_S1,3.87381,3.87,P2/explore_screen.csv,exploratory
+explore.forward.6.BAY.wilson-hi,explore.forward.6.BAY.wilson_hi,0.53797,53.8,P2/explore_screen.csv,exploratory
+explore.forward.6.BAY.wilson-lo,explore.forward.6.BAY.wilson_lo,0.46482,46.5,P2/explore_screen.csv,exploratory
+explore.forward.6.NW.common-shift-kwh-pct,explore.forward.6.NW.common_shift_kwh_pct,2.20824,2.2,P2/explore_screen.csv,exploratory
+explore.forward.6.NW.common-shift-median-pct,explore.forward.6.NW.common_shift_median_pct,1.60079,1.6,P2/explore_screen.csv,exploratory
+explore.forward.6.NW.coverage,explore.forward.6.NW.coverage,0.40896,40.9,P2/explore_screen.csv,exploratory
+explore.forward.6.NW.false-claim,explore.forward.6.NW.false_claim,0.37815,37.8,P2/explore_screen.csv,exploratory
+explore.forward.6.NW.minclaim-median-pct,explore.forward.6.NW.minclaim_median_pct,20.28568,20.3,P2/explore_screen.csv,exploratory
+explore.forward.6.NW.n,explore.forward.6.NW.n,714,714,P2/explore_screen.csv,exploratory
+explore.forward.6.NW.qhat-S1,explore.forward.6.NW.qhat_S1,5.01276,5.01,P2/explore_screen.csv,exploratory
+explore.forward.6.NW.wilson-hi,explore.forward.6.NW.wilson_hi,0.44542,44.5,P2/explore_screen.csv,exploratory
+explore.forward.6.NW.wilson-lo,explore.forward.6.NW.wilson_lo,0.37348,37.3,P2/explore_screen.csv,exploratory
+explore.forward.6.OLS-ref.common-shift-kwh-pct,explore.forward.6.OLS_ref.common_shift_kwh_pct,2.20824,2.2,P2/explore_screen.csv,exploratory
+explore.forward.6.OLS-ref.common-shift-median-pct,explore.forward.6.OLS_ref.common_shift_median_pct,1.60079,1.6,P2/explore_screen.csv,exploratory
+explore.forward.6.OLS-ref.coverage,explore.forward.6.OLS_ref.coverage,0.2577,25.8,P2/explore_screen.csv,exploratory
+explore.forward.6.OLS-ref.false-claim,explore.forward.6.OLS_ref.false_claim,0.46639,46.6,P2/explore_screen.csv,exploratory
+explore.forward.6.OLS-ref.minclaim-median-pct,explore.forward.6.OLS_ref.minclaim_median_pct,20.7525,20.8,P2/explore_screen.csv,exploratory
+explore.forward.6.OLS-ref.n,explore.forward.6.OLS_ref.n,714,714,P2/explore_screen.csv,exploratory
+explore.forward.6.OLS-ref.qhat-S1,explore.forward.6.OLS_ref.qhat_S1,8.89605,8.90,P2/explore_screen.csv,exploratory
+explore.forward.6.OLS-ref.wilson-hi,explore.forward.6.OLS_ref.wilson_hi,0.29102,29.1,P2/explore_screen.csv,exploratory
+explore.forward.6.OLS-ref.wilson-lo,explore.forward.6.OLS_ref.wilson_lo,0.22698,22.7,P2/explore_screen.csv,exploratory
+explore.g1.maxcov.coverage,explore.g1.maxcov.coverage,0.4202,42.0,P1/g1_coverage.csv,exploratory
+explore.g1.mincov.coverage,explore.g1.mincov.coverage,0.3153,31.5,P1/g1_coverage.csv,exploratory
+explore.reverse.12.ASH.common-shift-kwh-pct,explore.reverse.12.ASH.common_shift_kwh_pct,-3.06932,$-$3.1,P2/explore_screen.csv,exploratory
+explore.reverse.12.ASH.common-shift-median-pct,explore.reverse.12.ASH.common_shift_median_pct,-1.91513,$-$1.9,P2/explore_screen.csv,exploratory
+explore.reverse.12.ASH.coverage,explore.reverse.12.ASH.coverage,0.42017,42.0,P2/explore_screen.csv,exploratory
+explore.reverse.12.ASH.false-claim,explore.reverse.12.ASH.false_claim,0.20868,20.9,P2/explore_screen.csv,exploratory
+explore.reverse.12.ASH.minclaim-median-pct,explore.reverse.12.ASH.minclaim_median_pct,22.65925,22.7,P2/explore_screen.csv,exploratory
+explore.reverse.12.ASH.miss-upper-lt0,explore.reverse.12.ASH.miss_upper_lt0,0.3711,37.1,P1/g1_coverage.csv,exploratory
+explore.reverse.12.ASH.n,explore.reverse.12.ASH.n,714,714,P2/explore_screen.csv,exploratory
+explore.reverse.12.ASH.qhat-S1,explore.reverse.12.ASH.qhat_S1,5.87499,5.87,P2/explore_screen.csv,exploratory
+explore.reverse.12.ASH.wilson-hi,explore.reverse.12.ASH.wilson_hi,0.45671,45.7,P2/explore_screen.csv,exploratory
+explore.reverse.12.ASH.wilson-lo,explore.reverse.12.ASH.wilson_lo,0.38449,38.4,P2/explore_screen.csv,exploratory
+explore.reverse.12.BAY.common-shift-kwh-pct,explore.reverse.12.BAY.common_shift_kwh_pct,-3.15764,$-$3.2,P2/explore_screen.csv,exploratory
+explore.reverse.12.BAY.common-shift-median-pct,explore.reverse.12.BAY.common_shift_median_pct,-2.15987,$-$2.2,P2/explore_screen.csv,exploratory
+explore.reverse.12.BAY.coverage,explore.reverse.12.BAY.coverage,0.41176,41.2,P2/explore_screen.csv,exploratory
+explore.reverse.12.BAY.false-claim,explore.reverse.12.BAY.false_claim,0.19888,19.9,P2/explore_screen.csv,exploratory
+explore.reverse.12.BAY.minclaim-median-pct,explore.reverse.12.BAY.minclaim_median_pct,22.64527,22.6,P2/explore_screen.csv,exploratory
+explore.reverse.12.BAY.miss-upper-lt0,explore.reverse.12.BAY.miss_upper_lt0,0.3894,38.9,P1/g1_coverage.csv,exploratory
+explore.reverse.12.BAY.n,explore.reverse.12.BAY.n,714,714,P2/explore_screen.csv,exploratory
+explore.reverse.12.BAY.qhat-S1,explore.reverse.12.BAY.qhat_S1,5.569,5.57,P2/explore_screen.csv,exploratory
+explore.reverse.12.BAY.wilson-hi,explore.reverse.12.BAY.wilson_hi,0.44824,44.8,P2/explore_screen.csv,exploratory
+explore.reverse.12.BAY.wilson-lo,explore.reverse.12.BAY.wilson_lo,0.37623,37.6,P2/explore_screen.csv,exploratory
+explore.reverse.12.NW.common-shift-kwh-pct,explore.reverse.12.NW.common_shift_kwh_pct,-3.06932,$-$3.1,P2/explore_screen.csv,exploratory
+explore.reverse.12.NW.common-shift-median-pct,explore.reverse.12.NW.common_shift_median_pct,-1.91513,$-$1.9,P2/explore_screen.csv,exploratory
+explore.reverse.12.NW.coverage,explore.reverse.12.NW.coverage,0.33333,33.3,P2/explore_screen.csv,exploratory
+explore.reverse.12.NW.false-claim,explore.reverse.12.NW.false_claim,0.2381,23.8,P2/explore_screen.csv,exploratory
+explore.reverse.12.NW.minclaim-median-pct,explore.reverse.12.NW.minclaim_median_pct,23.74178,23.7,P2/explore_screen.csv,exploratory
+explore.reverse.12.NW.miss-upper-lt0,explore.reverse.12.NW.miss_upper_lt0,0.4286,42.9,P1/g1_coverage.csv,exploratory
+explore.reverse.12.NW.n,explore.reverse.12.NW.n,714,714,P2/explore_screen.csv,exploratory
+explore.reverse.12.NW.qhat-S1,explore.reverse.12.NW.qhat_S1,7.57136,7.57,P2/explore_screen.csv,exploratory
+explore.reverse.12.NW.wilson-hi,explore.reverse.12.NW.wilson_hi,0.36872,36.9,P2/explore_screen.csv,exploratory
+explore.reverse.12.NW.wilson-lo,explore.reverse.12.NW.wilson_lo,0.29973,30.0,P2/explore_screen.csv,exploratory
+explore.reverse.12.OLS-ref.common-shift-kwh-pct,explore.reverse.12.OLS_ref.common_shift_kwh_pct,-3.06932,$-$3.1,P2/explore_screen.csv,exploratory
+explore.reverse.12.OLS-ref.common-shift-median-pct,explore.reverse.12.OLS_ref.common_shift_median_pct,-1.91513,$-$1.9,P2/explore_screen.csv,exploratory
+explore.reverse.12.OLS-ref.coverage,explore.reverse.12.OLS_ref.coverage,0.17087,17.1,P2/explore_screen.csv,exploratory
+explore.reverse.12.OLS-ref.false-claim,explore.reverse.12.OLS_ref.false_claim,0.31232,31.2,P2/explore_screen.csv,exploratory
+explore.reverse.12.OLS-ref.minclaim-median-pct,explore.reverse.12.OLS_ref.minclaim_median_pct,26.1354,26.1,P2/explore_screen.csv,exploratory
+explore.reverse.12.OLS-ref.miss-upper-lt0,explore.reverse.12.OLS_ref.miss_upper_lt0,0.5168,51.7,P1/g1_coverage.csv,exploratory
+explore.reverse.12.OLS-ref.n,explore.reverse.12.OLS_ref.n,714,714,P2/explore_screen.csv,exploratory
+explore.reverse.12.OLS-ref.qhat-S1,explore.reverse.12.OLS_ref.qhat_S1,14.19721,14.20,P2/explore_screen.csv,exploratory
+explore.reverse.12.OLS-ref.wilson-hi,explore.reverse.12.OLS_ref.wilson_hi,0.20022,20.0,P2/explore_screen.csv,exploratory
+explore.reverse.12.OLS-ref.wilson-lo,explore.reverse.12.OLS_ref.wilson_lo,0.14504,14.5,P2/explore_screen.csv,exploratory
+explore.reverse.3.ASH.common-shift-kwh-pct,explore.reverse.3.ASH.common_shift_kwh_pct,-3.3774,$-$3.4,P2/explore_screen.csv,exploratory
+explore.reverse.3.ASH.common-shift-median-pct,explore.reverse.3.ASH.common_shift_median_pct,-2.8155,$-$2.8,P2/explore_screen.csv,exploratory
+explore.reverse.3.ASH.coverage,explore.reverse.3.ASH.coverage,0.52521,52.5,P2/explore_screen.csv,exploratory
+explore.reverse.3.ASH.false-claim,explore.reverse.3.ASH.false_claim,0.15266,15.3,P2/explore_screen.csv,exploratory
+explore.reverse.3.ASH.minclaim-median-pct,explore.reverse.3.ASH.minclaim_median_pct,30.94405,30.9,P2/explore_screen.csv,exploratory
+explore.reverse.3.ASH.n,explore.reverse.3.ASH.n,714,714,P2/explore_screen.csv,exploratory
+explore.reverse.3.ASH.qhat-S1,explore.reverse.3.ASH.qhat_S1,4.09137,4.09,P2/explore_screen.csv,exploratory
+explore.reverse.3.ASH.wilson-hi,explore.reverse.3.ASH.wilson_hi,0.56161,56.2,P2/explore_screen.csv,exploratory
+explore.reverse.3.ASH.wilson-lo,explore.reverse.3.ASH.wilson_lo,0.48854,48.9,P2/explore_screen.csv,exploratory
+explore.reverse.3.BAY.common-shift-kwh-pct,explore.reverse.3.BAY.common_shift_kwh_pct,-3.18368,$-$3.2,P2/explore_screen.csv,exploratory
+explore.reverse.3.BAY.common-shift-median-pct,explore.reverse.3.BAY.common_shift_median_pct,-3.24449,$-$3.2,P2/explore_screen.csv,exploratory
+explore.reverse.3.BAY.coverage,explore.reverse.3.BAY.coverage,0.42997,43.0,P2/explore_screen.csv,exploratory
+explore.reverse.3.BAY.false-claim,explore.reverse.3.BAY.false_claim,0.18768,18.8,P2/explore_screen.csv,exploratory
+explore.reverse.3.BAY.minclaim-median-pct,explore.reverse.3.BAY.minclaim_median_pct,34.85066,34.9,P2/explore_screen.csv,exploratory
+explore.reverse.3.BAY.n,explore.reverse.3.BAY.n,714,714,P2/explore_screen.csv,exploratory
+explore.reverse.3.BAY.qhat-S1,explore.reverse.3.BAY.qhat_S1,5.2054,5.21,P2/explore_screen.csv,exploratory
+explore.reverse.3.BAY.wilson-hi,explore.reverse.3.BAY.wilson_hi,0.46656,46.7,P2/explore_screen.csv,exploratory
+explore.reverse.3.BAY.wilson-lo,explore.reverse.3.BAY.wilson_lo,0.39413,39.4,P2/explore_screen.csv,exploratory
+explore.reverse.3.NW.common-shift-kwh-pct,explore.reverse.3.NW.common_shift_kwh_pct,-3.3774,$-$3.4,P2/explore_screen.csv,exploratory
+explore.reverse.3.NW.common-shift-median-pct,explore.reverse.3.NW.common_shift_median_pct,-2.8155,$-$2.8,P2/explore_screen.csv,exploratory
+explore.reverse.3.NW.coverage,explore.reverse.3.NW.coverage,0.37815,37.8,P2/explore_screen.csv,exploratory
+explore.reverse.3.NW.false-claim,explore.reverse.3.NW.false_claim,0.20728,20.7,P2/explore_screen.csv,exploratory
+explore.reverse.3.NW.minclaim-median-pct,explore.reverse.3.NW.minclaim_median_pct,31.62767,31.6,P2/explore_screen.csv,exploratory
+explore.reverse.3.NW.n,explore.reverse.3.NW.n,714,714,P2/explore_screen.csv,exploratory
+explore.reverse.3.NW.qhat-S1,explore.reverse.3.NW.qhat_S1,5.86028,5.86,P2/explore_screen.csv,exploratory
+explore.reverse.3.NW.wilson-hi,explore.reverse.3.NW.wilson_hi,0.41428,41.4,P2/explore_screen.csv,exploratory
+explore.reverse.3.NW.wilson-lo,explore.reverse.3.NW.wilson_lo,0.34332,34.3,P2/explore_screen.csv,exploratory
+explore.reverse.3.OLS-ref.common-shift-kwh-pct,explore.reverse.3.OLS_ref.common_shift_kwh_pct,-3.3774,$-$3.4,P2/explore_screen.csv,exploratory
+explore.reverse.3.OLS-ref.common-shift-median-pct,explore.reverse.3.OLS_ref.common_shift_median_pct,-2.8155,$-$2.8,P2/explore_screen.csv,exploratory
+explore.reverse.3.OLS-ref.coverage,explore.reverse.3.OLS_ref.coverage,0.2521,25.2,P2/explore_screen.csv,exploratory
+explore.reverse.3.OLS-ref.false-claim,explore.reverse.3.OLS_ref.false_claim,0.26471,26.5,P2/explore_screen.csv,exploratory
+explore.reverse.3.OLS-ref.minclaim-median-pct,explore.reverse.3.OLS_ref.minclaim_median_pct,35.31483,35.3,P2/explore_screen.csv,exploratory
+explore.reverse.3.OLS-ref.n,explore.reverse.3.OLS_ref.n,714,714,P2/explore_screen.csv,exploratory
+explore.reverse.3.OLS-ref.qhat-S1,explore.reverse.3.OLS_ref.qhat_S1,11.18808,11.19,P2/explore_screen.csv,exploratory
+explore.reverse.3.OLS-ref.wilson-hi,explore.reverse.3.OLS_ref.wilson_hi,0.28522,28.5,P2/explore_screen.csv,exploratory
+explore.reverse.3.OLS-ref.wilson-lo,explore.reverse.3.OLS_ref.wilson_lo,0.22164,22.2,P2/explore_screen.csv,exploratory
+explore.reverse.6.ASH.common-shift-kwh-pct,explore.reverse.6.ASH.common_shift_kwh_pct,-2.20332,$-$2.2,P2/explore_screen.csv,exploratory
+explore.reverse.6.ASH.common-shift-median-pct,explore.reverse.6.ASH.common_shift_median_pct,-1.73725,$-$1.7,P2/explore_screen.csv,exploratory
+explore.reverse.6.ASH.coverage,explore.reverse.6.ASH.coverage,0.46639,46.6,P2/explore_screen.csv,exploratory
+explore.reverse.6.ASH.false-claim,explore.reverse.6.ASH.false_claim,0.21008,21.0,P2/explore_screen.csv,exploratory
+explore.reverse.6.ASH.minclaim-median-pct,explore.reverse.6.ASH.minclaim_median_pct,27.41376,27.4,P2/explore_screen.csv,exploratory
+explore.reverse.6.ASH.n,explore.reverse.6.ASH.n,714,714,P2/explore_screen.csv,exploratory
+explore.reverse.6.ASH.qhat-S1,explore.reverse.6.ASH.qhat_S1,5.00784,5.01,P2/explore_screen.csv,exploratory
+explore.reverse.6.ASH.wilson-hi,explore.reverse.6.ASH.wilson_hi,0.50306,50.3,P2/explore_screen.csv,exploratory
+explore.reverse.6.ASH.wilson-lo,explore.reverse.6.ASH.wilson_lo,0.43007,43.0,P2/explore_screen.csv,exploratory
+explore.reverse.6.BAY.common-shift-kwh-pct,explore.reverse.6.BAY.common_shift_kwh_pct,-2.15163,$-$2.2,P2/explore_screen.csv,exploratory
+explore.reverse.6.BAY.common-shift-median-pct,explore.reverse.6.BAY.common_shift_median_pct,-1.95299,$-$2.0,P2/explore_screen.csv,exploratory
+explore.reverse.6.BAY.coverage,explore.reverse.6.BAY.coverage,0.42717,42.7,P2/explore_screen.csv,exploratory
+explore.reverse.6.BAY.false-claim,explore.reverse.6.BAY.false_claim,0.22969,23.0,P2/explore_screen.csv,exploratory
+explore.reverse.6.BAY.minclaim-median-pct,explore.reverse.6.BAY.minclaim_median_pct,27.9606,28.0,P2/explore_screen.csv,exploratory
+explore.reverse.6.BAY.n,explore.reverse.6.BAY.n,714,714,P2/explore_screen.csv,exploratory
+explore.reverse.6.BAY.qhat-S1,explore.reverse.6.BAY.qhat_S1,5.40051,5.40,P2/explore_screen.csv,exploratory
+explore.reverse.6.BAY.wilson-hi,explore.reverse.6.BAY.wilson_hi,0.46375,46.4,P2/explore_screen.csv,exploratory
+explore.reverse.6.BAY.wilson-lo,explore.reverse.6.BAY.wilson_lo,0.39137,39.1,P2/explore_screen.csv,exploratory
+explore.reverse.6.NW.common-shift-kwh-pct,explore.reverse.6.NW.common_shift_kwh_pct,-2.20332,$-$2.2,P2/explore_screen.csv,exploratory
+explore.reverse.6.NW.common-shift-median-pct,explore.reverse.6.NW.common_shift_median_pct,-1.73725,$-$1.7,P2/explore_screen.csv,exploratory
+explore.reverse.6.NW.coverage,explore.reverse.6.NW.coverage,0.33053,33.1,P2/explore_screen.csv,exploratory
+explore.reverse.6.NW.false-claim,explore.reverse.6.NW.false_claim,0.27591,27.6,P2/explore_screen.csv,exploratory
+explore.reverse.6.NW.minclaim-median-pct,explore.reverse.6.NW.minclaim_median_pct,27.6951,27.7,P2/explore_screen.csv,exploratory
+explore.reverse.6.NW.n,explore.reverse.6.NW.n,714,714,P2/explore_screen.csv,exploratory
+explore.reverse.6.NW.qhat-S1,explore.reverse.6.NW.qhat_S1,6.94562,6.95,P2/explore_screen.csv,exploratory
+explore.reverse.6.NW.wilson-hi,explore.reverse.6.NW.wilson_hi,0.36586,36.6,P2/explore_screen.csv,exploratory
+explore.reverse.6.NW.wilson-lo,explore.reverse.6.NW.wilson_lo,0.29702,29.7,P2/explore_screen.csv,exploratory
+explore.reverse.6.OLS-ref.common-shift-kwh-pct,explore.reverse.6.OLS_ref.common_shift_kwh_pct,-2.20332,$-$2.2,P2/explore_screen.csv,exploratory
+explore.reverse.6.OLS-ref.common-shift-median-pct,explore.reverse.6.OLS_ref.common_shift_median_pct,-1.73725,$-$1.7,P2/explore_screen.csv,exploratory
+explore.reverse.6.OLS-ref.coverage,explore.reverse.6.OLS_ref.coverage,0.18908,18.9,P2/explore_screen.csv,exploratory
+explore.reverse.6.OLS-ref.false-claim,explore.reverse.6.OLS_ref.false_claim,0.34174,34.2,P2/explore_screen.csv,exploratory
+explore.reverse.6.OLS-ref.minclaim-median-pct,explore.reverse.6.OLS_ref.minclaim_median_pct,31.9376,31.9,P2/explore_screen.csv,exploratory
+explore.reverse.6.OLS-ref.n,explore.reverse.6.OLS_ref.n,714,714,P2/explore_screen.csv,exploratory
+explore.reverse.6.OLS-ref.qhat-S1,explore.reverse.6.OLS_ref.qhat_S1,13.36674,13.37,P2/explore_screen.csv,exploratory
+explore.reverse.6.OLS-ref.wilson-hi,explore.reverse.6.OLS_ref.wilson_hi,0.21943,21.9,P2/explore_screen.csv,exploratory
+explore.reverse.6.OLS-ref.wilson-lo,explore.reverse.6.OLS_ref.wilson_lo,0.16205,16.2,P2/explore_screen.csv,exploratory
+explore.zscale.max.ratio,explore.zscale.max.ratio,4.9739,5.0,P1/e2_zscale.csv,exploratory
+explore.zscale.min.ratio,explore.zscale.min.ratio,3.6065,3.6,P1/e2_zscale.csv,exploratory
+filter.L1.ALL.candidates,filter.L1.ALL.candidates,213,213,P2/filter_counts.csv,confirmatory
+filter.L1.ALL.kept,filter.L1.ALL.kept,123,123,P2/filter_counts.csv,confirmatory
+filter.L1.Bull.candidates,filter.L1.Bull.candidates,109,109,P2/filter_counts.csv,confirmatory
+filter.L1.Bull.kept,filter.L1.Bull.kept,106,106,P2/filter_counts.csv,confirmatory
+filter.L1.Gator.candidates,filter.L1.Gator.candidates,21,21,P2/filter_counts.csv,confirmatory
+filter.L1.Gator.kept,filter.L1.Gator.kept,17,17,P2/filter_counts.csv,confirmatory
+filter.L1.Lamb.candidates,filter.L1.Lamb.candidates,83,83,P2/filter_counts.csv,confirmatory
+filter.L1.Lamb.kept,filter.L1.Lamb.kept,0,0,P2/filter_counts.csv,confirmatory
+filter.L2p.ALL.candidates,filter.L2p.ALL.candidates,213,213,P2/filter_counts.csv,confirmatory
+filter.L2p.ALL.kept,filter.L2p.ALL.kept,123,123,P2/filter_counts.csv,confirmatory
+filter.L2p.Bull.candidates,filter.L2p.Bull.candidates,109,109,P2/filter_counts.csv,confirmatory
+filter.L2p.Bull.kept,filter.L2p.Bull.kept,109,109,P2/filter_counts.csv,confirmatory
+filter.L2p.Gator.candidates,filter.L2p.Gator.candidates,21,21,P2/filter_counts.csv,confirmatory
+filter.L2p.Gator.kept,filter.L2p.Gator.kept,14,14,P2/filter_counts.csv,confirmatory
+filter.L2p.Lamb.candidates,filter.L2p.Lamb.candidates,83,83,P2/filter_counts.csv,confirmatory
+filter.L2p.Lamb.kept,filter.L2p.Lamb.kept,0,0,P2/filter_counts.csv,confirmatory
+filter.cleanedL2.ALL.candidates,filter.cleanedL2.ALL.candidates,213,213,P2/filter_counts.csv,confirmatory
+filter.cleanedL2.ALL.kept,filter.cleanedL2.ALL.kept,114,114,P2/filter_counts.csv,confirmatory
+filter.cleanedL2.Bull.candidates,filter.cleanedL2.Bull.candidates,109,109,P2/filter_counts.csv,confirmatory
+filter.cleanedL2.Bull.kept,filter.cleanedL2.Bull.kept,106,106,P2/filter_counts.csv,confirmatory
+filter.cleanedL2.Gator.candidates,filter.cleanedL2.Gator.candidates,21,21,P2/filter_counts.csv,confirmatory
+filter.cleanedL2.Gator.kept,filter.cleanedL2.Gator.kept,8,8,P2/filter_counts.csv,confirmatory
+filter.cleanedL2.Lamb.candidates,filter.cleanedL2.Lamb.candidates,83,83,P2/filter_counts.csv,confirmatory
+filter.cleanedL2.Lamb.kept,filter.cleanedL2.Lamb.kept,0,0,P2/filter_counts.csv,confirmatory
+filter.gap1.ALL.candidates,filter.gap1.ALL.candidates,213,213,P2/filter_counts.csv,confirmatory
+filter.gap1.ALL.kept,filter.gap1.ALL.kept,92,92,P2/filter_counts.csv,confirmatory
+filter.gap1.Bull.candidates,filter.gap1.Bull.candidates,109,109,P2/filter_counts.csv,confirmatory
+filter.gap1.Bull.kept,filter.gap1.Bull.kept,92,92,P2/filter_counts.csv,confirmatory
+filter.gap1.Gator.candidates,filter.gap1.Gator.candidates,21,21,P2/filter_counts.csv,confirmatory
+filter.gap1.Gator.kept,filter.gap1.Gator.kept,0,0,P2/filter_counts.csv,confirmatory
+filter.gap1.Lamb.candidates,filter.gap1.Lamb.candidates,83,83,P2/filter_counts.csv,confirmatory
+filter.gap1.Lamb.kept,filter.gap1.Lamb.kept,0,0,P2/filter_counts.csv,confirmatory
+filter.gap10.ALL.candidates,filter.gap10.ALL.candidates,213,213,P2/filter_counts.csv,confirmatory
+filter.gap10.ALL.kept,filter.gap10.ALL.kept,0,0,P2/filter_counts.csv,confirmatory
+filter.gap10.Bull.candidates,filter.gap10.Bull.candidates,109,109,P2/filter_counts.csv,confirmatory
+filter.gap10.Bull.kept,filter.gap10.Bull.kept,0,0,P2/filter_counts.csv,confirmatory
+filter.gap10.Gator.candidates,filter.gap10.Gator.candidates,21,21,P2/filter_counts.csv,confirmatory
+filter.gap10.Gator.kept,filter.gap10.Gator.kept,0,0,P2/filter_counts.csv,confirmatory
+filter.gap10.Lamb.candidates,filter.gap10.Lamb.candidates,83,83,P2/filter_counts.csv,confirmatory
+filter.gap10.Lamb.kept,filter.gap10.Lamb.kept,0,0,P2/filter_counts.csv,confirmatory
+filter.gap5.ALL.candidates,filter.gap5.ALL.candidates,213,213,P2/filter_counts.csv,confirmatory
+filter.gap5.ALL.kept,filter.gap5.ALL.kept,0,0,P2/filter_counts.csv,confirmatory
+filter.gap5.Bull.candidates,filter.gap5.Bull.candidates,109,109,P2/filter_counts.csv,confirmatory
+filter.gap5.Bull.kept,filter.gap5.Bull.kept,0,0,P2/filter_counts.csv,confirmatory
+filter.gap5.Gator.candidates,filter.gap5.Gator.candidates,21,21,P2/filter_counts.csv,confirmatory
+filter.gap5.Gator.kept,filter.gap5.Gator.kept,0,0,P2/filter_counts.csv,confirmatory
+filter.gap5.Lamb.candidates,filter.gap5.Lamb.candidates,83,83,P2/filter_counts.csv,confirmatory
+filter.gap5.Lamb.kept,filter.gap5.Lamb.kept,0,0,P2/filter_counts.csv,confirmatory
+filter.main.ALL.candidates,filter.main.ALL.candidates,213,213,P2/filter_counts.csv,confirmatory
+filter.main.ALL.kept,filter.main.ALL.kept,114,114,P2/filter_counts.csv,confirmatory
+filter.main.Bull.candidates,filter.main.Bull.candidates,109,109,P2/filter_counts.csv,confirmatory
+filter.main.Bull.kept,filter.main.Bull.kept,106,106,P2/filter_counts.csv,confirmatory
+filter.main.Gator.candidates,filter.main.Gator.candidates,21,21,P2/filter_counts.csv,confirmatory
+filter.main.Gator.kept,filter.main.Gator.kept,8,8,P2/filter_counts.csv,confirmatory
+filter.main.Lamb.candidates,filter.main.Lamb.candidates,83,83,P2/filter_counts.csv,confirmatory
+filter.main.Lamb.kept,filter.main.Lamb.kept,0,0,P2/filter_counts.csv,confirmatory
+hold.forward.12.ASH.boot-hi,hold.forward.12.ASH.boot_hi,0.58772,58.8,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.boot-lo,hold.forward.12.ASH.boot_lo,0.40351,40.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.cal-wilson-hi,hold.forward.12.ASH.cal_wilson_hi,0.99101,99.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.cal-wilson-lo,hold.forward.12.ASH.cal_wilson_lo,0.92548,92.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.common-shift-kwh-pct,hold.forward.12.ASH.common_shift_kwh_pct,3.80883,3.8,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.coverage,hold.forward.12.ASH.coverage,0.49123,49.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.coverage.r0,hold.forward.12.ASH.coverage.r0,49.123,49,P2/coverage_holdout.csv (rounded),"confirmatory, rounded"
+hold.forward.12.ASH.coverage-cal,hold.forward.12.ASH.coverage_cal,0.97368,97.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.coverage-cal.k.count,hold.forward.12.ASH.coverage_cal.k.count,111,111,P2/coverage_holdout.csv (k = coverage × n),confirmatory
+hold.forward.12.ASH.coverage-cal.r0,hold.forward.12.ASH.coverage_cal.r0,97.368,97,P2/coverage_holdout.csv (rounded),"confirmatory, rounded"
+hold.forward.12.ASH.false-claim,hold.forward.12.ASH.false_claim,0.30702,30.7,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.minclaim-below10.count,hold.forward.12.ASH.minclaim_below10.count,5,5,P2/intervals_holdout.csv (rearranged),held-out descriptive
+hold.forward.12.ASH.minclaim-boot-hi,hold.forward.12.ASH.minclaim_boot_hi,30.49376,30.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.minclaim-boot-lo,hold.forward.12.ASH.minclaim_boot_lo,23.83532,23.8,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.minclaim-median-pct,hold.forward.12.ASH.minclaim_median_pct,26.48934,26.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.minclaim-median-pct.r0,hold.forward.12.ASH.minclaim_median_pct.r0,26.48934,26,P2/coverage_holdout.csv (rounded),"confirmatory, rounded"
+hold.forward.12.ASH.minclaim-q25-pct,hold.forward.12.ASH.minclaim_q25_pct,18.520175000000002,18.5,P2/intervals_holdout.csv (rearranged),held-out descriptive
+hold.forward.12.ASH.minclaim-q25-pct.r0,hold.forward.12.ASH.minclaim_q25_pct.r0,18.520175000000002,19,P2/intervals_holdout.csv (rearranged),held-out descriptive
+hold.forward.12.ASH.minclaim-q75-pct,hold.forward.12.ASH.minclaim_q75_pct,42.703875000000004,42.7,P2/intervals_holdout.csv (rearranged),held-out descriptive
+hold.forward.12.ASH.minclaim-q75-pct.r0,hold.forward.12.ASH.minclaim_q75_pct.r0,42.703875000000004,43,P2/intervals_holdout.csv (rearranged),held-out descriptive
+hold.forward.12.ASH.miss-upper-lt0,hold.forward.12.ASH.miss_upper_lt0,0.20175,20.2,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.n,hold.forward.12.ASH.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.placebo-savings-median-pct,hold.forward.12.ASH.placebo_savings_median_pct,1.58679,1.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.wilson-hi,hold.forward.12.ASH.wilson_hi,0.58178,58.2,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.ASH.wilson-lo,hold.forward.12.ASH.wilson_lo,0.40125,40.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.boot-hi,hold.forward.12.BAY.boot_hi,0.58772,58.8,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.boot-lo,hold.forward.12.BAY.boot_lo,0.40351,40.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.cal-wilson-hi,hold.forward.12.BAY.cal_wilson_hi,0.99101,99.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.cal-wilson-lo,hold.forward.12.BAY.cal_wilson_lo,0.92548,92.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.common-shift-kwh-pct,hold.forward.12.BAY.common_shift_kwh_pct,3.50927,3.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.coverage,hold.forward.12.BAY.coverage,0.49123,49.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.coverage-cal,hold.forward.12.BAY.coverage_cal,0.97368,97.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.false-claim,hold.forward.12.BAY.false_claim,0.30702,30.7,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.minclaim-boot-hi,hold.forward.12.BAY.minclaim_boot_hi,30.12531,30.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.minclaim-boot-lo,hold.forward.12.BAY.minclaim_boot_lo,22.90099,22.9,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.minclaim-median-pct,hold.forward.12.BAY.minclaim_median_pct,25.62788,25.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.miss-upper-lt0,hold.forward.12.BAY.miss_upper_lt0,0.20175,20.2,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.n,hold.forward.12.BAY.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.placebo-savings-median-pct,hold.forward.12.BAY.placebo_savings_median_pct,1.31497,1.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.wilson-hi,hold.forward.12.BAY.wilson_hi,0.58178,58.2,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.BAY.wilson-lo,hold.forward.12.BAY.wilson_lo,0.40125,40.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.boot-hi,hold.forward.12.NW.boot_hi,0.42982,43.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.boot-lo,hold.forward.12.NW.boot_lo,0.25439,25.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.cal-wilson-hi,hold.forward.12.NW.cal_wilson_hi,0.97566,97.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.cal-wilson-lo,hold.forward.12.NW.cal_wilson_lo,0.88991,89.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.common-shift-kwh-pct,hold.forward.12.NW.common_shift_kwh_pct,3.80883,3.8,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.coverage,hold.forward.12.NW.coverage,0.34211,34.2,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.coverage-cal,hold.forward.12.NW.coverage_cal,0.94737,94.7,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.false-claim,hold.forward.12.NW.false_claim,0.42982,43.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.minclaim-boot-hi,hold.forward.12.NW.minclaim_boot_hi,24.94036,24.9,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.minclaim-boot-lo,hold.forward.12.NW.minclaim_boot_lo,19.17513,19.2,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.minclaim-median-pct,hold.forward.12.NW.minclaim_median_pct,21.30228,21.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.miss-upper-lt0,hold.forward.12.NW.miss_upper_lt0,0.22807,22.8,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.n,hold.forward.12.NW.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.placebo-savings-median-pct,hold.forward.12.NW.placebo_savings_median_pct,1.58679,1.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.wilson-hi,hold.forward.12.NW.wilson_hi,0.43306,43.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.NW.wilson-lo,hold.forward.12.NW.wilson_lo,0.26144,26.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.OLS-ref.coverage,hold.forward.12.OLS_ref.coverage,0.20175,20.2,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.OLS-ref.false-claim,hold.forward.12.OLS_ref.false_claim,0.51754,51.8,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.OLS-ref.n,hold.forward.12.OLS_ref.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.OLS-ref.wilson-hi,hold.forward.12.OLS_ref.wilson_hi,0.28458,28.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.12.OLS-ref.wilson-lo,hold.forward.12.OLS_ref.wilson_lo,0.13837,13.8,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.boot-hi,hold.forward.3.ASH.boot_hi,0.83333,83.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.boot-lo,hold.forward.3.ASH.boot_lo,0.67522,67.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.cal-wilson-hi,hold.forward.3.ASH.cal_wilson_hi,0.98627,98.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.cal-wilson-lo,hold.forward.3.ASH.cal_wilson_lo,0.91324,91.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.common-shift-kwh-pct,hold.forward.3.ASH.common_shift_kwh_pct,2.96819,3.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.coverage,hold.forward.3.ASH.coverage,0.75439,75.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.coverage-cal,hold.forward.3.ASH.coverage_cal,0.96491,96.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.false-claim,hold.forward.3.ASH.false_claim,0.14912,14.9,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.minclaim-boot-hi,hold.forward.3.ASH.minclaim_boot_hi,22.46986,22.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.minclaim-boot-lo,hold.forward.3.ASH.minclaim_boot_lo,17.58642,17.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.minclaim-median-pct,hold.forward.3.ASH.minclaim_median_pct,19.98025,20.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.miss-upper-lt0,hold.forward.3.ASH.miss_upper_lt0,0.09649,9.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.n,hold.forward.3.ASH.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.placebo-savings-median-pct,hold.forward.3.ASH.placebo_savings_median_pct,0.35851,0.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.wilson-hi,hold.forward.3.ASH.wilson_hi,0.82425,82.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.ASH.wilson-lo,hold.forward.3.ASH.wilson_lo,0.66793,66.8,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.boot-hi,hold.forward.3.BAY.boot_hi,0.76316,76.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.boot-lo,hold.forward.3.BAY.boot_lo,0.59649,59.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.cal-wilson-hi,hold.forward.3.BAY.cal_wilson_hi,0.98627,98.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.cal-wilson-lo,hold.forward.3.BAY.cal_wilson_lo,0.91324,91.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.common-shift-kwh-pct,hold.forward.3.BAY.common_shift_kwh_pct,2.47883,2.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.coverage,hold.forward.3.BAY.coverage,0.68421,68.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.coverage-cal,hold.forward.3.BAY.coverage_cal,0.96491,96.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.false-claim,hold.forward.3.BAY.false_claim,0.18421,18.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.minclaim-boot-hi,hold.forward.3.BAY.minclaim_boot_hi,24.19329,24.2,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.minclaim-boot-lo,hold.forward.3.BAY.minclaim_boot_lo,18.48126,18.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.minclaim-median-pct,hold.forward.3.BAY.minclaim_median_pct,21.34919,21.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.miss-upper-lt0,hold.forward.3.BAY.miss_upper_lt0,0.13158,13.2,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.n,hold.forward.3.BAY.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.placebo-savings-median-pct,hold.forward.3.BAY.placebo_savings_median_pct,0.10163,0.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.wilson-hi,hold.forward.3.BAY.wilson_hi,0.76235,76.2,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.BAY.wilson-lo,hold.forward.3.BAY.wilson_lo,0.59407,59.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.boot-hi,hold.forward.3.NW.boot_hi,0.64035,64.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.boot-lo,hold.forward.3.NW.boot_lo,0.46491,46.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.cal-wilson-hi,hold.forward.3.NW.cal_wilson_hi,0.97566,97.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.cal-wilson-lo,hold.forward.3.NW.cal_wilson_lo,0.88991,89.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.common-shift-kwh-pct,hold.forward.3.NW.common_shift_kwh_pct,2.96819,3.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.coverage,hold.forward.3.NW.coverage,0.55263,55.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.coverage-cal,hold.forward.3.NW.coverage_cal,0.94737,94.7,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.false-claim,hold.forward.3.NW.false_claim,0.27193,27.2,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.minclaim-boot-hi,hold.forward.3.NW.minclaim_boot_hi,17.53538,17.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.minclaim-boot-lo,hold.forward.3.NW.minclaim_boot_lo,14.42953,14.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.minclaim-median-pct,hold.forward.3.NW.minclaim_median_pct,16.27,16.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.miss-upper-lt0,hold.forward.3.NW.miss_upper_lt0,0.17544,17.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.n,hold.forward.3.NW.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.placebo-savings-median-pct,hold.forward.3.NW.placebo_savings_median_pct,0.35851,0.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.wilson-hi,hold.forward.3.NW.wilson_hi,0.64071,64.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.NW.wilson-lo,hold.forward.3.NW.wilson_lo,0.46113,46.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.OLS-ref.coverage,hold.forward.3.OLS_ref.coverage,0.36842,36.8,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.OLS-ref.false-claim,hold.forward.3.OLS_ref.false_claim,0.37719,37.7,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.OLS-ref.n,hold.forward.3.OLS_ref.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.OLS-ref.wilson-hi,hold.forward.3.OLS_ref.wilson_hi,0.45991,46.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.3.OLS-ref.wilson-lo,hold.forward.3.OLS_ref.wilson_lo,0.28551,28.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.boot-hi,hold.forward.6.ASH.boot_hi,0.69298,69.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.boot-lo,hold.forward.6.ASH.boot_lo,0.50877,50.9,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.cal-wilson-hi,hold.forward.6.ASH.cal_wilson_hi,0.97566,97.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.cal-wilson-lo,hold.forward.6.ASH.cal_wilson_lo,0.88991,89.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.common-shift-kwh-pct,hold.forward.6.ASH.common_shift_kwh_pct,3.57304,3.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.coverage,hold.forward.6.ASH.coverage,0.60526,60.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.coverage-cal,hold.forward.6.ASH.coverage_cal,0.94737,94.7,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.false-claim,hold.forward.6.ASH.false_claim,0.23684,23.7,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.minclaim-boot-hi,hold.forward.6.ASH.minclaim_boot_hi,24.33776,24.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.minclaim-boot-lo,hold.forward.6.ASH.minclaim_boot_lo,18.97147,19.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.minclaim-median-pct,hold.forward.6.ASH.minclaim_median_pct,20.82115,20.8,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.miss-upper-lt0,hold.forward.6.ASH.miss_upper_lt0,0.15789,15.8,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.n,hold.forward.6.ASH.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.placebo-savings-median-pct,hold.forward.6.ASH.placebo_savings_median_pct,1.92211,1.9,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.wilson-hi,hold.forward.6.ASH.wilson_hi,0.69015,69.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.ASH.wilson-lo,hold.forward.6.ASH.wilson_lo,0.51351,51.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.boot-hi,hold.forward.6.BAY.boot_hi,0.66667,66.7,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.boot-lo,hold.forward.6.BAY.boot_lo,0.49101,49.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.cal-wilson-hi,hold.forward.6.BAY.cal_wilson_hi,0.96994,97.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.cal-wilson-lo,hold.forward.6.BAY.cal_wilson_lo,0.87866,87.9,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.common-shift-kwh-pct,hold.forward.6.BAY.common_shift_kwh_pct,3.10086,3.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.coverage,hold.forward.6.BAY.coverage,0.57895,57.9,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.coverage-cal,hold.forward.6.BAY.coverage_cal,0.9386,93.9,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.false-claim,hold.forward.6.BAY.false_claim,0.24561,24.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.minclaim-boot-hi,hold.forward.6.BAY.minclaim_boot_hi,22.53208,22.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.minclaim-boot-lo,hold.forward.6.BAY.minclaim_boot_lo,17.59819,17.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.minclaim-median-pct,hold.forward.6.BAY.minclaim_median_pct,20.04556,20.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.miss-upper-lt0,hold.forward.6.BAY.miss_upper_lt0,0.17544,17.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.n,hold.forward.6.BAY.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.placebo-savings-median-pct,hold.forward.6.BAY.placebo_savings_median_pct,0.92643,0.9,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.wilson-hi,hold.forward.6.BAY.wilson_hi,0.66555,66.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.BAY.wilson-lo,hold.forward.6.BAY.wilson_lo,0.48719,48.7,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.boot-hi,hold.forward.6.NW.boot_hi,0.50877,50.9,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.boot-lo,hold.forward.6.NW.boot_lo,0.31579,31.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.cal-wilson-hi,hold.forward.6.NW.cal_wilson_hi,0.96994,97.0,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.cal-wilson-lo,hold.forward.6.NW.cal_wilson_lo,0.87866,87.9,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.common-shift-kwh-pct,hold.forward.6.NW.common_shift_kwh_pct,3.57304,3.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.coverage,hold.forward.6.NW.coverage,0.41228,41.2,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.coverage-cal,hold.forward.6.NW.coverage_cal,0.9386,93.9,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.false-claim,hold.forward.6.NW.false_claim,0.37719,37.7,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.minclaim-boot-hi,hold.forward.6.NW.minclaim_boot_hi,19.06974,19.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.minclaim-boot-lo,hold.forward.6.NW.minclaim_boot_lo,15.47531,15.5,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.minclaim-median-pct,hold.forward.6.NW.minclaim_median_pct,17.26749,17.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.miss-upper-lt0,hold.forward.6.NW.miss_upper_lt0,0.21053,21.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.n,hold.forward.6.NW.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.placebo-savings-median-pct,hold.forward.6.NW.placebo_savings_median_pct,1.92211,1.9,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.wilson-hi,hold.forward.6.NW.wilson_hi,0.50406,50.4,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.NW.wilson-lo,hold.forward.6.NW.wilson_lo,0.32622,32.6,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.OLS-ref.coverage,hold.forward.6.OLS_ref.coverage,0.22807,22.8,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.OLS-ref.false-claim,hold.forward.6.OLS_ref.false_claim,0.49123,49.1,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.OLS-ref.n,hold.forward.6.OLS_ref.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.OLS-ref.wilson-hi,hold.forward.6.OLS_ref.wilson_hi,0.31321,31.3,P2/coverage_holdout.csv,confirmatory
+hold.forward.6.OLS-ref.wilson-lo,hold.forward.6.OLS_ref.wilson_lo,0.16066,16.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.boot-hi,hold.reverse.12.ASH.boot_hi,0.49123,49.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.boot-lo,hold.reverse.12.ASH.boot_lo,0.31579,31.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.cal-wilson-hi,hold.reverse.12.ASH.cal_wilson_hi,0.96401,96.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.cal-wilson-lo,hold.reverse.12.ASH.cal_wilson_lo,0.86761,86.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.common-shift-kwh-pct,hold.reverse.12.ASH.common_shift_kwh_pct,-3.62928,$-$3.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.coverage,hold.reverse.12.ASH.coverage,0.40351,40.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.coverage-cal,hold.reverse.12.ASH.coverage_cal,0.92982,93.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.coverage-cal.k.count,hold.reverse.12.ASH.coverage_cal.k.count,106,106,P2/coverage_holdout.csv (k = coverage × n),confirmatory
+hold.reverse.12.ASH.coverage-cal.r0,hold.reverse.12.ASH.coverage_cal.r0,92.982,93,P2/coverage_holdout.csv (rounded),"confirmatory, rounded"
+hold.reverse.12.ASH.false-claim,hold.reverse.12.ASH.false_claim,0.20175,20.2,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.minclaim-below10.count,hold.reverse.12.ASH.minclaim_below10.count,22,22,P2/intervals_holdout.csv (rearranged),held-out descriptive
+hold.reverse.12.ASH.minclaim-boot-hi,hold.reverse.12.ASH.minclaim_boot_hi,22.51591,22.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.minclaim-boot-lo,hold.reverse.12.ASH.minclaim_boot_lo,16.99731,17.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.minclaim-median-pct,hold.reverse.12.ASH.minclaim_median_pct,19.75,19.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.minclaim-median-pct.r0,hold.reverse.12.ASH.minclaim_median_pct.r0,19.75,20,P2/coverage_holdout.csv (rounded),"confirmatory, rounded"
+hold.reverse.12.ASH.minclaim-q25-pct,hold.reverse.12.ASH.minclaim_q25_pct,10.93875,10.9,P2/intervals_holdout.csv (rearranged),held-out descriptive
+hold.reverse.12.ASH.minclaim-q25-pct.r0,hold.reverse.12.ASH.minclaim_q25_pct.r0,10.93875,11,P2/intervals_holdout.csv (rearranged),held-out descriptive
+hold.reverse.12.ASH.minclaim-q75-pct,hold.reverse.12.ASH.minclaim_q75_pct,28.35955,28.4,P2/intervals_holdout.csv (rearranged),held-out descriptive
+hold.reverse.12.ASH.minclaim-q75-pct.r0,hold.reverse.12.ASH.minclaim_q75_pct.r0,28.35955,28,P2/intervals_holdout.csv (rearranged),held-out descriptive
+hold.reverse.12.ASH.miss-upper-lt0,hold.reverse.12.ASH.miss_upper_lt0,0.39474,39.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.n,hold.reverse.12.ASH.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.placebo-savings-median-pct,hold.reverse.12.ASH.placebo_savings_median_pct,-1.54393,$-$1.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.wilson-hi,hold.reverse.12.ASH.wilson_hi,0.49529,49.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.ASH.wilson-lo,hold.reverse.12.ASH.wilson_lo,0.31802,31.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.boot-hi,hold.reverse.12.BAY.boot_hi,0.47368,47.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.boot-lo,hold.reverse.12.BAY.boot_lo,0.29825,29.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.cal-wilson-hi,hold.reverse.12.BAY.cal_wilson_hi,0.95791,95.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.cal-wilson-lo,hold.reverse.12.BAY.cal_wilson_lo,0.85674,85.7,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.common-shift-kwh-pct,hold.reverse.12.BAY.common_shift_kwh_pct,-3.79336,$-$3.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.coverage,hold.reverse.12.BAY.coverage,0.38596,38.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.coverage-cal,hold.reverse.12.BAY.coverage_cal,0.92105,92.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.false-claim,hold.reverse.12.BAY.false_claim,0.20175,20.2,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.minclaim-boot-hi,hold.reverse.12.BAY.minclaim_boot_hi,21.3439,21.3,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.minclaim-boot-lo,hold.reverse.12.BAY.minclaim_boot_lo,16.01503,16.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.minclaim-median-pct,hold.reverse.12.BAY.minclaim_median_pct,18.28249,18.3,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.miss-upper-lt0,hold.reverse.12.BAY.miss_upper_lt0,0.41228,41.2,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.n,hold.reverse.12.BAY.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.placebo-savings-median-pct,hold.reverse.12.BAY.placebo_savings_median_pct,-1.80973,$-$1.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.wilson-hi,hold.reverse.12.BAY.wilson_hi,0.47766,47.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.BAY.wilson-lo,hold.reverse.12.BAY.wilson_lo,0.30171,30.2,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.boot-hi,hold.reverse.12.NW.boot_hi,0.40351,40.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.boot-lo,hold.reverse.12.NW.boot_lo,0.23684,23.7,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.cal-wilson-hi,hold.reverse.12.NW.cal_wilson_hi,0.96401,96.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.cal-wilson-lo,hold.reverse.12.NW.cal_wilson_lo,0.86761,86.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.common-shift-kwh-pct,hold.reverse.12.NW.common_shift_kwh_pct,-3.62928,$-$3.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.coverage,hold.reverse.12.NW.coverage,0.31579,31.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.coverage.r0,hold.reverse.12.NW.coverage.r0,31.579,32,P2/coverage_holdout.csv (rounded),"confirmatory, rounded"
+hold.reverse.12.NW.coverage-cal,hold.reverse.12.NW.coverage_cal,0.92982,93.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.false-claim,hold.reverse.12.NW.false_claim,0.22807,22.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.minclaim-boot-hi,hold.reverse.12.NW.minclaim_boot_hi,21.95553,22.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.minclaim-boot-lo,hold.reverse.12.NW.minclaim_boot_lo,17.26858,17.3,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.minclaim-median-pct,hold.reverse.12.NW.minclaim_median_pct,19.76808,19.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.miss-upper-lt0,hold.reverse.12.NW.miss_upper_lt0,0.45614,45.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.n,hold.reverse.12.NW.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.placebo-savings-median-pct,hold.reverse.12.NW.placebo_savings_median_pct,-1.54393,$-$1.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.wilson-hi,hold.reverse.12.NW.wilson_hi,0.40593,40.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.NW.wilson-lo,hold.reverse.12.NW.wilson_lo,0.23765,23.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.OLS-ref.coverage,hold.reverse.12.OLS_ref.coverage,0.18421,18.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.OLS-ref.false-claim,hold.reverse.12.OLS_ref.false_claim,0.29825,29.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.OLS-ref.n,hold.reverse.12.OLS_ref.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.OLS-ref.wilson-hi,hold.reverse.12.OLS_ref.wilson_hi,0.26525,26.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.12.OLS-ref.wilson-lo,hold.reverse.12.OLS_ref.wilson_lo,0.12376,12.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.boot-hi,hold.reverse.3.ASH.boot_hi,0.59649,59.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.boot-lo,hold.reverse.3.ASH.boot_lo,0.42105,42.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.cal-wilson-hi,hold.reverse.3.ASH.cal_wilson_hi,0.96994,97.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.cal-wilson-lo,hold.reverse.3.ASH.cal_wilson_lo,0.87866,87.9,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.common-shift-kwh-pct,hold.reverse.3.ASH.common_shift_kwh_pct,-5.2903,$-$5.3,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.coverage,hold.reverse.3.ASH.coverage,0.50877,50.9,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.coverage-cal,hold.reverse.3.ASH.coverage_cal,0.9386,93.9,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.false-claim,hold.reverse.3.ASH.false_claim,0.15789,15.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.minclaim-boot-hi,hold.reverse.3.ASH.minclaim_boot_hi,32.41221,32.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.minclaim-boot-lo,hold.reverse.3.ASH.minclaim_boot_lo,24.11811,24.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.minclaim-median-pct,hold.reverse.3.ASH.minclaim_median_pct,28.55612,28.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.miss-upper-lt0,hold.reverse.3.ASH.miss_upper_lt0,0.33333,33.3,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.n,hold.reverse.3.ASH.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.placebo-savings-median-pct,hold.reverse.3.ASH.placebo_savings_median_pct,-2.58085,$-$2.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.wilson-hi,hold.reverse.3.ASH.wilson_hi,0.59875,59.9,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.ASH.wilson-lo,hold.reverse.3.ASH.wilson_lo,0.41822,41.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.boot-hi,hold.reverse.3.BAY.boot_hi,0.55263,55.3,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.boot-lo,hold.reverse.3.BAY.boot_lo,0.37719,37.7,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.cal-wilson-hi,hold.reverse.3.BAY.cal_wilson_hi,0.97566,97.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.cal-wilson-lo,hold.reverse.3.BAY.cal_wilson_lo,0.88991,89.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.common-shift-kwh-pct,hold.reverse.3.BAY.common_shift_kwh_pct,-5.17759,$-$5.2,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.coverage,hold.reverse.3.BAY.coverage,0.46491,46.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.coverage-cal,hold.reverse.3.BAY.coverage_cal,0.94737,94.7,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.false-claim,hold.reverse.3.BAY.false_claim,0.18421,18.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.minclaim-boot-hi,hold.reverse.3.BAY.minclaim_boot_hi,32.39704,32.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.minclaim-boot-lo,hold.reverse.3.BAY.minclaim_boot_lo,24.12281,24.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.minclaim-median-pct,hold.reverse.3.BAY.minclaim_median_pct,27.66038,27.7,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.miss-upper-lt0,hold.reverse.3.BAY.miss_upper_lt0,0.35088,35.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.n,hold.reverse.3.BAY.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.placebo-savings-median-pct,hold.reverse.3.BAY.placebo_savings_median_pct,-2.63205,$-$2.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.wilson-hi,hold.reverse.3.BAY.wilson_hi,0.55612,55.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.BAY.wilson-lo,hold.reverse.3.BAY.wilson_lo,0.376,37.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.boot-hi,hold.reverse.3.NW.boot_hi,0.48246,48.2,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.boot-lo,hold.reverse.3.NW.boot_lo,0.29825,29.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.cal-wilson-hi,hold.reverse.3.NW.cal_wilson_hi,0.96994,97.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.cal-wilson-lo,hold.reverse.3.NW.cal_wilson_lo,0.87866,87.9,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.common-shift-kwh-pct,hold.reverse.3.NW.common_shift_kwh_pct,-5.2903,$-$5.3,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.coverage,hold.reverse.3.NW.coverage,0.39474,39.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.coverage-cal,hold.reverse.3.NW.coverage_cal,0.9386,93.9,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.false-claim,hold.reverse.3.NW.false_claim,0.21053,21.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.minclaim-boot-hi,hold.reverse.3.NW.minclaim_boot_hi,30.07224,30.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.minclaim-boot-lo,hold.reverse.3.NW.minclaim_boot_lo,23.77772,23.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.minclaim-median-pct,hold.reverse.3.NW.minclaim_median_pct,26.96574,27.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.miss-upper-lt0,hold.reverse.3.NW.miss_upper_lt0,0.39474,39.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.n,hold.reverse.3.NW.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.placebo-savings-median-pct,hold.reverse.3.NW.placebo_savings_median_pct,-2.58085,$-$2.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.wilson-hi,hold.reverse.3.NW.wilson_hi,0.48649,48.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.NW.wilson-lo,hold.reverse.3.NW.wilson_lo,0.30985,31.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.OLS-ref.coverage,hold.reverse.3.OLS_ref.coverage,0.23684,23.7,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.OLS-ref.false-claim,hold.reverse.3.OLS_ref.false_claim,0.24561,24.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.OLS-ref.n,hold.reverse.3.OLS_ref.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.OLS-ref.wilson-hi,hold.reverse.3.OLS_ref.wilson_hi,0.32266,32.3,P2/coverage_holdout.csv,confirmatory
+hold.reverse.3.OLS-ref.wilson-lo,hold.reverse.3.OLS_ref.wilson_lo,0.16818,16.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.boot-hi,hold.reverse.6.ASH.boot_hi,0.58772,58.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.boot-lo,hold.reverse.6.ASH.boot_lo,0.41228,41.2,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.cal-wilson-hi,hold.reverse.6.ASH.cal_wilson_hi,0.96401,96.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.cal-wilson-lo,hold.reverse.6.ASH.cal_wilson_lo,0.86761,86.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.common-shift-kwh-pct,hold.reverse.6.ASH.common_shift_kwh_pct,-3.55672,$-$3.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.coverage,hold.reverse.6.ASH.coverage,0.5,50.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.coverage-cal,hold.reverse.6.ASH.coverage_cal,0.92982,93.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.false-claim,hold.reverse.6.ASH.false_claim,0.18421,18.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.minclaim-boot-hi,hold.reverse.6.ASH.minclaim_boot_hi,27.5397,27.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.minclaim-boot-lo,hold.reverse.6.ASH.minclaim_boot_lo,20.54169,20.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.minclaim-median-pct,hold.reverse.6.ASH.minclaim_median_pct,24.5219,24.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.miss-upper-lt0,hold.reverse.6.ASH.miss_upper_lt0,0.31579,31.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.n,hold.reverse.6.ASH.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.placebo-savings-median-pct,hold.reverse.6.ASH.placebo_savings_median_pct,-1.10181,$-$1.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.wilson-hi,hold.reverse.6.ASH.wilson_hi,0.59028,59.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.ASH.wilson-lo,hold.reverse.6.ASH.wilson_lo,0.40972,41.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.boot-hi,hold.reverse.6.BAY.boot_hi,0.52632,52.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.boot-lo,hold.reverse.6.BAY.boot_lo,0.35088,35.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.cal-wilson-hi,hold.reverse.6.BAY.cal_wilson_hi,0.95791,95.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.cal-wilson-lo,hold.reverse.6.BAY.cal_wilson_lo,0.85674,85.7,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.common-shift-kwh-pct,hold.reverse.6.BAY.common_shift_kwh_pct,-3.89631,$-$3.9,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.coverage,hold.reverse.6.BAY.coverage,0.4386,43.9,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.coverage-cal,hold.reverse.6.BAY.coverage_cal,0.92105,92.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.false-claim,hold.reverse.6.BAY.false_claim,0.20175,20.2,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.minclaim-boot-hi,hold.reverse.6.BAY.minclaim_boot_hi,25.55567,25.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.minclaim-boot-lo,hold.reverse.6.BAY.minclaim_boot_lo,18.75461,18.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.minclaim-median-pct,hold.reverse.6.BAY.minclaim_median_pct,21.7989,21.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.miss-upper-lt0,hold.reverse.6.BAY.miss_upper_lt0,0.35965,36.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.n,hold.reverse.6.BAY.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.placebo-savings-median-pct,hold.reverse.6.BAY.placebo_savings_median_pct,-1.41262,$-$1.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.wilson-hi,hold.reverse.6.BAY.wilson_hi,0.53021,53.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.BAY.wilson-lo,hold.reverse.6.BAY.wilson_lo,0.35098,35.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.boot-hi,hold.reverse.6.NW.boot_hi,0.49123,49.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.boot-lo,hold.reverse.6.NW.boot_lo,0.30702,30.7,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.cal-wilson-hi,hold.reverse.6.NW.cal_wilson_hi,0.95165,95.2,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.cal-wilson-lo,hold.reverse.6.NW.cal_wilson_lo,0.84603,84.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.common-shift-kwh-pct,hold.reverse.6.NW.common_shift_kwh_pct,-3.55672,$-$3.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.coverage,hold.reverse.6.NW.coverage,0.39474,39.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.coverage-cal,hold.reverse.6.NW.coverage_cal,0.91228,91.2,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.false-claim,hold.reverse.6.NW.false_claim,0.23684,23.7,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.minclaim-boot-hi,hold.reverse.6.NW.minclaim_boot_hi,25.87334,25.9,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.minclaim-boot-lo,hold.reverse.6.NW.minclaim_boot_lo,19.64405,19.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.minclaim-median-pct,hold.reverse.6.NW.minclaim_median_pct,22.58975,22.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.miss-upper-lt0,hold.reverse.6.NW.miss_upper_lt0,0.36842,36.8,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.n,hold.reverse.6.NW.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.placebo-savings-median-pct,hold.reverse.6.NW.placebo_savings_median_pct,-1.10181,$-$1.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.wilson-hi,hold.reverse.6.NW.wilson_hi,0.48649,48.6,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.NW.wilson-lo,hold.reverse.6.NW.wilson_lo,0.30985,31.0,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.OLS-ref.coverage,hold.reverse.6.OLS_ref.coverage,0.21053,21.1,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.OLS-ref.false-claim,hold.reverse.6.OLS_ref.false_claim,0.32456,32.5,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.OLS-ref.n,hold.reverse.6.OLS_ref.n,114,114,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.OLS-ref.wilson-hi,hold.reverse.6.OLS_ref.wilson_hi,0.29417,29.4,P2/coverage_holdout.csv,confirmatory
+hold.reverse.6.OLS-ref.wilson-lo,hold.reverse.6.OLS_ref.wilson_lo,0.14575,14.6,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.forward.ASH.coverage,hold_site.Bull.forward.ASH.coverage,0.5,50.0,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.forward.ASH.coverage-cal,hold_site.Bull.forward.ASH.coverage_cal,0.9717,97.2,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.forward.ASH.minclaim-median-pct,hold_site.Bull.forward.ASH.minclaim_median_pct,25.55502,25.6,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.forward.ASH.n,hold_site.Bull.forward.ASH.n,106,106,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.forward.BAY.coverage,hold_site.Bull.forward.BAY.coverage,0.5,50.0,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.forward.BAY.coverage-cal,hold_site.Bull.forward.BAY.coverage_cal,0.9717,97.2,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.forward.BAY.minclaim-median-pct,hold_site.Bull.forward.BAY.minclaim_median_pct,24.39116,24.4,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.forward.BAY.n,hold_site.Bull.forward.BAY.n,106,106,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.forward.NW.coverage,hold_site.Bull.forward.NW.coverage,0.33962,34.0,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.forward.NW.coverage-cal,hold_site.Bull.forward.NW.coverage_cal,0.9434,94.3,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.forward.NW.minclaim-median-pct,hold_site.Bull.forward.NW.minclaim_median_pct,20.91064,20.9,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.forward.NW.n,hold_site.Bull.forward.NW.n,106,106,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.reverse.ASH.coverage,hold_site.Bull.reverse.ASH.coverage,0.39623,39.6,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.reverse.ASH.coverage-cal,hold_site.Bull.reverse.ASH.coverage_cal,0.93396,93.4,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.reverse.ASH.minclaim-median-pct,hold_site.Bull.reverse.ASH.minclaim_median_pct,18.73224,18.7,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.reverse.ASH.n,hold_site.Bull.reverse.ASH.n,106,106,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.reverse.BAY.coverage,hold_site.Bull.reverse.BAY.coverage,0.37736,37.7,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.reverse.BAY.coverage-cal,hold_site.Bull.reverse.BAY.coverage_cal,0.92453,92.5,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.reverse.BAY.minclaim-median-pct,hold_site.Bull.reverse.BAY.minclaim_median_pct,17.22616,17.2,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.reverse.BAY.n,hold_site.Bull.reverse.BAY.n,106,106,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.reverse.NW.coverage,hold_site.Bull.reverse.NW.coverage,0.30189,30.2,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.reverse.NW.coverage-cal,hold_site.Bull.reverse.NW.coverage_cal,0.93396,93.4,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.reverse.NW.minclaim-median-pct,hold_site.Bull.reverse.NW.minclaim_median_pct,18.83836,18.8,P2/coverage_holdout.csv,confirmatory
+hold-site.Bull.reverse.NW.n,hold_site.Bull.reverse.NW.n,106,106,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.forward.ASH.coverage,hold_site.Gator.forward.ASH.coverage,0.375,37.5,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.forward.ASH.coverage-cal,hold_site.Gator.forward.ASH.coverage_cal,1.0,100.0,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.forward.ASH.minclaim-median-pct,hold_site.Gator.forward.ASH.minclaim_median_pct,37.78504,37.8,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.forward.ASH.n,hold_site.Gator.forward.ASH.n,8,8,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.forward.BAY.coverage,hold_site.Gator.forward.BAY.coverage,0.375,37.5,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.forward.BAY.coverage-cal,hold_site.Gator.forward.BAY.coverage_cal,1.0,100.0,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.forward.BAY.minclaim-median-pct,hold_site.Gator.forward.BAY.minclaim_median_pct,41.18998,41.2,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.forward.BAY.n,hold_site.Gator.forward.BAY.n,8,8,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.forward.NW.coverage,hold_site.Gator.forward.NW.coverage,0.375,37.5,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.forward.NW.coverage-cal,hold_site.Gator.forward.NW.coverage_cal,1.0,100.0,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.forward.NW.minclaim-median-pct,hold_site.Gator.forward.NW.minclaim_median_pct,49.26242,49.3,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.forward.NW.n,hold_site.Gator.forward.NW.n,8,8,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.reverse.ASH.coverage,hold_site.Gator.reverse.ASH.coverage,0.5,50.0,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.reverse.ASH.coverage-cal,hold_site.Gator.reverse.ASH.coverage_cal,0.875,87.5,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.reverse.ASH.minclaim-median-pct,hold_site.Gator.reverse.ASH.minclaim_median_pct,33.43859,33.4,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.reverse.ASH.n,hold_site.Gator.reverse.ASH.n,8,8,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.reverse.BAY.coverage,hold_site.Gator.reverse.BAY.coverage,0.5,50.0,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.reverse.BAY.coverage-cal,hold_site.Gator.reverse.BAY.coverage_cal,0.875,87.5,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.reverse.BAY.minclaim-median-pct,hold_site.Gator.reverse.BAY.minclaim_median_pct,33.80353,33.8,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.reverse.BAY.n,hold_site.Gator.reverse.BAY.n,8,8,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.reverse.NW.coverage,hold_site.Gator.reverse.NW.coverage,0.5,50.0,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.reverse.NW.coverage-cal,hold_site.Gator.reverse.NW.coverage_cal,0.875,87.5,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.reverse.NW.minclaim-median-pct,hold_site.Gator.reverse.NW.minclaim_median_pct,44.35066,44.4,P2/coverage_holdout.csv,confirmatory
+hold-site.Gator.reverse.NW.n,hold_site.Gator.reverse.NW.n,8,8,P2/coverage_holdout.csv,confirmatory
+implant.ASH.0.claim-cal,implant.ASH.0.claim_cal,0.01754,1.8,P2/sub_implant.csv,confirmatory
+implant.ASH.0.claim-raw,implant.ASH.0.claim_raw,0.30702,30.7,P2/sub_implant.csv,confirmatory
+implant.ASH.0.claim-raw.k.count,implant.ASH.0.claim_raw.k.count,35,35,P2/sub_implant.csv,held-out descriptive
+implant.ASH.0.claim-raw.r0,implant.ASH.0.claim_raw.r0,30.702,31,P2/sub_implant.csv (rounded),"confirmatory, rounded"
+implant.ASH.0.claim-raw.wilson-hi,implant.ASH.0.claim_raw.wilson_hi,0.3968259578809966,39.7,P2/sub_implant.csv,held-out descriptive
+implant.ASH.0.claim-raw.wilson-lo,implant.ASH.0.claim_raw.wilson_lo,0.2297910204074166,23.0,P2/sub_implant.csv,held-out descriptive
+implant.ASH.10.claim-cal,implant.ASH.10.claim_cal,0.08772,8.8,P2/sub_implant.csv,confirmatory
+implant.ASH.10.claim-cal.k.count,implant.ASH.10.claim_cal.k.count,10,10,P2/sub_implant.csv (k = rate × n),"confirmatory, secondary"
+implant.ASH.10.claim-cal.r0,implant.ASH.10.claim_cal.r0,8.772,9,P2/sub_implant.csv (rounded),"confirmatory, rounded"
+implant.ASH.10.claim-cal.wilson-hi,implant.ASH.10.claim_cal.wilson_hi,0.15397298479277866,15.4,P2/sub_implant.csv,"confirmatory, secondary"
+implant.ASH.10.claim-cal.wilson-lo,implant.ASH.10.claim_cal.wilson_lo,0.04834510518701332,4.8,P2/sub_implant.csv,"confirmatory, secondary"
+implant.ASH.10.claim-raw,implant.ASH.10.claim_raw,0.78947,78.9,P2/sub_implant.csv,confirmatory
+implant.ASH.10.claim-raw.r0,implant.ASH.10.claim_raw.r0,78.947,79,P2/sub_implant.csv (rounded),"confirmatory, rounded"
+implant.ASH.20.claim-cal,implant.ASH.20.claim_cal,0.36842,36.8,P2/sub_implant.csv,confirmatory
+implant.ASH.20.claim-cal.k.count,implant.ASH.20.claim_cal.k.count,42,42,P2/sub_implant.csv (k = rate × n),"confirmatory, secondary"
+implant.ASH.20.claim-cal.r0,implant.ASH.20.claim_cal.r0,36.842000000000006,37,P2/sub_implant.csv (rounded),"confirmatory, rounded"
+implant.ASH.20.claim-cal.wilson-hi,implant.ASH.20.claim_cal.wilson_hi,0.459909258569067,46.0,P2/sub_implant.csv,"confirmatory, secondary"
+implant.ASH.20.claim-cal.wilson-lo,implant.ASH.20.claim_cal.wilson_lo,0.28551140844576023,28.6,P2/sub_implant.csv,"confirmatory, secondary"
+implant.ASH.20.claim-raw,implant.ASH.20.claim_raw,0.95614,95.6,P2/sub_implant.csv,confirmatory
+implant.ASH.5.claim-cal,implant.ASH.5.claim_cal,0.02632,2.6,P2/sub_implant.csv,confirmatory
+implant.ASH.5.claim-cal.k.count,implant.ASH.5.claim_cal.k.count,3,3,P2/sub_implant.csv (k = rate × n),"confirmatory, secondary"
+implant.ASH.5.claim-cal.wilson-hi,implant.ASH.5.claim_cal.wilson_hi,0.07452484001463822,7.5,P2/sub_implant.csv,"confirmatory, secondary"
+implant.ASH.5.claim-cal.wilson-lo,implant.ASH.5.claim_cal.wilson_lo,0.008989561238739792,0.9,P2/sub_implant.csv,"confirmatory, secondary"
+implant.ASH.5.claim-raw,implant.ASH.5.claim_raw,0.65789,65.8,P2/sub_implant.csv,confirmatory
+implant.ASH.n,implant.ASH.n,114,114,P2/sub_implant.csv,held-out descriptive
+implant.BAY.0.claim-cal,implant.BAY.0.claim_cal,0.01754,1.8,P2/sub_implant.csv,confirmatory
+implant.BAY.0.claim-raw,implant.BAY.0.claim_raw,0.30702,30.7,P2/sub_implant.csv,confirmatory
+implant.BAY.10.claim-cal,implant.BAY.10.claim_cal,0.09649,9.6,P2/sub_implant.csv,confirmatory
+implant.BAY.10.claim-raw,implant.BAY.10.claim_raw,0.79825,79.8,P2/sub_implant.csv,confirmatory
+implant.BAY.20.claim-cal,implant.BAY.20.claim_cal,0.35965,36.0,P2/sub_implant.csv,confirmatory
+implant.BAY.20.claim-raw,implant.BAY.20.claim_raw,0.95614,95.6,P2/sub_implant.csv,confirmatory
+implant.BAY.5.claim-cal,implant.BAY.5.claim_cal,0.02632,2.6,P2/sub_implant.csv,confirmatory
+implant.BAY.5.claim-raw,implant.BAY.5.claim_raw,0.66667,66.7,P2/sub_implant.csv,confirmatory
+implant.NW.0.claim-cal,implant.NW.0.claim_cal,0.03509,3.5,P2/sub_implant.csv,confirmatory
+implant.NW.0.claim-raw,implant.NW.0.claim_raw,0.42982,43.0,P2/sub_implant.csv,confirmatory
+implant.NW.10.claim-cal,implant.NW.10.claim_cal,0.20175,20.2,P2/sub_implant.csv,confirmatory
+implant.NW.10.claim-raw,implant.NW.10.claim_raw,0.87719,87.7,P2/sub_implant.csv,confirmatory
+implant.NW.20.claim-cal,implant.NW.20.claim_cal,0.5,50.0,P2/sub_implant.csv,confirmatory
+implant.NW.20.claim-raw,implant.NW.20.claim_raw,0.96491,96.5,P2/sub_implant.csv,confirmatory
+implant.NW.5.claim-cal,implant.NW.5.claim_cal,0.0614,6.1,P2/sub_implant.csv,confirmatory
+implant.NW.5.claim-raw,implant.NW.5.claim_raw,0.74561,74.6,P2/sub_implant.csv,confirmatory
+lit.gondian.icp.frac,lit.gondian.icp.frac,0.95,95,Gondian 2026 p.17 (≈95 %),literature
+lit.gondian.n,lit.gondian.n,3000,3000,Gondian 2026 p.15,literature
+lit.touzani.cv.frac,lit.touzani.cv.frac,0.637,63.7,Touzani 2019 Table A-7,literature
+lit.touzani.n,lit.touzani.n,69,69,Touzani 2019 p.11,literature
+lit.touzani.uicf.frac,lit.touzani.uicf.frac,0.71,71,Touzani 2019 p.14 (≈71 %),literature
+lit.zou.n,lit.zou.n,639,639,Zou et al. 2026 abstract (OpenAlex),literature
+portfolio.forward.ASH.N20.coverage-i,portfolio.forward.ASH.N20.coverage_i,0.2615,26.2,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N20.coverage-ii,portfolio.forward.ASH.N20.coverage_ii,0.999,99.9,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N20.half-median-i-pct,portfolio.forward.ASH.N20.half_median_i_pct,1.58059,1.6,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N20.half-median-ii-pct,portfolio.forward.ASH.N20.half_median_ii_pct,10.61594,10.6,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N20.half-median-ii-pct.r0,portfolio.forward.ASH.N20.half_median_ii_pct.r0,10.61594,11,P2/sub_portfolio.csv (rounded),"confirmatory, rounded"
+portfolio.forward.ASH.N20.n-portfolios,portfolio.forward.ASH.N20.n_portfolios,2000,2000,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N20.sites,portfolio.forward.ASH.N20.sites,Bull,Bull,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N5.coverage-i,portfolio.forward.ASH.N5.coverage_i,0.37125,37.1,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N5.coverage-ii,portfolio.forward.ASH.N5.coverage_ii,0.99875,99.9,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N5.half-median-i-pct,portfolio.forward.ASH.N5.half_median_i_pct,3.79768,3.8,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N5.half-median-ii-pct,portfolio.forward.ASH.N5.half_median_ii_pct,25.50689,25.5,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N5.n-portfolios,portfolio.forward.ASH.N5.n_portfolios,4000,4000,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N5.sites,portfolio.forward.ASH.N5.sites,Bull;Gator,Bull;Gator,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N50.coverage-i,portfolio.forward.ASH.N50.coverage_i,0.0225,2.2,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N50.coverage-ii,portfolio.forward.ASH.N50.coverage_ii,1.0,100.0,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N50.half-median-i-pct,portfolio.forward.ASH.N50.half_median_i_pct,1.28619,1.3,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N50.half-median-ii-pct,portfolio.forward.ASH.N50.half_median_ii_pct,8.63864,8.6,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N50.n-portfolios,portfolio.forward.ASH.N50.n_portfolios,2000,2000,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.ASH.N50.sites,portfolio.forward.ASH.N50.sites,Bull,Bull,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N20.coverage-i,portfolio.forward.BAY.N20.coverage_i,0.2665,26.7,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N20.coverage-ii,portfolio.forward.BAY.N20.coverage_ii,0.999,99.9,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N20.half-median-i-pct,portfolio.forward.BAY.N20.half_median_i_pct,1.50754,1.5,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N20.half-median-ii-pct,portfolio.forward.BAY.N20.half_median_ii_pct,9.42807,9.4,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N20.n-portfolios,portfolio.forward.BAY.N20.n_portfolios,2000,2000,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N20.sites,portfolio.forward.BAY.N20.sites,Bull,Bull,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N5.coverage-i,portfolio.forward.BAY.N5.coverage_i,0.3695,37.0,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N5.coverage-ii,portfolio.forward.BAY.N5.coverage_ii,0.9985,99.9,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N5.half-median-i-pct,portfolio.forward.BAY.N5.half_median_i_pct,4.41771,4.4,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N5.half-median-ii-pct,portfolio.forward.BAY.N5.half_median_ii_pct,27.62806,27.6,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N5.n-portfolios,portfolio.forward.BAY.N5.n_portfolios,4000,4000,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N5.sites,portfolio.forward.BAY.N5.sites,Bull;Gator,Bull;Gator,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N50.coverage-i,portfolio.forward.BAY.N50.coverage_i,0.033,3.3,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N50.coverage-ii,portfolio.forward.BAY.N50.coverage_ii,1.0,100.0,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N50.half-median-i-pct,portfolio.forward.BAY.N50.half_median_i_pct,1.07217,1.1,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N50.half-median-ii-pct,portfolio.forward.BAY.N50.half_median_ii_pct,6.7053,6.7,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N50.n-portfolios,portfolio.forward.BAY.N50.n_portfolios,2000,2000,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.BAY.N50.sites,portfolio.forward.BAY.N50.sites,Bull,Bull,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N20.coverage-i,portfolio.forward.NW.N20.coverage_i,0.119,11.9,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N20.coverage-ii,portfolio.forward.NW.N20.coverage_ii,0.9735,97.4,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N20.half-median-i-pct,portfolio.forward.NW.N20.half_median_i_pct,0.91509,0.9,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N20.half-median-ii-pct,portfolio.forward.NW.N20.half_median_ii_pct,7.22258,7.2,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N20.n-portfolios,portfolio.forward.NW.N20.n_portfolios,2000,2000,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N20.sites,portfolio.forward.NW.N20.sites,Bull,Bull,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N5.coverage-i,portfolio.forward.NW.N5.coverage_i,0.271,27.1,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N5.coverage-ii,portfolio.forward.NW.N5.coverage_ii,0.99425,99.4,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N5.half-median-i-pct,portfolio.forward.NW.N5.half_median_i_pct,4.1381,4.1,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N5.half-median-ii-pct,portfolio.forward.NW.N5.half_median_ii_pct,32.66093,32.7,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N5.n-portfolios,portfolio.forward.NW.N5.n_portfolios,4000,4000,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N5.sites,portfolio.forward.NW.N5.sites,Bull;Gator,Bull;Gator,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N50.coverage-i,portfolio.forward.NW.N50.coverage_i,0.004,0.4,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N50.coverage-ii,portfolio.forward.NW.N50.coverage_ii,0.9275,92.8,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N50.half-median-i-pct,portfolio.forward.NW.N50.half_median_i_pct,0.62043,0.6,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N50.half-median-ii-pct,portfolio.forward.NW.N50.half_median_ii_pct,4.89692,4.9,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N50.n-portfolios,portfolio.forward.NW.N50.n_portfolios,2000,2000,P2/sub_portfolio.csv,confirmatory
+portfolio.forward.NW.N50.sites,portfolio.forward.NW.N50.sites,Bull,Bull,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N20.coverage-i,portfolio.reverse.ASH.N20.coverage_i,0.136,13.6,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N20.coverage-ii,portfolio.reverse.ASH.N20.coverage_ii,0.954,95.4,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N20.half-median-i-pct,portfolio.reverse.ASH.N20.half_median_i_pct,1.10083,1.1,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N20.half-median-ii-pct,portfolio.reverse.ASH.N20.half_median_ii_pct,6.46736,6.5,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N20.half-median-ii-pct.r0,portfolio.reverse.ASH.N20.half_median_ii_pct.r0,6.46736,6,P2/sub_portfolio.csv (rounded),"confirmatory, rounded"
+portfolio.reverse.ASH.N20.n-portfolios,portfolio.reverse.ASH.N20.n_portfolios,2000,2000,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N20.sites,portfolio.reverse.ASH.N20.sites,Bull,Bull,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N5.coverage-i,portfolio.reverse.ASH.N5.coverage_i,0.23375,23.4,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N5.coverage-ii,portfolio.reverse.ASH.N5.coverage_ii,0.96475,96.5,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N5.half-median-i-pct,portfolio.reverse.ASH.N5.half_median_i_pct,3.45633,3.5,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N5.half-median-ii-pct,portfolio.reverse.ASH.N5.half_median_ii_pct,20.30589,20.3,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N5.n-portfolios,portfolio.reverse.ASH.N5.n_portfolios,4000,4000,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N5.sites,portfolio.reverse.ASH.N5.sites,Bull;Gator,Bull;Gator,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N50.coverage-i,portfolio.reverse.ASH.N50.coverage_i,0.0055,0.5,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N50.coverage-ii,portfolio.reverse.ASH.N50.coverage_ii,0.9405,94.0,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N50.half-median-i-pct,portfolio.reverse.ASH.N50.half_median_i_pct,0.79873,0.8,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N50.half-median-ii-pct,portfolio.reverse.ASH.N50.half_median_ii_pct,4.69254,4.7,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N50.n-portfolios,portfolio.reverse.ASH.N50.n_portfolios,2000,2000,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.ASH.N50.sites,portfolio.reverse.ASH.N50.sites,Bull,Bull,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N20.coverage-i,portfolio.reverse.BAY.N20.coverage_i,0.1145,11.5,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N20.coverage-ii,portfolio.reverse.BAY.N20.coverage_ii,0.9135,91.3,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N20.half-median-i-pct,portfolio.reverse.BAY.N20.half_median_i_pct,1.0423,1.0,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N20.half-median-ii-pct,portfolio.reverse.BAY.N20.half_median_ii_pct,5.8046,5.8,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N20.n-portfolios,portfolio.reverse.BAY.N20.n_portfolios,2000,2000,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N20.sites,portfolio.reverse.BAY.N20.sites,Bull,Bull,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N5.coverage-i,portfolio.reverse.BAY.N5.coverage_i,0.28575,28.6,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N5.coverage-ii,portfolio.reverse.BAY.N5.coverage_ii,0.95425,95.4,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N5.half-median-i-pct,portfolio.reverse.BAY.N5.half_median_i_pct,3.69502,3.7,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N5.half-median-ii-pct,portfolio.reverse.BAY.N5.half_median_ii_pct,20.57757,20.6,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N5.n-portfolios,portfolio.reverse.BAY.N5.n_portfolios,4000,4000,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N5.sites,portfolio.reverse.BAY.N5.sites,Bull;Gator,Bull;Gator,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N50.coverage-i,portfolio.reverse.BAY.N50.coverage_i,0.005,0.5,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N50.coverage-ii,portfolio.reverse.BAY.N50.coverage_ii,0.8625,86.2,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N50.half-median-i-pct,portfolio.reverse.BAY.N50.half_median_i_pct,0.75365,0.8,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N50.half-median-ii-pct,portfolio.reverse.BAY.N50.half_median_ii_pct,4.19708,4.2,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N50.n-portfolios,portfolio.reverse.BAY.N50.n_portfolios,2000,2000,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.BAY.N50.sites,portfolio.reverse.BAY.N50.sites,Bull,Bull,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N20.coverage-i,portfolio.reverse.NW.N20.coverage_i,0.096,9.6,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N20.coverage-ii,portfolio.reverse.NW.N20.coverage_ii,0.9465,94.7,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N20.half-median-i-pct,portfolio.reverse.NW.N20.half_median_i_pct,0.81723,0.8,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N20.half-median-ii-pct,portfolio.reverse.NW.N20.half_median_ii_pct,6.18751,6.2,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N20.n-portfolios,portfolio.reverse.NW.N20.n_portfolios,2000,2000,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N20.sites,portfolio.reverse.NW.N20.sites,Bull,Bull,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N5.coverage-i,portfolio.reverse.NW.N5.coverage_i,0.19575,19.6,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N5.coverage-ii,portfolio.reverse.NW.N5.coverage_ii,0.971,97.1,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N5.half-median-i-pct,portfolio.reverse.NW.N5.half_median_i_pct,3.09443,3.1,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N5.half-median-ii-pct,portfolio.reverse.NW.N5.half_median_ii_pct,23.42903,23.4,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N5.n-portfolios,portfolio.reverse.NW.N5.n_portfolios,4000,4000,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N5.sites,portfolio.reverse.NW.N5.sites,Bull;Gator,Bull;Gator,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N50.coverage-i,portfolio.reverse.NW.N50.coverage_i,0.004,0.4,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N50.coverage-ii,portfolio.reverse.NW.N50.coverage_ii,0.929,92.9,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N50.half-median-i-pct,portfolio.reverse.NW.N50.half_median_i_pct,0.60823,0.6,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N50.half-median-ii-pct,portfolio.reverse.NW.N50.half_median_ii_pct,4.60513,4.6,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N50.n-portfolios,portfolio.reverse.NW.N50.n_portfolios,2000,2000,P2/sub_portfolio.csv,confirmatory
+portfolio.reverse.NW.N50.sites,portfolio.reverse.NW.N50.sites,Bull,Bull,P2/sub_portfolio.csv,confirmatory
+posthoc.Bear.forward.ASH.coverage,posthoc.Bear.forward.ASH.coverage,0.4225352112676056,42.3,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bear.forward.ASH.n,posthoc.Bear.forward.ASH.n,71,71,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bear.forward.BAY.coverage,posthoc.Bear.forward.BAY.coverage,0.4225352112676056,42.3,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bear.forward.BAY.n,posthoc.Bear.forward.BAY.n,71,71,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bear.forward.NW.coverage,posthoc.Bear.forward.NW.coverage,0.36619718309859156,36.6,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bear.forward.NW.n,posthoc.Bear.forward.NW.n,71,71,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bear.reverse.ASH.coverage,posthoc.Bear.reverse.ASH.coverage,0.38028169014084506,38.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bear.reverse.ASH.n,posthoc.Bear.reverse.ASH.n,71,71,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bear.reverse.BAY.coverage,posthoc.Bear.reverse.BAY.coverage,0.39436619718309857,39.4,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bear.reverse.BAY.n,posthoc.Bear.reverse.BAY.n,71,71,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bear.reverse.NW.coverage,posthoc.Bear.reverse.NW.coverage,0.323943661971831,32.4,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bear.reverse.NW.n,posthoc.Bear.reverse.NW.n,71,71,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bull.forward.ASH.coverage,posthoc.Bull.forward.ASH.coverage,0.5,50.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bull.forward.ASH.n,posthoc.Bull.forward.ASH.n,106,106,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bull.forward.BAY.coverage,posthoc.Bull.forward.BAY.coverage,0.5,50.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bull.forward.BAY.n,posthoc.Bull.forward.BAY.n,106,106,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bull.forward.NW.coverage,posthoc.Bull.forward.NW.coverage,0.33962264150943394,34.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bull.forward.NW.n,posthoc.Bull.forward.NW.n,106,106,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bull.reverse.ASH.coverage,posthoc.Bull.reverse.ASH.coverage,0.39622641509433965,39.6,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bull.reverse.ASH.n,posthoc.Bull.reverse.ASH.n,106,106,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bull.reverse.BAY.coverage,posthoc.Bull.reverse.BAY.coverage,0.37735849056603776,37.7,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bull.reverse.BAY.n,posthoc.Bull.reverse.BAY.n,106,106,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bull.reverse.NW.coverage,posthoc.Bull.reverse.NW.coverage,0.3018867924528302,30.2,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Bull.reverse.NW.n,posthoc.Bull.reverse.NW.n,106,106,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Eagle.forward.ASH.coverage,posthoc.Eagle.forward.ASH.coverage,0.42105263157894735,42.1,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Eagle.forward.ASH.n,posthoc.Eagle.forward.ASH.n,57,57,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Eagle.forward.BAY.coverage,posthoc.Eagle.forward.BAY.coverage,0.42105263157894735,42.1,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Eagle.forward.BAY.n,posthoc.Eagle.forward.BAY.n,57,57,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Eagle.forward.NW.coverage,posthoc.Eagle.forward.NW.coverage,0.3684210526315789,36.8,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Eagle.forward.NW.n,posthoc.Eagle.forward.NW.n,57,57,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Eagle.reverse.ASH.coverage,posthoc.Eagle.reverse.ASH.coverage,0.45614035087719296,45.6,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Eagle.reverse.ASH.n,posthoc.Eagle.reverse.ASH.n,57,57,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Eagle.reverse.BAY.coverage,posthoc.Eagle.reverse.BAY.coverage,0.42105263157894735,42.1,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Eagle.reverse.BAY.n,posthoc.Eagle.reverse.BAY.n,57,57,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Eagle.reverse.NW.coverage,posthoc.Eagle.reverse.NW.coverage,0.3333333333333333,33.3,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Eagle.reverse.NW.n,posthoc.Eagle.reverse.NW.n,57,57,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Fox.forward.ASH.coverage,posthoc.Fox.forward.ASH.coverage,0.39316239316239315,39.3,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Fox.forward.ASH.n,posthoc.Fox.forward.ASH.n,117,117,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Fox.forward.BAY.coverage,posthoc.Fox.forward.BAY.coverage,0.42735042735042733,42.7,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Fox.forward.BAY.n,posthoc.Fox.forward.BAY.n,117,117,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Fox.forward.NW.coverage,posthoc.Fox.forward.NW.coverage,0.3076923076923077,30.8,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Fox.forward.NW.n,posthoc.Fox.forward.NW.n,117,117,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Fox.reverse.ASH.coverage,posthoc.Fox.reverse.ASH.coverage,0.4444444444444444,44.4,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Fox.reverse.ASH.n,posthoc.Fox.reverse.ASH.n,117,117,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Fox.reverse.BAY.coverage,posthoc.Fox.reverse.BAY.coverage,0.4444444444444444,44.4,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Fox.reverse.BAY.n,posthoc.Fox.reverse.BAY.n,117,117,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Fox.reverse.NW.coverage,posthoc.Fox.reverse.NW.coverage,0.358974358974359,35.9,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Fox.reverse.NW.n,posthoc.Fox.reverse.NW.n,117,117,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Gator.forward.ASH.coverage,posthoc.Gator.forward.ASH.coverage,0.375,37.5,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Gator.forward.ASH.n,posthoc.Gator.forward.ASH.n,8,8,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Gator.forward.BAY.coverage,posthoc.Gator.forward.BAY.coverage,0.375,37.5,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Gator.forward.BAY.n,posthoc.Gator.forward.BAY.n,8,8,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Gator.forward.NW.coverage,posthoc.Gator.forward.NW.coverage,0.375,37.5,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Gator.forward.NW.n,posthoc.Gator.forward.NW.n,8,8,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Gator.reverse.ASH.coverage,posthoc.Gator.reverse.ASH.coverage,0.5,50.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Gator.reverse.ASH.n,posthoc.Gator.reverse.ASH.n,8,8,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Gator.reverse.BAY.coverage,posthoc.Gator.reverse.BAY.coverage,0.5,50.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Gator.reverse.BAY.n,posthoc.Gator.reverse.BAY.n,8,8,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Gator.reverse.NW.coverage,posthoc.Gator.reverse.NW.coverage,0.5,50.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Gator.reverse.NW.n,posthoc.Gator.reverse.NW.n,8,8,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Hog.forward.ASH.coverage,posthoc.Hog.forward.ASH.coverage,0.4461538461538462,44.6,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Hog.forward.ASH.n,posthoc.Hog.forward.ASH.n,130,130,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Hog.forward.BAY.coverage,posthoc.Hog.forward.BAY.coverage,0.45384615384615384,45.4,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Hog.forward.BAY.n,posthoc.Hog.forward.BAY.n,130,130,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Hog.forward.NW.coverage,posthoc.Hog.forward.NW.coverage,0.38461538461538464,38.5,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Hog.forward.NW.n,posthoc.Hog.forward.NW.n,130,130,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Hog.reverse.ASH.coverage,posthoc.Hog.reverse.ASH.coverage,0.4846153846153846,48.5,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Hog.reverse.ASH.n,posthoc.Hog.reverse.ASH.n,130,130,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Hog.reverse.BAY.coverage,posthoc.Hog.reverse.BAY.coverage,0.47692307692307695,47.7,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Hog.reverse.BAY.n,posthoc.Hog.reverse.BAY.n,130,130,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Hog.reverse.NW.coverage,posthoc.Hog.reverse.NW.coverage,0.38461538461538464,38.5,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Hog.reverse.NW.n,posthoc.Hog.reverse.NW.n,130,130,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Moose.forward.ASH.coverage,posthoc.Moose.forward.ASH.coverage,0.0,0.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Moose.forward.ASH.n,posthoc.Moose.forward.ASH.n,6,6,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Moose.forward.BAY.coverage,posthoc.Moose.forward.BAY.coverage,0.0,0.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Moose.forward.BAY.n,posthoc.Moose.forward.BAY.n,6,6,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Moose.forward.NW.coverage,posthoc.Moose.forward.NW.coverage,0.0,0.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Moose.forward.NW.n,posthoc.Moose.forward.NW.n,6,6,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Moose.reverse.ASH.coverage,posthoc.Moose.reverse.ASH.coverage,0.0,0.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Moose.reverse.ASH.n,posthoc.Moose.reverse.ASH.n,6,6,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Moose.reverse.BAY.coverage,posthoc.Moose.reverse.BAY.coverage,0.0,0.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Moose.reverse.BAY.n,posthoc.Moose.reverse.BAY.n,6,6,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Moose.reverse.NW.coverage,posthoc.Moose.reverse.NW.coverage,0.0,0.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Moose.reverse.NW.n,posthoc.Moose.reverse.NW.n,6,6,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Peacock.forward.ASH.coverage,posthoc.Peacock.forward.ASH.coverage,0.2571428571428571,25.7,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Peacock.forward.ASH.n,posthoc.Peacock.forward.ASH.n,35,35,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Peacock.forward.BAY.coverage,posthoc.Peacock.forward.BAY.coverage,0.2571428571428571,25.7,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Peacock.forward.BAY.n,posthoc.Peacock.forward.BAY.n,35,35,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Peacock.forward.NW.coverage,posthoc.Peacock.forward.NW.coverage,0.17142857142857143,17.1,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Peacock.forward.NW.n,posthoc.Peacock.forward.NW.n,35,35,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Peacock.reverse.ASH.coverage,posthoc.Peacock.reverse.ASH.coverage,0.22857142857142856,22.9,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Peacock.reverse.ASH.n,posthoc.Peacock.reverse.ASH.n,35,35,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Peacock.reverse.BAY.coverage,posthoc.Peacock.reverse.BAY.coverage,0.17142857142857143,17.1,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Peacock.reverse.BAY.n,posthoc.Peacock.reverse.BAY.n,35,35,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Peacock.reverse.NW.coverage,posthoc.Peacock.reverse.NW.coverage,0.11428571428571428,11.4,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Peacock.reverse.NW.n,posthoc.Peacock.reverse.NW.n,35,35,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Rat.forward.ASH.coverage,posthoc.Rat.forward.ASH.coverage,0.3884297520661157,38.8,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Rat.forward.ASH.n,posthoc.Rat.forward.ASH.n,242,242,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Rat.forward.BAY.coverage,posthoc.Rat.forward.BAY.coverage,0.384297520661157,38.4,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Rat.forward.BAY.n,posthoc.Rat.forward.BAY.n,242,242,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Rat.forward.NW.coverage,posthoc.Rat.forward.NW.coverage,0.2892561983471074,28.9,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Rat.forward.NW.n,posthoc.Rat.forward.NW.n,242,242,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Rat.reverse.ASH.coverage,posthoc.Rat.reverse.ASH.coverage,0.4090909090909091,40.9,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Rat.reverse.ASH.n,posthoc.Rat.reverse.ASH.n,242,242,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Rat.reverse.BAY.coverage,posthoc.Rat.reverse.BAY.coverage,0.39669421487603307,39.7,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Rat.reverse.BAY.n,posthoc.Rat.reverse.BAY.n,242,242,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Rat.reverse.NW.coverage,posthoc.Rat.reverse.NW.coverage,0.32231404958677684,32.2,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Rat.reverse.NW.n,posthoc.Rat.reverse.NW.n,242,242,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Robin.forward.ASH.coverage,posthoc.Robin.forward.ASH.coverage,0.36363636363636365,36.4,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Robin.forward.ASH.n,posthoc.Robin.forward.ASH.n,22,22,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Robin.forward.BAY.coverage,posthoc.Robin.forward.BAY.coverage,0.4090909090909091,40.9,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Robin.forward.BAY.n,posthoc.Robin.forward.BAY.n,22,22,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Robin.forward.NW.coverage,posthoc.Robin.forward.NW.coverage,0.22727272727272727,22.7,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Robin.forward.NW.n,posthoc.Robin.forward.NW.n,22,22,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Robin.reverse.ASH.coverage,posthoc.Robin.reverse.ASH.coverage,0.5,50.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Robin.reverse.ASH.n,posthoc.Robin.reverse.ASH.n,22,22,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Robin.reverse.BAY.coverage,posthoc.Robin.reverse.BAY.coverage,0.5,50.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Robin.reverse.BAY.n,posthoc.Robin.reverse.BAY.n,22,22,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Robin.reverse.NW.coverage,posthoc.Robin.reverse.NW.coverage,0.4090909090909091,40.9,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Robin.reverse.NW.n,posthoc.Robin.reverse.NW.n,22,22,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Wolf.forward.ASH.coverage,posthoc.Wolf.forward.ASH.coverage,0.4117647058823529,41.2,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Wolf.forward.ASH.n,posthoc.Wolf.forward.ASH.n,34,34,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Wolf.forward.BAY.coverage,posthoc.Wolf.forward.BAY.coverage,0.4411764705882353,44.1,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Wolf.forward.BAY.n,posthoc.Wolf.forward.BAY.n,34,34,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Wolf.forward.NW.coverage,posthoc.Wolf.forward.NW.coverage,0.4117647058823529,41.2,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Wolf.forward.NW.n,posthoc.Wolf.forward.NW.n,34,34,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Wolf.reverse.ASH.coverage,posthoc.Wolf.reverse.ASH.coverage,0.4117647058823529,41.2,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Wolf.reverse.ASH.n,posthoc.Wolf.reverse.ASH.n,34,34,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Wolf.reverse.BAY.coverage,posthoc.Wolf.reverse.BAY.coverage,0.4411764705882353,44.1,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Wolf.reverse.BAY.n,posthoc.Wolf.reverse.BAY.n,34,34,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Wolf.reverse.NW.coverage,posthoc.Wolf.reverse.NW.coverage,0.38235294117647056,38.2,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.Wolf.reverse.NW.n,posthoc.Wolf.reverse.NW.n,34,34,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.allsites.cov-max,posthoc.allsites.cov_max,0.5,50.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.allsites.cov-min,posthoc.allsites.cov_min,0.0,0.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.cells.count,posthoc.cells.count,66,66,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.range.forward.ASH.cov-max,posthoc.range.forward.ASH.cov_max,0.5,50.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.range.forward.ASH.cov-min,posthoc.range.forward.ASH.cov_min,0.0,0.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.range.forward.BAY.cov-max,posthoc.range.forward.BAY.cov_max,0.5,50.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.range.forward.BAY.cov-min,posthoc.range.forward.BAY.cov_min,0.0,0.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.range.forward.NW.cov-max,posthoc.range.forward.NW.cov_max,0.4117647058823529,41.2,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.range.forward.NW.cov-min,posthoc.range.forward.NW.cov_min,0.0,0.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.range.reverse.ASH.cov-max,posthoc.range.reverse.ASH.cov_max,0.5,50.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.range.reverse.ASH.cov-min,posthoc.range.reverse.ASH.cov_min,0.0,0.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.range.reverse.BAY.cov-max,posthoc.range.reverse.BAY.cov_max,0.5,50.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.range.reverse.BAY.cov-min,posthoc.range.reverse.BAY.cov_min,0.0,0.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.range.reverse.NW.cov-max,posthoc.range.reverse.NW.cov_max,0.5,50.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.range.reverse.NW.cov-min,posthoc.range.reverse.NW.cov_min,0.0,0.0,P3/table_sites_posthoc.csv,descriptive post hoc
+posthoc.sites-below70.count,posthoc.sites_below70.count,63,63,P3/table_sites_posthoc.csv,descriptive post hoc
+prereg.sha256.a,prereg.sha256.a,fc357d345b7257851abc4be5e53a395e,fc357d345b7257851abc4be5e53a395e,prereg/PREREG_N01.sha256,design
+prereg.sha256.b,prereg.sha256.b,ee5d0e499e3db49e172d25ab3548ed8e,ee5d0e499e3db49e172d25ab3548ed8e,prereg/PREREG_N01.sha256,design
+prereg.time,prereg.time,2026-11-30T21:16:11+07:00,"30 November 2026, 21:16:11 (UTC+7)",prereg/PREREG_N01.sha256,design
+r2.fit.cv.forward.median-pct,r2.fit.cv.forward.median_pct,12.38935,12.4,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.cv.forward.q25-pct,r2.fit.cv.forward.q25_pct,8.64094,8.6,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.cv.forward.q75-pct,r2.fit.cv.forward.q75_pct,18.18705,18.2,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.cv.reverse.median-pct,r2.fit.cv.reverse.median_pct,13.0072,13.0,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.cv.reverse.q25-pct,r2.fit.cv.reverse.q25_pct,9.23767,9.2,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.cv.reverse.q75-pct,r2.fit.cv.reverse.q75_pct,19.6417,19.6,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.cvqQ1.coverage,r2.fit.forward.cvqQ1.coverage,0.25698,25.7,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.cvqQ1.n,r2.fit.forward.cvqQ1.n,179,179,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.cvqQ2.coverage,r2.fit.forward.cvqQ2.coverage,0.34831,34.8,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.cvqQ2.n,r2.fit.forward.cvqQ2.n,178,178,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.cvqQ3.coverage,r2.fit.forward.cvqQ3.coverage,0.4382,43.8,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.cvqQ3.n,r2.fit.forward.cvqQ3.n,178,178,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.cvqQ4.coverage,r2.fit.forward.cvqQ4.coverage,0.5419,54.2,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.cvqQ4.n,r2.fit.forward.cvqQ4.n,179,179,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.g14h-fail.coverage,r2.fit.forward.g14h-fail.coverage,0.59574,59.6,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.g14h-fail.n,r2.fit.forward.g14h-fail.n,47,47,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.g14h-pass.coverage,r2.fit.forward.g14h-pass.coverage,0.38231,38.2,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.g14h-pass.n,r2.fit.forward.g14h-pass.n,667,667,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.g14m-fail.coverage,r2.fit.forward.g14m-fail.coverage,0.52157,52.2,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.g14m-fail.n,r2.fit.forward.g14m-fail.n,255,255,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.g14m-pass.coverage,r2.fit.forward.g14m-pass.coverage,0.3268,32.7,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.forward.g14m-pass.n,r2.fit.forward.g14m-pass.n,459,459,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.nmbe.absmax-pct,r2.fit.nmbe.absmax_pct,0.0,0.0,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.cvqQ1.coverage,r2.fit.reverse.cvqQ1.coverage,0.26816,26.8,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.cvqQ1.n,r2.fit.reverse.cvqQ1.n,179,179,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.cvqQ2.coverage,r2.fit.reverse.cvqQ2.coverage,0.40449,40.4,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.cvqQ2.n,r2.fit.reverse.cvqQ2.n,178,178,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.cvqQ3.coverage,r2.fit.reverse.cvqQ3.coverage,0.47191,47.2,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.cvqQ3.n,r2.fit.reverse.cvqQ3.n,178,178,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.cvqQ4.coverage,r2.fit.reverse.cvqQ4.coverage,0.53631,53.6,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.cvqQ4.n,r2.fit.reverse.cvqQ4.n,179,179,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.g14h-fail.coverage,r2.fit.reverse.g14h-fail.coverage,0.59016,59.0,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.g14h-fail.n,r2.fit.reverse.g14h-fail.n,61,61,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.g14h-pass.coverage,r2.fit.reverse.g14h-pass.coverage,0.40429,40.4,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.g14h-pass.n,r2.fit.reverse.g14h-pass.n,653,653,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.g14m-fail.coverage,r2.fit.reverse.g14m-fail.coverage,0.50178,50.2,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.g14m-fail.n,r2.fit.reverse.g14m-fail.n,281,281,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.g14m-pass.coverage,r2.fit.reverse.g14m-pass.coverage,0.36721,36.7,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.fit.reverse.g14m-pass.n,r2.fit.reverse.g14m-pass.n,433,433,P3/explore_r2/fit_strata.csv,"exploratory, post-review"
+r2.icc.sav.max,r2.icc.sav.max,0.00109,0.001,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.icc.z.max,r2.icc.z.max,0.02685,0.027,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.loso.ASH.forward.below90.count,r2.loso.ASH.forward.below90.count,1,1,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.forward.cal-wilson-hi,r2.loso.ASH.forward.cal_wilson_hi,0.96098,96.1,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.forward.cal-wilson-lo,r2.loso.ASH.forward.cal_wilson_lo,0.92779,92.8,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.forward.cov-sitemax,r2.loso.ASH.forward.cov_sitemax,1.0,100.0,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.forward.cov-sitemin,r2.loso.ASH.forward.cov_sitemin,0.86364,86.4,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.forward.coverage-cal,r2.loso.ASH.forward.coverage_cal,0.94678,94.7,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.forward.minclaim-median-pct,r2.loso.ASH.forward.minclaim_median_pct,25.29207,25.3,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.minclaim-max-pct,r2.loso.ASH.minclaim_max_pct,25.29207,25.3,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.minclaim-min-pct,r2.loso.ASH.minclaim_min_pct,22.55134,22.6,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.reverse.below90.count,r2.loso.ASH.reverse.below90.count,1,1,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.reverse.cal-wilson-hi,r2.loso.ASH.reverse.cal_wilson_hi,0.96454,96.5,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.reverse.cal-wilson-lo,r2.loso.ASH.reverse.cal_wilson_lo,0.93259,93.3,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.reverse.cov-sitemax,r2.loso.ASH.reverse.cov_sitemax,1.0,100.0,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.reverse.cov-sitemin,r2.loso.ASH.reverse.cov_sitemin,0.83333,83.3,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.reverse.coverage-cal,r2.loso.ASH.reverse.coverage_cal,0.95098,95.1,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.ASH.reverse.minclaim-median-pct,r2.loso.ASH.reverse.minclaim_median_pct,22.55134,22.6,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.forward.below90.count,r2.loso.BAY.forward.below90.count,0,0,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.forward.cal-wilson-hi,r2.loso.BAY.forward.cal_wilson_hi,0.96217,96.2,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.forward.cal-wilson-lo,r2.loso.BAY.forward.cal_wilson_lo,0.92939,92.9,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.forward.cov-sitemax,r2.loso.BAY.forward.cov_sitemax,1.0,100.0,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.forward.cov-sitemin,r2.loso.BAY.forward.cov_sitemin,0.90909,90.9,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.forward.coverage-cal,r2.loso.BAY.forward.coverage_cal,0.94818,94.8,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.forward.minclaim-median-pct,r2.loso.BAY.forward.minclaim_median_pct,25.0026,25.0,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.reverse.below90.count,r2.loso.BAY.reverse.below90.count,1,1,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.reverse.cal-wilson-hi,r2.loso.BAY.reverse.cal_wilson_hi,0.96336,96.3,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.reverse.cal-wilson-lo,r2.loso.BAY.reverse.cal_wilson_lo,0.93099,93.1,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.reverse.cov-sitemax,r2.loso.BAY.reverse.cov_sitemax,1.0,100.0,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.reverse.cov-sitemin,r2.loso.BAY.reverse.cov_sitemin,0.83333,83.3,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.reverse.coverage-cal,r2.loso.BAY.reverse.coverage_cal,0.94958,95.0,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.BAY.reverse.minclaim-median-pct,r2.loso.BAY.reverse.minclaim_median_pct,22.51283,22.5,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.forward.below90.count,r2.loso.NW.forward.below90.count,0,0,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.forward.cal-wilson-hi,r2.loso.NW.forward.cal_wilson_hi,0.95979,96.0,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.forward.cal-wilson-lo,r2.loso.NW.forward.cal_wilson_lo,0.9262,92.6,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.forward.cov-sitemax,r2.loso.NW.forward.cov_sitemax,1.0,100.0,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.forward.cov-sitemin,r2.loso.NW.forward.cov_sitemin,0.90909,90.9,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.forward.coverage-cal,r2.loso.NW.forward.coverage_cal,0.94538,94.5,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.forward.minclaim-median-pct,r2.loso.NW.forward.minclaim_median_pct,24.57969,24.6,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.reverse.below90.count,r2.loso.NW.reverse.below90.count,1,1,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.reverse.cal-wilson-hi,r2.loso.NW.reverse.cal_wilson_hi,0.96573,96.6,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.reverse.cal-wilson-lo,r2.loso.NW.reverse.cal_wilson_lo,0.93419,93.4,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.reverse.cov-sitemax,r2.loso.NW.reverse.cov_sitemax,1.0,100.0,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.reverse.cov-sitemin,r2.loso.NW.reverse.cov_sitemin,0.83333,83.3,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.reverse.coverage-cal,r2.loso.NW.reverse.coverage_cal,0.95238,95.2,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.NW.reverse.minclaim-median-pct,r2.loso.NW.reverse.minclaim_median_pct,23.36024,23.4,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.all.cov-max,r2.loso.all.cov_max,0.95238,95.2,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.all.cov-max.r0,r2.loso.all.cov_max.r0,95.238,95,P3/explore_r2/loso.csv (rounded),"exploratory, post-review"
+r2.loso.all.cov-min,r2.loso.all.cov_min,0.94538,94.5,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.loso.all.cov-min.r0,r2.loso.all.cov_min.r0,94.538,95,P3/explore_r2/loso.csv (rounded),"exploratory, post-review"
+r2.loso.all.cov-sitemin,r2.loso.all.cov_sitemin,0.83333,83.3,P3/explore_r2/loso.csv,"exploratory, post-review"
+r2.nw.forward.L10.coverage,r2.nw.forward.L10.coverage,0.38796,38.8,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.forward.L10.wilson-hi,r2.nw.forward.L10.wilson_hi,0.42421,42.4,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.forward.L180.coverage,r2.nw.forward.L180.coverage,0.33894,33.9,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.forward.L180.wilson-hi,r2.nw.forward.L180.wilson_hi,0.37444,37.4,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.forward.L30.coverage,r2.nw.forward.L30.coverage,0.46779,46.8,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.forward.L30.wilson-hi,r2.nw.forward.L30.wilson_hi,0.50446,50.4,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.forward.L4.coverage,r2.nw.forward.L4.coverage,0.31933,31.9,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.forward.L4.wilson-hi,r2.nw.forward.L4.wilson_hi,0.35441,35.4,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.forward.L90.coverage,r2.nw.forward.L90.coverage,0.46359,46.4,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.forward.L90.wilson-hi,r2.nw.forward.L90.wilson_hi,0.50026,50.0,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.max.coverage,r2.nw.max.coverage,0.47759,47.8,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.max.coverage.r0,r2.nw.max.coverage.r0,47.759,48,P3/explore_r2/nw_lags.csv (rounded),"exploratory, post-review"
+r2.nw.max.wilson-hi,r2.nw.max.wilson_hi,0.51425,51.4,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.n,r2.nw.n,714,714,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.reverse.L10.coverage,r2.nw.reverse.L10.coverage,0.39496,39.5,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.reverse.L10.wilson-hi,r2.nw.reverse.L10.wilson_hi,0.43128,43.1,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.reverse.L180.coverage,r2.nw.reverse.L180.coverage,0.36695,36.7,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.reverse.L180.wilson-hi,r2.nw.reverse.L180.wilson_hi,0.40292,40.3,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.reverse.L30.coverage,r2.nw.reverse.L30.coverage,0.46218,46.2,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.reverse.L30.wilson-hi,r2.nw.reverse.L30.wilson_hi,0.49886,49.9,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.reverse.L4.coverage,r2.nw.reverse.L4.coverage,0.33333,33.3,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.reverse.L4.wilson-hi,r2.nw.reverse.L4.wilson_hi,0.36872,36.9,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.reverse.L90.coverage,r2.nw.reverse.L90.coverage,0.47759,47.8,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.nw.reverse.L90.wilson-hi,r2.nw.reverse.L90.wilson_hi,0.51425,51.4,P3/explore_r2/nw_lags.csv,"exploratory, post-review"
+r2.qclu.ASH.both.qhat-sitemax,r2.qclu.ASH.both.qhat_sitemax,14.08665,14.09,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.ASH.both.qhat-sitemin,r2.qclu.ASH.both.qhat_sitemin,4.1929,4.19,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.ASH.forward.qhat,r2.qclu.ASH.forward.qhat,6.71645,6.72,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.ASH.forward.qhat-hi,r2.qclu.ASH.forward.qhat_hi,8.10943,8.11,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.ASH.forward.qhat-lo,r2.qclu.ASH.forward.qhat_lo,4.83808,4.84,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.ASH.forward.qhat-sitemax,r2.qclu.ASH.forward.qhat_sitemax,14.08665,14.09,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.ASH.forward.qhat-sitemin,r2.qclu.ASH.forward.qhat_sitemin,4.44718,4.45,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.ASH.reverse.qhat,r2.qclu.ASH.reverse.qhat,5.87499,5.87,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.ASH.reverse.qhat-hi,r2.qclu.ASH.reverse.qhat_hi,6.65115,6.65,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.ASH.reverse.qhat-lo,r2.qclu.ASH.reverse.qhat_lo,5.07886,5.08,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.ASH.reverse.qhat-sitemax,r2.qclu.ASH.reverse.qhat_sitemax,7.71555,7.72,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.ASH.reverse.qhat-sitemin,r2.qclu.ASH.reverse.qhat_sitemin,4.1929,4.19,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.BAY.forward.qhat,r2.qclu.BAY.forward.qhat,6.25393,6.25,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.BAY.forward.qhat-hi,r2.qclu.BAY.forward.qhat_hi,7.78731,7.79,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.BAY.forward.qhat-lo,r2.qclu.BAY.forward.qhat_lo,4.60762,4.61,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.BAY.forward.qhat-sitemax,r2.qclu.BAY.forward.qhat_sitemax,12.52791,12.53,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.BAY.forward.qhat-sitemin,r2.qclu.BAY.forward.qhat_sitemin,3.86304,3.86,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.BAY.reverse.qhat,r2.qclu.BAY.reverse.qhat,5.569,5.57,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.BAY.reverse.qhat-hi,r2.qclu.BAY.reverse.qhat_hi,6.07928,6.08,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.BAY.reverse.qhat-lo,r2.qclu.BAY.reverse.qhat_lo,4.84938,4.85,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.BAY.reverse.qhat-sitemax,r2.qclu.BAY.reverse.qhat_sitemax,7.91919,7.92,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.BAY.reverse.qhat-sitemin,r2.qclu.BAY.reverse.qhat_sitemin,3.91978,3.92,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.NW.forward.qhat,r2.qclu.NW.forward.qhat,7.89273,7.89,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.NW.forward.qhat-hi,r2.qclu.NW.forward.qhat_hi,9.87733,9.88,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.NW.forward.qhat-lo,r2.qclu.NW.forward.qhat_lo,5.81953,5.82,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.NW.forward.qhat-sitemax,r2.qclu.NW.forward.qhat_sitemax,13.49856,13.50,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.NW.forward.qhat-sitemin,r2.qclu.NW.forward.qhat_sitemin,4.05878,4.06,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.NW.reverse.qhat,r2.qclu.NW.reverse.qhat,7.57136,7.57,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.NW.reverse.qhat-hi,r2.qclu.NW.reverse.qhat_hi,8.55679,8.56,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.NW.reverse.qhat-lo,r2.qclu.NW.reverse.qhat_lo,6.17755,6.18,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.NW.reverse.qhat-sitemax,r2.qclu.NW.reverse.qhat_sitemax,10.74993,10.75,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.qclu.NW.reverse.qhat-sitemin,r2.qclu.NW.reverse.qhat_sitemin,5.38965,5.39,P3/explore_r2/qhat_cluster.csv,"exploratory, post-review"
+r2.rawcl.buildings-before.count,r2.rawcl.buildings_before.count,375,375,P3/explore_r2/raw_vs_cleaned.csv,"exploratory, post-review"
+r2.rawcl.hours-after.count,r2.rawcl.hours_after.count,0,0,P3/explore_r2/raw_vs_cleaned.csv,"exploratory, post-review"
+r2.rawcl.hours-before.count,r2.rawcl.hours_before.count,17641,"17{,}641",P3/explore_r2/raw_vs_cleaned.csv,"exploratory, post-review"
+r2.rawcl.n,r2.rawcl.n,714,714,P3/explore_r2/raw_vs_cleaned.csv,"exploratory, post-review"
+r2.scr.T10.forward.coverage,r2.scr.T10.forward.coverage,0.48998,49.0,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T10.forward.minclaim-median-pct,r2.scr.T10.forward.minclaim_median_pct,13.66714,13.7,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T10.forward.n-dropped,r2.scr.T10.forward.n_dropped,165,165,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T10.reverse.coverage,r2.scr.T10.reverse.coverage,0.52583,52.6,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T10.reverse.minclaim-median-pct,r2.scr.T10.reverse.minclaim_median_pct,13.03515,13.0,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T10.reverse.n-dropped,r2.scr.T10.reverse.n_dropped,172,172,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T15.forward.coverage,r2.scr.T15.forward.coverage,0.44935,44.9,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T15.forward.minclaim-median-pct,r2.scr.T15.forward.minclaim_median_pct,15.74092,15.7,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T15.forward.n-dropped,r2.scr.T15.forward.n_dropped,102,102,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T15.reverse.coverage,r2.scr.T15.reverse.coverage,0.48173,48.2,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T15.reverse.minclaim-median-pct,r2.scr.T15.reverse.minclaim_median_pct,14.45728,14.5,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T15.reverse.n-dropped,r2.scr.T15.reverse.n_dropped,112,112,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T20.forward.coverage,r2.scr.T20.forward.coverage,0.42658,42.7,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T20.forward.minclaim-median-pct,r2.scr.T20.forward.minclaim_median_pct,17.83691,17.8,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T20.forward.n-dropped,r2.scr.T20.forward.n_dropped,67,67,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T20.reverse.coverage,r2.scr.T20.reverse.coverage,0.45652,45.7,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T20.reverse.minclaim-median-pct,r2.scr.T20.reverse.minclaim_median_pct,16.11524,16.1,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T20.reverse.n-dropped,r2.scr.T20.reverse.n_dropped,70,70,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T5.both.coverage.r0,r2.scr.T5.both.coverage.r0,66.75999999999999,67,P3/explore_r2/screen_mild.csv (rounded),"exploratory, post-review"
+r2.scr.T5.forward.coverage,r2.scr.T5.forward.coverage,0.65915,65.9,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T5.forward.minclaim-median-pct,r2.scr.T5.forward.minclaim_median_pct,9.72448,9.7,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T5.forward.n-dropped,r2.scr.T5.forward.n_dropped,359,359,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T5.reverse.coverage,r2.scr.T5.reverse.coverage,0.6676,66.8,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T5.reverse.minclaim-median-pct,r2.scr.T5.reverse.minclaim_median_pct,8.54871,8.5,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.scr.T5.reverse.n-dropped,r2.scr.T5.reverse.n_dropped,356,356,P3/explore_r2/screen_mild.csv,"exploratory, post-review"
+r2.uci.explore.adj.maxmin.ratio,r2.uci.explore.adj.maxmin.ratio,2.62949,2.6,P3/explore_r2/uci_pairs.csv,"exploratory, post-review"
+r2.uci.explore.adj.qhat-max,r2.uci.explore.adj.qhat_max,14.96485,14.96,P3/explore_r2/uci_pairs.csv,"exploratory, post-review"
+r2.uci.explore.adj.qhat-min,r2.uci.explore.adj.qhat_min,5.69115,5.69,P3/explore_r2/uci_pairs.csv,"exploratory, post-review"
+r2.uci.explore.bootwidth.ratio-max,r2.uci.explore.bootwidth.ratio_max,2.9532852835709065,3.0,P3/explore_r2/uci_pairs.csv,"exploratory, post-review"
+r2.uci.explore.nonadj.maxmin.ratio,r2.uci.explore.nonadj.maxmin.ratio,2.03724,2.0,P3/explore_r2/uci_pairs.csv,"exploratory, post-review"
+r2.uci.explore.nonadj.qhat-max,r2.uci.explore.nonadj.qhat_max,22.63683,22.64,P3/explore_r2/uci_pairs.csv,"exploratory, post-review"
+r2.uci.explore.nonadj.qhat-min,r2.uci.explore.nonadj.qhat_min,11.11154,11.11,P3/explore_r2/uci_pairs.csv,"exploratory, post-review"
+r2.uci.hold.adj.maxmin.ratio,r2.uci.hold.adj.maxmin.ratio,2.15422,2.2,P3/explore_r2/uci_pairs.csv,held-out descriptive (rearranged)
+r2.uci.hold.adj.qhat-max,r2.uci.hold.adj.qhat_max,13.1705,13.17,P3/explore_r2/uci_pairs.csv,held-out descriptive (rearranged)
+r2.uci.hold.adj.qhat-min,r2.uci.hold.adj.qhat_min,6.1138,6.11,P3/explore_r2/uci_pairs.csv,held-out descriptive (rearranged)
+r2.uci.hold.nonadj.maxmin.ratio,r2.uci.hold.nonadj.maxmin.ratio,1.71782,1.7,P3/explore_r2/uci_pairs.csv,held-out descriptive (rearranged)
+r2.uci.hold.nonadj.qhat-max,r2.uci.hold.nonadj.qhat_max,24.10977,24.11,P3/explore_r2/uci_pairs.csv,held-out descriptive (rearranged)
+r2.uci.hold.nonadj.qhat-min,r2.uci.hold.nonadj.qhat_min,14.03507,14.04,P3/explore_r2/uci_pairs.csv,held-out descriptive (rearranged)
+r2.uci.spearman.p,r2.uci.spearman.p,0.00259,0.003,P3/explore_r2/uci_pairs.csv,"exploratory, post-review"
+r2.uci.spearman.rho,r2.uci.spearman.rho,0.78322,0.78,P3/explore_r2/uci_pairs.csv,"exploratory, post-review"
+r2.wy.between-JFM-P1.2016.ASH.coverage,r2.wy.between_JFM_P1.2016.ASH.coverage,0.68207,68.2,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-JFM-P1.2016.BAY.coverage,r2.wy.between_JFM_P1.2016.BAY.coverage,0.61765,61.8,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-JFM-P1.2016.NW.coverage,r2.wy.between_JFM_P1.2016.NW.coverage,0.54762,54.8,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-JFM-P1.2017.ASH.coverage,r2.wy.between_JFM_P1.2017.ASH.coverage,0.52521,52.5,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-JFM-P1.2017.BAY.coverage,r2.wy.between_JFM_P1.2017.BAY.coverage,0.42997,43.0,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-JFM-P1.2017.NW.coverage,r2.wy.between_JFM_P1.2017.NW.coverage,0.37815,37.8,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-JFM-P1.range.cov-max,r2.wy.between_JFM_P1.range.cov_max,0.68207,68.2,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-JFM-P1.range.cov-min,r2.wy.between_JFM_P1.range.cov_min,0.37815,37.8,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-OND.2016.ASH.coverage,r2.wy.between_OND.2016.ASH.coverage,0.52241,52.2,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-OND.2016.BAY.coverage,r2.wy.between_OND.2016.BAY.coverage,0.62745,62.7,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-OND.2016.NW.coverage,r2.wy.between_OND.2016.NW.coverage,0.5042,50.4,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-OND.2017.ASH.coverage,r2.wy.between_OND.2017.ASH.coverage,0.54482,54.5,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-OND.2017.BAY.coverage,r2.wy.between_OND.2017.BAY.coverage,0.62185,62.2,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-OND.2017.NW.coverage,r2.wy.between_OND.2017.NW.coverage,0.5112,51.1,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-OND.range.cov-max,r2.wy.between_OND.range.cov_max,0.62745,62.7,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.between-OND.range.cov-min,r2.wy.between_OND.range.cov_min,0.5042,50.4,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.within.2016.ASH.coverage,r2.wy.within.2016.ASH.coverage,0.53922,53.9,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.within.2016.BAY.coverage,r2.wy.within.2016.BAY.coverage,0.52521,52.5,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.within.2016.NW.coverage,r2.wy.within.2016.NW.coverage,0.44538,44.5,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.within.2017.ASH.coverage,r2.wy.within.2017.ASH.coverage,0.51821,51.8,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.within.2017.BAY.coverage,r2.wy.within.2017.BAY.coverage,0.48319,48.3,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.within.2017.NW.coverage,r2.wy.within.2017.NW.coverage,0.41877,41.9,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.within.range.cov-max,r2.wy.within.range.cov_max,0.53922,53.9,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.within.range.cov-max.r0,r2.wy.within.range.cov_max.r0,53.922000000000004,54,P3/explore_r2/within_year.csv (rounded),"exploratory, post-review"
+r2.wy.within.range.cov-min,r2.wy.within.range.cov_min,0.41877,41.9,P3/explore_r2/within_year.csv,"exploratory, post-review"
+r2.wy.within.range.cov-min.r0,r2.wy.within.range.cov_min.r0,41.876999999999995,42,P3/explore_r2/within_year.csv (rounded),"exploratory, post-review"
+r2.zg.ASH.forward.growth,r2.zg.ASH.forward.growth,2.2527712632236074,2.25,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.ASH.forward.z12,r2.zg.ASH.forward.z12,2.67039,2.67,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.ASH.forward.z3,r2.zg.ASH.forward.z3,1.18538,1.19,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.ASH.reverse.growth,r2.zg.ASH.reverse.growth,1.3794864738420893,1.38,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.ASH.reverse.z12,r2.zg.ASH.reverse.z12,2.50632,2.51,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.ASH.reverse.z3,r2.zg.ASH.reverse.z3,1.81685,1.82,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.BAY.forward.growth,r2.zg.BAY.forward.growth,1.6806620565759838,1.68,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.BAY.forward.z12,r2.zg.BAY.forward.z12,2.54464,2.54,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.BAY.forward.z3,r2.zg.BAY.forward.z3,1.51407,1.51,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.BAY.reverse.growth,r2.zg.BAY.reverse.growth,1.0470764966167936,1.05,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.BAY.reverse.z12,r2.zg.BAY.reverse.z12,2.43261,2.43,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.BAY.reverse.z3,r2.zg.BAY.reverse.z3,2.32324,2.32,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.NW.forward.growth,r2.zg.NW.forward.growth,1.9053549827066258,1.91,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.NW.forward.z12,r2.zg.NW.forward.z12,3.35493,3.35,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.NW.forward.z3,r2.zg.NW.forward.z3,1.76079,1.76,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.NW.reverse.growth,r2.zg.NW.reverse.growth,1.2017472365136774,1.20,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.NW.reverse.z12,r2.zg.NW.reverse.z12,3.30281,3.30,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.NW.reverse.z3,r2.zg.NW.reverse.z3,2.74834,2.75,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.growth-max,r2.zg.growth_max,2.2527712632236074,2.25,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+r2.zg.growth-min,r2.zg.growth_min,1.0470764966167936,1.05,P3/explore_r2/var_decomp.csv,"exploratory, post-review"
+retain.explore.frac,retain.explore.frac,0.8858560794044665,88.6,P1/g1_filter_counts.csv,design
+retain.hold.frac,retain.hold.frac,0.5352112676056338,53.5,P2/filter_counts.csv,design
+s0.NW.L10.12.coverage,s0.NW.L10.12.coverage,0.4688,46.9,s0/coverage_summary.csv,exploratory (step 0)
+s0.NW.L10.12.wilson-hi,s0.NW.L10.12.wilson_hi,0.5893,58.9,s0/coverage_summary.csv,exploratory (step 0)
+s0.NW.L30.12.coverage,s0.NW.L30.12.coverage,0.5469,54.7,s0/coverage_summary.csv,exploratory (step 0)
+s0.NW.L30.12.wilson-hi,s0.NW.L30.12.wilson_hi,0.6627,66.3,s0/coverage_summary.csv,exploratory (step 0)
+s0.NW.L4.12.coverage,s0.NW.L4.12.coverage,0.3906,39.1,s0/coverage_summary.csv,exploratory (step 0)
+s0.NW.L4.12.n,s0.NW.L4.12.n,64,64,s0/coverage_summary.csv,exploratory (step 0)
+s0.NW.L4.12.wilson-hi,s0.NW.L4.12.wilson_hi,0.5131,51.3,s0/coverage_summary.csv,exploratory (step 0)
+sens.K30.forward.ASH.coverage,sens.K30.forward.ASH.coverage,0.4955,49.5,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.ASH.coverage-cal,sens.K30.forward.ASH.coverage_cal,0.95495,95.5,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.ASH.minclaim-median-pct,sens.K30.forward.ASH.minclaim_median_pct,21.24334,21.2,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.ASH.n,sens.K30.forward.ASH.n,111,111,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.ASH.n-dropped,sens.K30.forward.ASH.n_dropped,3,3,P2/sub_sensitivity.csv (114 − n),"confirmatory, secondary"
+sens.K30.forward.ASH.wilson-hi,sens.K30.forward.ASH.wilson_hi,0.58709,58.7,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.BAY.coverage,sens.K30.forward.BAY.coverage,0.4955,49.5,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.BAY.coverage-cal,sens.K30.forward.BAY.coverage_cal,0.95495,95.5,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.BAY.minclaim-median-pct,sens.K30.forward.BAY.minclaim_median_pct,21.41317,21.4,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.BAY.n,sens.K30.forward.BAY.n,111,111,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.BAY.n-dropped,sens.K30.forward.BAY.n_dropped,3,3,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.BAY.wilson-hi,sens.K30.forward.BAY.wilson_hi,0.58709,58.7,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.NW.coverage,sens.K30.forward.NW.coverage,0.35135,35.1,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.NW.coverage-cal,sens.K30.forward.NW.coverage_cal,0.91892,91.9,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.NW.minclaim-median-pct,sens.K30.forward.NW.minclaim_median_pct,16.19629,16.2,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.NW.n,sens.K30.forward.NW.n,111,111,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.NW.n-dropped,sens.K30.forward.NW.n_dropped,3,3,P2/sub_sensitivity.csv,confirmatory
+sens.K30.forward.NW.wilson-hi,sens.K30.forward.NW.wilson_hi,0.44378,44.4,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.ASH.coverage,sens.K30.reverse.ASH.coverage,0.41818,41.8,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.ASH.coverage-cal,sens.K30.reverse.ASH.coverage_cal,0.94545,94.5,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.ASH.minclaim-median-pct,sens.K30.reverse.ASH.minclaim_median_pct,17.3646,17.4,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.ASH.n,sens.K30.reverse.ASH.n,110,110,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.ASH.n-dropped,sens.K30.reverse.ASH.n_dropped,4,4,P2/sub_sensitivity.csv (114 − n),"confirmatory, secondary"
+sens.K30.reverse.ASH.wilson-hi,sens.K30.reverse.ASH.wilson_hi,0.51159,51.2,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.BAY.coverage,sens.K30.reverse.BAY.coverage,0.4,40.0,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.BAY.coverage-cal,sens.K30.reverse.BAY.coverage_cal,0.94545,94.5,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.BAY.minclaim-median-pct,sens.K30.reverse.BAY.minclaim_median_pct,16.44391,16.4,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.BAY.n,sens.K30.reverse.BAY.n,110,110,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.BAY.n-dropped,sens.K30.reverse.BAY.n_dropped,4,4,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.BAY.wilson-hi,sens.K30.reverse.BAY.wilson_hi,0.49343,49.3,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.NW.coverage,sens.K30.reverse.NW.coverage,0.32727,32.7,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.NW.coverage-cal,sens.K30.reverse.NW.coverage_cal,0.94545,94.5,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.NW.minclaim-median-pct,sens.K30.reverse.NW.minclaim_median_pct,16.29578,16.3,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.NW.n,sens.K30.reverse.NW.n,110,110,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.NW.n-dropped,sens.K30.reverse.NW.n_dropped,4,4,P2/sub_sensitivity.csv,confirmatory
+sens.K30.reverse.NW.wilson-hi,sens.K30.reverse.NW.wilson_hi,0.41949,41.9,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.ASH.coverage,sens.K50.forward.ASH.coverage,0.49558,49.6,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.ASH.coverage-cal,sens.K50.forward.ASH.coverage_cal,0.9646,96.5,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.ASH.minclaim-median-pct,sens.K50.forward.ASH.minclaim_median_pct,22.55163,22.6,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.ASH.n,sens.K50.forward.ASH.n,113,113,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.ASH.n-dropped,sens.K50.forward.ASH.n_dropped,1,1,P2/sub_sensitivity.csv (114 − n),"confirmatory, secondary"
+sens.K50.forward.ASH.wilson-hi,sens.K50.forward.ASH.wilson_hi,0.58638,58.6,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.BAY.coverage,sens.K50.forward.BAY.coverage,0.49558,49.6,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.BAY.coverage-cal,sens.K50.forward.BAY.coverage_cal,0.95575,95.6,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.BAY.minclaim-median-pct,sens.K50.forward.BAY.minclaim_median_pct,22.71565,22.7,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.BAY.n,sens.K50.forward.BAY.n,113,113,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.BAY.n-dropped,sens.K50.forward.BAY.n_dropped,1,1,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.BAY.wilson-hi,sens.K50.forward.BAY.wilson_hi,0.58638,58.6,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.NW.coverage,sens.K50.forward.NW.coverage,0.34513,34.5,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.NW.coverage-cal,sens.K50.forward.NW.coverage_cal,0.9292,92.9,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.NW.minclaim-median-pct,sens.K50.forward.NW.minclaim_median_pct,18.18316,18.2,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.NW.n,sens.K50.forward.NW.n,113,113,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.NW.n-dropped,sens.K50.forward.NW.n_dropped,1,1,P2/sub_sensitivity.csv,confirmatory
+sens.K50.forward.NW.wilson-hi,sens.K50.forward.NW.wilson_hi,0.43658,43.7,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.ASH.coverage,sens.K50.reverse.ASH.coverage,0.41071,41.1,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.ASH.coverage-cal,sens.K50.reverse.ASH.coverage_cal,0.9375,93.8,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.ASH.minclaim-median-pct,sens.K50.reverse.ASH.minclaim_median_pct,18.31314,18.3,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.ASH.n,sens.K50.reverse.ASH.n,112,112,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.ASH.n-dropped,sens.K50.reverse.ASH.n_dropped,2,2,P2/sub_sensitivity.csv (114 − n),"confirmatory, secondary"
+sens.K50.reverse.ASH.wilson-hi,sens.K50.reverse.ASH.wilson_hi,0.50331,50.3,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.BAY.coverage,sens.K50.reverse.BAY.coverage,0.39286,39.3,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.BAY.coverage-cal,sens.K50.reverse.BAY.coverage_cal,0.92857,92.9,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.BAY.minclaim-median-pct,sens.K50.reverse.BAY.minclaim_median_pct,16.72759,16.7,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.BAY.n,sens.K50.reverse.BAY.n,112,112,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.BAY.n-dropped,sens.K50.reverse.BAY.n_dropped,2,2,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.BAY.wilson-hi,sens.K50.reverse.BAY.wilson_hi,0.48542,48.5,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.NW.coverage,sens.K50.reverse.NW.coverage,0.32143,32.1,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.NW.coverage-cal,sens.K50.reverse.NW.coverage_cal,0.92857,92.9,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.NW.minclaim-median-pct,sens.K50.reverse.NW.minclaim_median_pct,16.76012,16.8,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.NW.n,sens.K50.reverse.NW.n,112,112,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.NW.n-dropped,sens.K50.reverse.NW.n_dropped,2,2,P2/sub_sensitivity.csv,confirmatory
+sens.K50.reverse.NW.wilson-hi,sens.K50.reverse.NW.wilson_hi,0.4126,41.3,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.ASH.coverage,sens.L1.forward.ASH.coverage,0.54472,54.5,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.ASH.coverage-cal,sens.L1.forward.ASH.coverage_cal,0.99187,99.2,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.ASH.minclaim-median-pct,sens.L1.forward.ASH.minclaim_median_pct,33.86945,33.9,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.ASH.n,sens.L1.forward.ASH.n,123,123,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.ASH.wilson-hi,sens.L1.forward.ASH.wilson_hi,0.63004,63.0,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.BAY.coverage,sens.L1.forward.BAY.coverage,0.57724,57.7,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.BAY.coverage-cal,sens.L1.forward.BAY.coverage_cal,0.99187,99.2,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.BAY.minclaim-median-pct,sens.L1.forward.BAY.minclaim_median_pct,34.73186,34.7,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.BAY.n,sens.L1.forward.BAY.n,123,123,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.BAY.wilson-hi,sens.L1.forward.BAY.wilson_hi,0.6609,66.1,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.NW.coverage,sens.L1.forward.NW.coverage,0.4878,48.8,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.NW.coverage-cal,sens.L1.forward.NW.coverage_cal,0.99187,99.2,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.NW.minclaim-median-pct,sens.L1.forward.NW.minclaim_median_pct,32.65462,32.7,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.NW.n,sens.L1.forward.NW.n,123,123,P2/sub_sensitivity.csv,confirmatory
+sens.L1.forward.NW.wilson-hi,sens.L1.forward.NW.wilson_hi,0.57516,57.5,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.ASH.coverage,sens.L1.reverse.ASH.coverage,0.50407,50.4,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.ASH.coverage-cal,sens.L1.reverse.ASH.coverage_cal,0.95935,95.9,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.ASH.minclaim-median-pct,sens.L1.reverse.ASH.minclaim_median_pct,24.71053,24.7,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.ASH.n,sens.L1.reverse.ASH.n,123,123,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.ASH.wilson-hi,sens.L1.reverse.ASH.wilson_hi,0.59095,59.1,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.BAY.coverage,sens.L1.reverse.BAY.coverage,0.52033,52.0,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.BAY.coverage-cal,sens.L1.reverse.BAY.coverage_cal,0.95935,95.9,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.BAY.minclaim-median-pct,sens.L1.reverse.BAY.minclaim_median_pct,25.27776,25.3,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.BAY.n,sens.L1.reverse.BAY.n,123,123,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.BAY.wilson-hi,sens.L1.reverse.BAY.wilson_hi,0.60665,60.7,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.NW.coverage,sens.L1.reverse.NW.coverage,0.4065,40.6,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.NW.coverage-cal,sens.L1.reverse.NW.coverage_cal,0.96748,96.7,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.NW.minclaim-median-pct,sens.L1.reverse.NW.minclaim_median_pct,26.06687,26.1,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.NW.n,sens.L1.reverse.NW.n,123,123,P2/sub_sensitivity.csv,confirmatory
+sens.L1.reverse.NW.wilson-hi,sens.L1.reverse.NW.wilson_hi,0.49486,49.5,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.ASH.coverage,sens.L2p.forward.ASH.coverage,0.4878,48.8,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.ASH.coverage-cal,sens.L2p.forward.ASH.coverage_cal,0.96748,96.7,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.ASH.minclaim-median-pct,sens.L2p.forward.ASH.minclaim_median_pct,27.36474,27.4,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.ASH.n,sens.L2p.forward.ASH.n,123,123,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.ASH.wilson-hi,sens.L2p.forward.ASH.wilson_hi,0.57516,57.5,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.BAY.coverage,sens.L2p.forward.BAY.coverage,0.4878,48.8,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.BAY.coverage-cal,sens.L2p.forward.BAY.coverage_cal,0.96748,96.7,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.BAY.minclaim-median-pct,sens.L2p.forward.BAY.minclaim_median_pct,26.46857,26.5,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.BAY.n,sens.L2p.forward.BAY.n,123,123,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.BAY.wilson-hi,sens.L2p.forward.BAY.wilson_hi,0.57516,57.5,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.NW.coverage,sens.L2p.forward.NW.coverage,0.34959,35.0,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.NW.coverage-cal,sens.L2p.forward.NW.coverage_cal,0.94309,94.3,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.NW.minclaim-median-pct,sens.L2p.forward.NW.minclaim_median_pct,22.13732,22.1,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.NW.n,sens.L2p.forward.NW.n,123,123,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.forward.NW.wilson-hi,sens.L2p.forward.NW.wilson_hi,0.43726,43.7,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.ASH.coverage,sens.L2p.reverse.ASH.coverage,0.38211,38.2,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.ASH.coverage-cal,sens.L2p.reverse.ASH.coverage_cal,0.93496,93.5,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.ASH.minclaim-median-pct,sens.L2p.reverse.ASH.minclaim_median_pct,20.81569,20.8,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.ASH.n,sens.L2p.reverse.ASH.n,123,123,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.ASH.wilson-hi,sens.L2p.reverse.ASH.wilson_hi,0.47032,47.0,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.BAY.coverage,sens.L2p.reverse.BAY.coverage,0.37398,37.4,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.BAY.coverage-cal,sens.L2p.reverse.BAY.coverage_cal,0.92683,92.7,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.BAY.minclaim-median-pct,sens.L2p.reverse.BAY.minclaim_median_pct,19.07457,19.1,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.BAY.n,sens.L2p.reverse.BAY.n,123,123,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.BAY.wilson-hi,sens.L2p.reverse.BAY.wilson_hi,0.46209,46.2,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.NW.coverage,sens.L2p.reverse.NW.coverage,0.30081,30.1,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.NW.coverage-cal,sens.L2p.reverse.NW.coverage_cal,0.93496,93.5,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.NW.minclaim-median-pct,sens.L2p.reverse.NW.minclaim_median_pct,20.33577,20.3,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.NW.n,sens.L2p.reverse.NW.n,123,123,P2/sub_sensitivity.csv,confirmatory
+sens.L2p.reverse.NW.wilson-hi,sens.L2p.reverse.NW.wilson_hi,0.38688,38.7,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.ASH.coverage,sens.cleanedL2.forward.ASH.coverage,0.49123,49.1,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.ASH.coverage-cal,sens.cleanedL2.forward.ASH.coverage_cal,0.97368,97.4,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.ASH.minclaim-median-pct,sens.cleanedL2.forward.ASH.minclaim_median_pct,26.48934,26.5,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.ASH.n,sens.cleanedL2.forward.ASH.n,114,114,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.ASH.wilson-hi,sens.cleanedL2.forward.ASH.wilson_hi,0.58178,58.2,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.BAY.coverage,sens.cleanedL2.forward.BAY.coverage,0.49123,49.1,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.BAY.coverage-cal,sens.cleanedL2.forward.BAY.coverage_cal,0.97368,97.4,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.BAY.minclaim-median-pct,sens.cleanedL2.forward.BAY.minclaim_median_pct,25.69905,25.7,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.BAY.n,sens.cleanedL2.forward.BAY.n,114,114,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.BAY.wilson-hi,sens.cleanedL2.forward.BAY.wilson_hi,0.58178,58.2,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.NW.coverage,sens.cleanedL2.forward.NW.coverage,0.34211,34.2,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.NW.coverage-cal,sens.cleanedL2.forward.NW.coverage_cal,0.94737,94.7,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.NW.minclaim-median-pct,sens.cleanedL2.forward.NW.minclaim_median_pct,21.30228,21.3,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.NW.n,sens.cleanedL2.forward.NW.n,114,114,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.forward.NW.wilson-hi,sens.cleanedL2.forward.NW.wilson_hi,0.43306,43.3,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.ASH.coverage,sens.cleanedL2.reverse.ASH.coverage,0.40351,40.4,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.ASH.coverage-cal,sens.cleanedL2.reverse.ASH.coverage_cal,0.92982,93.0,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.ASH.minclaim-median-pct,sens.cleanedL2.reverse.ASH.minclaim_median_pct,19.75,19.8,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.ASH.n,sens.cleanedL2.reverse.ASH.n,114,114,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.ASH.wilson-hi,sens.cleanedL2.reverse.ASH.wilson_hi,0.49529,49.5,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.BAY.coverage,sens.cleanedL2.reverse.BAY.coverage,0.40351,40.4,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.BAY.coverage-cal,sens.cleanedL2.reverse.BAY.coverage_cal,0.92105,92.1,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.BAY.minclaim-median-pct,sens.cleanedL2.reverse.BAY.minclaim_median_pct,18.19229,18.2,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.BAY.n,sens.cleanedL2.reverse.BAY.n,114,114,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.BAY.wilson-hi,sens.cleanedL2.reverse.BAY.wilson_hi,0.49529,49.5,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.NW.coverage,sens.cleanedL2.reverse.NW.coverage,0.31579,31.6,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.NW.coverage-cal,sens.cleanedL2.reverse.NW.coverage_cal,0.92982,93.0,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.NW.minclaim-median-pct,sens.cleanedL2.reverse.NW.minclaim_median_pct,19.76808,19.8,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.NW.n,sens.cleanedL2.reverse.NW.n,114,114,P2/sub_sensitivity.csv,confirmatory
+sens.cleanedL2.reverse.NW.wilson-hi,sens.cleanedL2.reverse.NW.wilson_hi,0.40593,40.6,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.ASH.coverage,sens.gap1.forward.ASH.coverage,0.54348,54.3,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.ASH.coverage-cal,sens.gap1.forward.ASH.coverage_cal,0.96739,96.7,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.ASH.minclaim-median-pct,sens.gap1.forward.ASH.minclaim_median_pct,26.98791,27.0,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.ASH.n,sens.gap1.forward.ASH.n,92,92,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.ASH.wilson-hi,sens.gap1.forward.ASH.wilson_hi,0.64147,64.1,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.BAY.coverage,sens.gap1.forward.BAY.coverage,0.57609,57.6,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.BAY.coverage-cal,sens.gap1.forward.BAY.coverage_cal,0.96739,96.7,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.BAY.minclaim-median-pct,sens.gap1.forward.BAY.minclaim_median_pct,25.63662,25.6,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.BAY.n,sens.gap1.forward.BAY.n,92,92,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.BAY.wilson-hi,sens.gap1.forward.BAY.wilson_hi,0.67202,67.2,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.NW.coverage,sens.gap1.forward.NW.coverage,0.38043,38.0,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.NW.coverage-cal,sens.gap1.forward.NW.coverage_cal,0.96739,96.7,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.NW.minclaim-median-pct,sens.gap1.forward.NW.minclaim_median_pct,21.73571,21.7,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.NW.n,sens.gap1.forward.NW.n,92,92,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.forward.NW.wilson-hi,sens.gap1.forward.NW.wilson_hi,0.48254,48.3,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.ASH.coverage,sens.gap1.reverse.ASH.coverage,0.41304,41.3,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.ASH.coverage-cal,sens.gap1.reverse.ASH.coverage_cal,0.93478,93.5,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.ASH.minclaim-median-pct,sens.gap1.reverse.ASH.minclaim_median_pct,18.61308,18.6,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.ASH.n,sens.gap1.reverse.ASH.n,92,92,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.ASH.wilson-hi,sens.gap1.reverse.ASH.wilson_hi,0.51517,51.5,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.BAY.coverage,sens.gap1.reverse.BAY.coverage,0.41304,41.3,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.BAY.coverage-cal,sens.gap1.reverse.BAY.coverage_cal,0.92391,92.4,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.BAY.minclaim-median-pct,sens.gap1.reverse.BAY.minclaim_median_pct,17.60736,17.6,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.BAY.n,sens.gap1.reverse.BAY.n,92,92,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.BAY.wilson-hi,sens.gap1.reverse.BAY.wilson_hi,0.51517,51.5,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.NW.coverage,sens.gap1.reverse.NW.coverage,0.32609,32.6,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.NW.coverage-cal,sens.gap1.reverse.NW.coverage_cal,0.93478,93.5,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.NW.minclaim-median-pct,sens.gap1.reverse.NW.minclaim_median_pct,18.96446,19.0,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.NW.n,sens.gap1.reverse.NW.n,92,92,P2/sub_sensitivity.csv,confirmatory
+sens.gap1.reverse.NW.wilson-hi,sens.gap1.reverse.NW.wilson_hi,0.42717,42.7,P2/sub_sensitivity.csv,confirmatory
+uci-hold.all12.ASH.qhat-maxmin.ratio,uci-hold.all12.ASH.qhat-maxmin.ratio,3.9434999509306814,3.9,P2/uci_holdout_yearpairs.csv,descriptive
+uci.split.giukin.n,uci.split.giukin.n,173,173,P1/UCI_SPLIT_N01.csv,design
+uci.split.khampha.n,uci.split.khampha.n,197,197,P1/UCI_SPLIT_N01.csv,design
+uci.split.total.n,uci.split.total.n,370,370,P1/UCI_SPLIT_N01.csv,design
+uci2011.ratio.2011over2012,uci2011.ratio.2011over2012,1.093399085557662,1.09,P2/explore_uci2011_summary.json,exploratory
+uci-explore.all12.ASH.cov-max,uci_explore.all12.ASH.cov_max,0.3846,38.5,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.ASH.cov-min,uci_explore.all12.ASH.cov_min,0.0385,3.9,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.ASH.n,uci_explore.all12.ASH.n,78,78,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.ASH.qhat-max,uci_explore.all12.ASH.qhat_max,22.6368,22.64,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.ASH.qhat-min,uci_explore.all12.ASH.qhat_min,5.6911,5.69,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.ASH.shift-max,uci_explore.all12.ASH.shift_max,16.2963,16.3,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.ASH.shift-min,uci_explore.all12.ASH.shift_min,-14.0364,$-$14.0,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.BAY.cov-max,uci_explore.all12.BAY.cov_max,0.3974,39.7,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.BAY.cov-min,uci_explore.all12.BAY.cov_min,0.0385,3.9,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.BAY.n,uci_explore.all12.BAY.n,78,78,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.BAY.qhat-max,uci_explore.all12.BAY.qhat_max,21.234,21.23,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.BAY.qhat-min,uci_explore.all12.BAY.qhat_min,5.4288,5.43,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.BAY.shift-max,uci_explore.all12.BAY.shift_max,16.1625,16.2,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.BAY.shift-min,uci_explore.all12.BAY.shift_min,-14.1682,$-$14.2,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.NW.cov-max,uci_explore.all12.NW.cov_max,0.3718,37.2,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.NW.cov-min,uci_explore.all12.NW.cov_min,0.0385,3.9,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.NW.n,uci_explore.all12.NW.n,78,78,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.NW.qhat-max,uci_explore.all12.NW.qhat_max,22.5344,22.53,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.NW.qhat-min,uci_explore.all12.NW.qhat_min,5.7813,5.78,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.NW.shift-max,uci_explore.all12.NW.shift_max,16.2963,16.3,P1/uci_yearpairs.csv,exploratory
+uci-explore.all12.NW.shift-min,uci_explore.all12.NW.shift_min,-14.0364,$-$14.0,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.ASH.cov-max,uci_explore.no2011.ASH.cov_max,0.3846,38.5,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.ASH.cov-min,uci_explore.no2011.ASH.cov_min,0.1667,16.7,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.ASH.n,uci_explore.no2011.ASH.n,78,78,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.ASH.qhat-max,uci_explore.no2011.ASH.qhat_max,13.1161,13.12,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.ASH.qhat-min,uci_explore.no2011.ASH.qhat_min,5.6911,5.69,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.ASH.shift-max,uci_explore.no2011.ASH.shift_max,4.2749,4.3,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.ASH.shift-min,uci_explore.no2011.ASH.shift_min,-4.1917,$-$4.2,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.BAY.cov-max,uci_explore.no2011.BAY.cov_max,0.3974,39.7,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.BAY.cov-min,uci_explore.no2011.BAY.cov_min,0.1795,17.9,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.BAY.n,uci_explore.no2011.BAY.n,78,78,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.BAY.qhat-max,uci_explore.no2011.BAY.qhat_max,11.8854,11.89,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.BAY.qhat-min,uci_explore.no2011.BAY.qhat_min,5.4288,5.43,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.BAY.shift-max,uci_explore.no2011.BAY.shift_max,4.0497,4.0,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.BAY.shift-min,uci_explore.no2011.BAY.shift_min,-4.248,$-$4.2,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.NW.cov-max,uci_explore.no2011.NW.cov_max,0.3718,37.2,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.NW.cov-min,uci_explore.no2011.NW.cov_min,0.1667,16.7,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.NW.n,uci_explore.no2011.NW.n,78,78,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.NW.qhat-max,uci_explore.no2011.NW.qhat_max,13.168,13.17,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.NW.qhat-min,uci_explore.no2011.NW.qhat_min,5.7813,5.78,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.NW.shift-max,uci_explore.no2011.NW.shift_max,4.2749,4.3,P1/uci_yearpairs.csv,exploratory
+uci-explore.no2011.NW.shift-min,uci_explore.no2011.NW.shift_min,-4.1917,$-$4.2,P1/uci_yearpairs.csv,exploratory
+uci-hold.all12.ASH.cov-max,uci_hold.all12.ASH.cov_max,0.31579,31.6,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.ASH.cov-min,uci_hold.all12.ASH.cov_min,0.01316,1.3,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.ASH.n,uci_hold.all12.ASH.n,76,76,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.ASH.qhat-max,uci_hold.all12.ASH.qhat_max,24.10977,24.11,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.ASH.qhat-max.r0,uci_hold.all12.ASH.qhat_max.r0,24.10977,24,P2/uci_holdout_yearpairs.csv (rounded),"confirmatory, rounded"
+uci-hold.all12.ASH.qhat-min,uci_hold.all12.ASH.qhat_min,6.1138,6.11,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.ASH.qhat-min.r0,uci_hold.all12.ASH.qhat_min.r0,6.1138,6,P2/uci_holdout_yearpairs.csv (rounded),"confirmatory, rounded"
+uci-hold.all12.ASH.shift-max,uci_hold.all12.ASH.shift_max,15.70448,15.7,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.ASH.shift-min,uci_hold.all12.ASH.shift_min,-13.37999,$-$13.4,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.BAY.cov-max,uci_hold.all12.BAY.cov_max,0.32895,32.9,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.BAY.cov-min,uci_hold.all12.BAY.cov_min,0.0,0.0,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.BAY.n,uci_hold.all12.BAY.n,76,76,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.BAY.qhat-max,uci_hold.all12.BAY.qhat_max,22.92667,22.93,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.BAY.qhat-min,uci_hold.all12.BAY.qhat_min,5.78355,5.78,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.BAY.shift-max,uci_hold.all12.BAY.shift_max,15.84046,15.8,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.BAY.shift-min,uci_hold.all12.BAY.shift_min,-13.9212,$-$13.9,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.NW.cov-max,uci_hold.all12.NW.cov_max,0.28947,28.9,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.NW.cov-min,uci_hold.all12.NW.cov_min,0.0,0.0,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.NW.n,uci_hold.all12.NW.n,76,76,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.NW.qhat-max,uci_hold.all12.NW.qhat_max,24.5687,24.57,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.NW.qhat-min,uci_hold.all12.NW.qhat_min,6.56794,6.57,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.NW.shift-max,uci_hold.all12.NW.shift_max,15.70448,15.7,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.all12.NW.shift-min,uci_hold.all12.NW.shift_min,-13.37999,$-$13.4,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.ASH.cov-max,uci_hold.no2011.ASH.cov_max,0.31579,31.6,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.ASH.cov-min,uci_hold.no2011.ASH.cov_min,0.10526,10.5,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.ASH.n,uci_hold.no2011.ASH.n,76,76,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.ASH.qhat-max,uci_hold.no2011.ASH.qhat_max,20.42518,20.43,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.ASH.qhat-min,uci_hold.no2011.ASH.qhat_min,6.1138,6.11,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.ASH.shift-max,uci_hold.no2011.ASH.shift_max,5.78932,5.8,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.ASH.shift-min,uci_hold.no2011.ASH.shift_min,-5.5513,$-$5.6,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.BAY.cov-max,uci_hold.no2011.BAY.cov_max,0.32895,32.9,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.BAY.cov-min,uci_hold.no2011.BAY.cov_min,0.10526,10.5,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.BAY.n,uci_hold.no2011.BAY.n,76,76,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.BAY.qhat-max,uci_hold.no2011.BAY.qhat_max,18.86069,18.86,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.BAY.qhat-min,uci_hold.no2011.BAY.qhat_min,5.78355,5.78,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.BAY.shift-max,uci_hold.no2011.BAY.shift_max,5.65149,5.7,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.BAY.shift-min,uci_hold.no2011.BAY.shift_min,-6.11198,$-$6.1,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.NW.cov-max,uci_hold.no2011.NW.cov_max,0.28947,28.9,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.NW.cov-min,uci_hold.no2011.NW.cov_min,0.09211,9.2,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.NW.n,uci_hold.no2011.NW.n,76,76,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.NW.qhat-max,uci_hold.no2011.NW.qhat_max,17.55296,17.55,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.NW.qhat-min,uci_hold.no2011.NW.qhat_min,6.56794,6.57,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.NW.shift-max,uci_hold.no2011.NW.shift_max,5.78932,5.8,P2/uci_holdout_yearpairs.csv,confirmatory
+uci-hold.no2011.NW.shift-min,uci_hold.no2011.NW.shift_min,-5.5513,$-$5.6,P2/uci_holdout_yearpairs.csv,confirmatory
+usage.forward.ASH.Education.coverage,usage.forward.ASH.Education.coverage,0.53571,53.6,P2/sub_usage.csv,confirmatory
+usage.forward.ASH.Education.n,usage.forward.ASH.Education.n,56,56,P2/sub_usage.csv,confirmatory
+usage.forward.ASH.Entertainment/public assembly.coverage,usage.forward.ASH.Entertainment/public assembly.coverage,0.25,25.0,P2/sub_usage.csv,confirmatory
+usage.forward.ASH.Entertainment/public assembly.n,usage.forward.ASH.Entertainment/public assembly.n,16,16,P2/sub_usage.csv,confirmatory
+usage.forward.ASH.Lodging/residential.coverage,usage.forward.ASH.Lodging/residential.coverage,0.75,75.0,P2/sub_usage.csv,confirmatory
+usage.forward.ASH.Lodging/residential.n,usage.forward.ASH.Lodging/residential.n,16,16,P2/sub_usage.csv,confirmatory
+usage.forward.ASH.Office.coverage,usage.forward.ASH.Office.coverage,0.42857,42.9,P2/sub_usage.csv,confirmatory
+usage.forward.ASH.Office.n,usage.forward.ASH.Office.n,14,14,P2/sub_usage.csv,confirmatory
+usage.forward.ASH.Other.coverage,usage.forward.ASH.Other.coverage,0.33333,33.3,P2/sub_usage.csv,confirmatory
+usage.forward.ASH.Other.n,usage.forward.ASH.Other.n,12,12,P2/sub_usage.csv,confirmatory
+usage.reverse.ASH.Education.coverage,usage.reverse.ASH.Education.coverage,0.375,37.5,P2/sub_usage.csv,confirmatory
+usage.reverse.ASH.Education.n,usage.reverse.ASH.Education.n,56,56,P2/sub_usage.csv,confirmatory
+usage.reverse.ASH.Entertainment/public assembly.coverage,usage.reverse.ASH.Entertainment/public assembly.coverage,0.3125,31.2,P2/sub_usage.csv,confirmatory
+usage.reverse.ASH.Entertainment/public assembly.n,usage.reverse.ASH.Entertainment/public assembly.n,16,16,P2/sub_usage.csv,confirmatory
+usage.reverse.ASH.Lodging/residential.coverage,usage.reverse.ASH.Lodging/residential.coverage,0.5625,56.2,P2/sub_usage.csv,confirmatory
+usage.reverse.ASH.Lodging/residential.n,usage.reverse.ASH.Lodging/residential.n,16,16,P2/sub_usage.csv,confirmatory
+usage.reverse.ASH.Office.coverage,usage.reverse.ASH.Office.coverage,0.35714,35.7,P2/sub_usage.csv,confirmatory
+usage.reverse.ASH.Office.n,usage.reverse.ASH.Office.n,14,14,P2/sub_usage.csv,confirmatory
+usage.reverse.ASH.Other.coverage,usage.reverse.ASH.Other.coverage,0.5,50.0,P2/sub_usage.csv,confirmatory
+usage.reverse.ASH.Other.n,usage.reverse.ASH.Other.n,12,12,P2/sub_usage.csv,confirmatory
