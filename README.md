@@ -27,7 +27,8 @@ The study tests whether savings uncertainty intervals used in measurement and ve
 - There were no amendments.
 - The preregistration lists SHA-256 values for `SITE_SPLIT_N01.csv`, `UCI_SPLIT_N01.csv`, `QHAT_FIXED_N01.csv`, `s0_core.py`, `p1_common.py` and `DESIGN_P1_N01.md` (exploration design, Vietnamese). All files are stored byte-for-byte (`.gitattributes`: `* -text`), so these hashes can be checked on a fresh clone or on the raw files at the tag.
 - Tag `v1.0-submission` stored some CSV files with converted line endings; tag `v1.0.1-submission` fixes this without changing any content.
-- Tag `v1.1-submission` (cited in the manuscript) adds the second-round baseline-model sensitivity analysis; no file listed in the plan was changed.
+- Tag `v1.1-submission` adds the second-round baseline-model sensitivity analysis; no file listed in the plan was changed.
+- Tag `v1.3-submission` (cited in the current manuscript) adds the paper numbers, table and figure for the GoiEner replication (tags `prereg2`, `v1.2-replication`).
 - The exploration/held-out site split is in `splits/SITE_SPLIT_N01.csv`; the UCI split (hash of customer id) is in `splits/UCI_SPLIT_N01.csv`.
 - The early exploratory step that preceded the split is preregistered separately in `prereg/step0/`.
 
@@ -56,7 +57,7 @@ Python 3.11. Package versions are pinned in `requirements-freeze.txt`. The analy
 | 3 Paper numbers, tables, figures | `p3_numbers.py`, `p3c_numbers.py`, `p3_tables.py`, `p3c_tables.py`, `p3_figs.py` | `paper_numbers/`, `figure_data/` |
 | 3 Post-review exploratory | `p3c_explore.py all` (or `t1` … `t9`) | `results/post_review_exploratory/` |
 | 3 Post-review exploratory, second round | `p3d_explore.py check`, `fit`, `summ`, `width` | `results/post_review_exploratory_r3/` |
-| 3 Paper numbers and tables (current) | `p3d_numbers.py`, `p3d_tables.py` (extend the p3/p3c scripts) | `paper_numbers/` |
+| 3 Paper numbers and tables (current) | `p7_numbers.py`, `p7_tables.py`, `p7_fig7.py` (extend the p3/p3c/p3d scripts) | `paper_numbers/`, `figure_data/` |
 | Checks | `p3_check_numbers.py`, `verify_refs.py` | — |
 
 The `p0_novelty*`, `p0_extract`, `p0_venue_near`, `p3_refs_build`, `p3_unread` and `s0_lit` scripts support the literature review only (OpenAlex/Crossref metadata). They are not needed to reproduce the results.
@@ -74,6 +75,7 @@ Every number in the manuscript is printed through a LaTeX macro. `paper_numbers/
 | Baseline-model sensitivity (calendar model, TOWT) | Table 5 of the paper | `results/post_review_exploratory_r3/model_sens.csv`, `model_sens_by_site.csv`, `model_sens_width.csv` | `p3d_explore.py` |
 | Leave-one-site-out, NW lags, within-year placebo, variance decomposition, screens, fit strata, UCI pairs, raw vs cleaned | see Table 6 of the paper | `results/post_review_exploratory/*.csv` | `p3c_explore.py` |
 | Per-site coverage (Table 4) | 0–50 % | `paper_numbers/table_sites_posthoc.csv` | `p3_numbers.py` |
+| Replication on GoiEner (R-H1, R-H3, R-H3b, R-X, R-T, R-C) and EWELD (Table 7, Fig. 7) | NR 50.4–56.2 %, HH 45.5–50.7 %; R-H3 NR 95.6/86.9 % (not met) | `results/replication_goiener/h_tests_repl.csv`, `numbers_repl.json`, `heldout/`, `eweld/`; `figure_data/fig7_replication.csv` | `p6_heldout.py`, `p6_eweld.py`; macros `p7_numbers.py`, table `p7_tables.py`, figure `p7_fig7.py` |
 
 ## Replication on GoiEner (Spain, 2018–2019; tag `v1.2-replication`)
 A pre-specified replication of H1, H3 and H3b on a second, newer public dataset. It is not part of the manuscript tagged `v1.1-submission`.

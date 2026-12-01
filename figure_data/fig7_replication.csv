@@ -1,0 +1,9 @@
+dataset,direction,n,nominal,nom_lo,nom_hi,inflated,inf_lo,inf_hi,factor,label
+BDG2 buildings,forward,114,0.49123,0.40125,0.58178,0.97368,0.92548,0.99101,BDG2 exploration,confirmatory
+BDG2 buildings,reverse,114,0.40351,0.31802,0.49529,0.92982,0.86761,0.96401,BDG2 exploration,confirmatory
+GoiEner non-res. points,forward,137,0.52555,0.44238,0.60732,0.95620,0.90775,0.97978,GoiEner exploration provinces,confirmatory (replication)
+GoiEner non-res. points,reverse,137,0.54015,0.45673,0.62137,0.86861,0.80187,0.91525,GoiEner exploration provinces,confirmatory (replication)
+GoiEner households,forward,820,0.46098,0.42712,0.49520,0.93537,0.91642,0.95025,GoiEner exploration provinces,confirmatory (replication)
+GoiEner households,reverse,820,0.45488,0.42108,0.48909,0.93049,0.91100,0.94596,GoiEner exploration provinces,confirmatory (replication)
+EWELD one city,forward,116,0.46552,0.37731,0.55594,0.98276,0.93931,0.99526,BDG2 exploration (unchanged),"descriptive, single city"
+EWELD one city,reverse,116,0.51724,0.42722,0.60616,0.96552,0.91468,0.98651,BDG2 exploration (unchanged),"descriptive, single city"
